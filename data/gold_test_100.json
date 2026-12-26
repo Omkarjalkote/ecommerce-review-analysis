@@ -1,0 +1,992 @@
+[
+  {
+    "id": "TEST-001",
+    "text": "The battery is not good at all, drains in 3 hours.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Battery Issue"
+    ],
+    "scenario": "Negation Edge Case"
+  },
+  {
+    "id": "TEST-002",
+    "text": "The delivery was not delayed, arrived right on schedule.",
+    "star_rating": 5.0,
+    "expected_tags": [
+      "Fast Delivery"
+    ],
+    "scenario": "Negation Edge Case"
+  },
+  {
+    "id": "TEST-003",
+    "text": "Packaging was not damaged, seal was intact and well packed.",
+    "star_rating": 5.0,
+    "expected_tags": [
+      "Good Packaging"
+    ],
+    "scenario": "Negation Edge Case"
+  },
+  {
+    "id": "TEST-004",
+    "text": "The sound is not clear, crackling audio with low volume.",
+    "star_rating": 2.0,
+    "expected_tags": [
+      "Bad Sound Quality"
+    ],
+    "scenario": "Negation Edge Case"
+  },
+  {
+    "id": "TEST-005",
+    "text": "Build quality is not sturdy, flimsy plastic body.",
+    "star_rating": 2.0,
+    "expected_tags": [
+      "Bad Build Quality"
+    ],
+    "scenario": "Negation Edge Case"
+  },
+  {
+    "id": "TEST-006",
+    "text": "There is no heating issue even after playing games for 2 hours.",
+    "star_rating": 5.0,
+    "expected_tags": [],
+    "scenario": "Negation Edge Case"
+  },
+  {
+    "id": "TEST-007",
+    "text": "Delivery was not fast, took too long to arrive.",
+    "star_rating": 2.0,
+    "expected_tags": [
+      "Late Delivery"
+    ],
+    "scenario": "Negation Edge Case"
+  },
+  {
+    "id": "TEST-008",
+    "text": "Definitely not worth the money, waste of cash.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Overpriced"
+    ],
+    "scenario": "Negation Edge Case"
+  },
+  {
+    "id": "TEST-009",
+    "text": "Camera is not good in night mode, grainy photos.",
+    "star_rating": 2.0,
+    "expected_tags": [
+      "Camera Issue"
+    ],
+    "scenario": "Negation Edge Case"
+  },
+  {
+    "id": "TEST-010",
+    "text": "The earbuds do not have good sound, no bass and tinny.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Bad Sound Quality"
+    ],
+    "scenario": "Negation Edge Case"
+  },
+  {
+    "id": "TEST-011",
+    "text": "Huge battery, battery backup is superb and charges in 30 mins. Overheating problem observed within 15 minutes of camera usage.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Good Battery Life",
+      "Heating Issue"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-012",
+    "text": "Clear pictures and portrait mode is great. Awesome camera. Low volume and crackling sound from the left speaker.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Good Camera Quality",
+      "Bad Sound Quality"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-013",
+    "text": "Clear pictures and portrait mode is great. Awesome camera. No bubble wrap inside, crushed package arrived. High quality material and great finishing all around.",
+    "star_rating": 5.0,
+    "expected_tags": [
+      "Good Camera Quality",
+      "Packaging Issue",
+      "Good Build Quality"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-014",
+    "text": "Waited for weeks to receive the parcel. Delivery was late. Blurry photos and grainy pictures in indoor lighting.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Late Delivery",
+      "Camera Issue"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-015",
+    "text": "Sound is amazing, crisp sound and immersive sound stage. Long battery life, very happy with standby performance. Great camera quality, takes crisp and clear pictures.",
+    "star_rating": 5.0,
+    "expected_tags": [
+      "Good Sound Quality",
+      "Good Battery Life",
+      "Good Camera Quality"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-016",
+    "text": "Tinny sound with no bass at all. Terrible audio. Pathetic packing from seller, box was completely open.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Bad Sound Quality",
+      "Packaging Issue"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-017",
+    "text": "No bubble wrap inside, crushed package arrived.",
+    "star_rating": 2.0,
+    "expected_tags": [
+      "Packaging Issue"
+    ],
+    "scenario": "Multi-Label (1 tags)"
+  },
+  {
+    "id": "TEST-018",
+    "text": "Took too long to reach my location in Patna. Late delivery service.",
+    "star_rating": 2.0,
+    "expected_tags": [
+      "Late Delivery"
+    ],
+    "scenario": "Multi-Label (1 tags)"
+  },
+  {
+    "id": "TEST-019",
+    "text": "Original seal intact, excellent packaging by Flipkart seller. Substandard material used, feels very flimsy and fragile.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Good Packaging",
+      "Bad Build Quality"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-020",
+    "text": "Delivery delay was unbearable. Courier delayed the package without reason. Phone gets hot rapidly even during simple browsing.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Late Delivery",
+      "Heating Issue"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-021",
+    "text": "Lightning fast delivery, arrived early within 24 hours. Poor finishing with uneven edges, cheap plastic look.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Fast Delivery",
+      "Bad Build Quality"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-022",
+    "text": "Received fake product! Duplicate item with no serial number. Huge battery, battery backup is superb and charges in 30 mins.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Fake/Counterfeit Product",
+      "Good Battery Life"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-023",
+    "text": "Reached after 10 days! Extremely slow delivery from Flipkart. Warranty not honored by brand service center. Sturdy and durable build, feels very premium.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Late Delivery",
+      "Customer Support Issue",
+      "Good Build Quality"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-024",
+    "text": "Solid build and tough body, looks sleek and durable. The box was damaged and packaging was torn badly.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Good Build Quality",
+      "Packaging Issue"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-025",
+    "text": "Major heating issue, device gets very hot during video calls. No bubble wrap inside, crushed package arrived.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Heating Issue",
+      "Packaging Issue"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-026",
+    "text": "Delivered within 24 hours by Ekart logistics. Express delivery! Battery dying quickly after 2 days. Battery discharge issue.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Fast Delivery",
+      "Battery Issue"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-027",
+    "text": "Budget friendly device with flagship specs. Worth the price.",
+    "star_rating": 4.0,
+    "expected_tags": [
+      "Value for Money"
+    ],
+    "scenario": "Multi-Label (1 tags)"
+  },
+  {
+    "id": "TEST-028",
+    "text": "Came before time in safe package, very prompt delivery. Not worth the money at 25000 INR, too expensive.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Fast Delivery",
+      "Overpriced"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-029",
+    "text": "Worst sound quality, bass is missing completely in these earbuds.",
+    "star_rating": 2.0,
+    "expected_tags": [
+      "Bad Sound Quality"
+    ],
+    "scenario": "Multi-Label (1 tags)"
+  },
+  {
+    "id": "TEST-030",
+    "text": "Distorted sound at high volume, sound is muffled. Received fake item, scam seller on marketplace.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Bad Sound Quality",
+      "Fake/Counterfeit Product"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-031",
+    "text": "Worth every rupee spent, amazing value for money. Feels premium in hands, ergonomic design and robust build. No bubble wrap inside, crushed package arrived.",
+    "star_rating": 5.0,
+    "expected_tags": [
+      "Value for Money",
+      "Good Build Quality",
+      "Packaging Issue"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-032",
+    "text": "Great deal on Flipkart Big Billion Days, full value for money. Long battery life, very happy with standby performance.",
+    "star_rating": 5.0,
+    "expected_tags": [
+      "Value for Money",
+      "Good Battery Life"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-033",
+    "text": "Speedy delivery and received in just 2 days. Waited for weeks to receive the parcel. Delivery was late.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Fast Delivery",
+      "Late Delivery"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-034",
+    "text": "Worth every penny, bang for the buck purchase. Creaking body and loose volume buttons. Defective body.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Value for Money",
+      "Bad Build Quality"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-035",
+    "text": "Camera lag is noticeable, poor camera sensor in low light. Great sound quality, top notch audio clarity during calls. Waste of rupees, overpriced compared to competitors.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Camera Issue",
+      "Good Sound Quality",
+      "Overpriced"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-036",
+    "text": "Clear pictures and portrait mode is great. Awesome camera. Poor battery backup, doesn't last even half a day. Substandard material used, feels very flimsy and fragile.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Good Camera Quality",
+      "Battery Issue",
+      "Bad Build Quality"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-037",
+    "text": "Completely overpriced for these specs, waste of money.",
+    "star_rating": 2.0,
+    "expected_tags": [
+      "Overpriced"
+    ],
+    "scenario": "Multi-Label (1 tags)"
+  },
+  {
+    "id": "TEST-038",
+    "text": "No bubble wrap inside, crushed package arrived. Sturdy and durable build, feels very premium.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Packaging Issue",
+      "Good Build Quality"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-039",
+    "text": "Worst battery backup, battery percentage drops by 20% in standby. Speedy delivery and received in just 2 days. Great deal on Flipkart Big Billion Days, full value for money.",
+    "star_rating": 5.0,
+    "expected_tags": [
+      "Battery Issue",
+      "Fast Delivery",
+      "Value for Money"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-040",
+    "text": "Not worth the price, high price low quality components. Very well packed and safe packaging. No damage.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Overpriced",
+      "Good Packaging"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-041",
+    "text": "Service center refused warranty claim, worst service experience.",
+    "star_rating": 2.0,
+    "expected_tags": [
+      "Customer Support Issue"
+    ],
+    "scenario": "Multi-Label (1 tags)"
+  },
+  {
+    "id": "TEST-042",
+    "text": "Phone gets hot rapidly even during simple browsing. Premium feel with sturdy metal frame. Good build quality.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Heating Issue",
+      "Good Build Quality"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-043",
+    "text": "Lookalike product, clearly a clone product and not original. Delivered within 24 hours by Ekart logistics. Express delivery!",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Fake/Counterfeit Product",
+      "Fast Delivery"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-044",
+    "text": "Took too long to reach my location in Patna. Late delivery service. Charging is too slow and battery heats up rapidly.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Late Delivery",
+      "Battery Issue"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-045",
+    "text": "Helpless support team, no response from seller for 10 days.",
+    "star_rating": 2.0,
+    "expected_tags": [
+      "Customer Support Issue"
+    ],
+    "scenario": "Multi-Label (1 tags)"
+  },
+  {
+    "id": "TEST-046",
+    "text": "Solid battery backup, battery lasts 2 days on single charge.",
+    "star_rating": 4.0,
+    "expected_tags": [
+      "Good Battery Life"
+    ],
+    "scenario": "Multi-Label (1 tags)"
+  },
+  {
+    "id": "TEST-047",
+    "text": "Crystal clear audio with punchy bass. Awesome sound quality. Received fake item, scam seller on marketplace.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Good Sound Quality",
+      "Fake/Counterfeit Product"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-048",
+    "text": "Clear pictures and portrait mode is great. Awesome camera. Cheap plastic body, flimsy buttons that rattle. Received fake item, scam seller on marketplace.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Good Camera Quality",
+      "Bad Build Quality",
+      "Fake/Counterfeit Product"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-049",
+    "text": "Neat and secure packaging with heavy bubble wrap. Massive battery lasts whole day with heavy gaming and YouTube.",
+    "star_rating": 5.0,
+    "expected_tags": [
+      "Good Packaging",
+      "Good Battery Life"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-050",
+    "text": "Distorted sound at high volume, sound is muffled. Massive battery lasts whole day with heavy gaming and YouTube.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Bad Sound Quality",
+      "Good Battery Life"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-051",
+    "text": "Long battery life, very happy with standby performance.",
+    "star_rating": 4.0,
+    "expected_tags": [
+      "Good Battery Life"
+    ],
+    "scenario": "Multi-Label (1 tags)"
+  },
+  {
+    "id": "TEST-052",
+    "text": "Loud and clear vocals with deep bass, superb audio. Delivered within 24 hours by Ekart logistics. Express delivery! Worst sound quality, bass is missing completely in these earbuds.",
+    "star_rating": 5.0,
+    "expected_tags": [
+      "Good Sound Quality",
+      "Fast Delivery",
+      "Bad Sound Quality"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-053",
+    "text": "Pathetic customer support, seller not responding to return request. Low volume and crackling sound from the left speaker. Lightning fast delivery, arrived early within 24 hours.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Customer Support Issue",
+      "Bad Sound Quality",
+      "Fast Delivery"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-054",
+    "text": "Premium feel with sturdy metal frame. Good build quality. Crisp photos with stunning shots in daylight. Good camera.",
+    "star_rating": 5.0,
+    "expected_tags": [
+      "Good Build Quality",
+      "Good Camera Quality"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-055",
+    "text": "Delivered within 24 hours by Ekart logistics. Express delivery! Very well packed and safe packaging. No damage.",
+    "star_rating": 5.0,
+    "expected_tags": [
+      "Fast Delivery",
+      "Good Packaging"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-056",
+    "text": "Charging is too slow and battery heats up rapidly. Reached after 10 days! Extremely slow delivery from Flipkart.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Battery Issue",
+      "Late Delivery"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-057",
+    "text": "Camera lag is noticeable, poor camera sensor in low light. Delivered in 1 day! Super fast shipping. Excellent camera with true to life dynamic range.",
+    "star_rating": 5.0,
+    "expected_tags": [
+      "Camera Issue",
+      "Fast Delivery",
+      "Good Camera Quality"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-058",
+    "text": "The box was damaged and packaging was torn badly.",
+    "star_rating": 2.0,
+    "expected_tags": [
+      "Packaging Issue"
+    ],
+    "scenario": "Multi-Label (1 tags)"
+  },
+  {
+    "id": "TEST-059",
+    "text": "Great deal on Flipkart Big Billion Days, full value for money. Received fake item, scam seller on marketplace.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Value for Money",
+      "Fake/Counterfeit Product"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-060",
+    "text": "Took too long to reach my location in Patna. Late delivery service. Service center refused warranty claim, worst service experience.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Late Delivery",
+      "Customer Support Issue"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-061",
+    "text": "Worth every rupee spent, amazing value for money.",
+    "star_rating": 4.0,
+    "expected_tags": [
+      "Value for Money"
+    ],
+    "scenario": "Multi-Label (1 tags)"
+  },
+  {
+    "id": "TEST-062",
+    "text": "Counterfeit earbuds, first copy sent by fraud seller.",
+    "star_rating": 2.0,
+    "expected_tags": [
+      "Fake/Counterfeit Product"
+    ],
+    "scenario": "Multi-Label (1 tags)"
+  },
+  {
+    "id": "TEST-063",
+    "text": "Superb bass and crystal clear audio output. Packaging issue, broken seal on the mobile carton. Properly packed with thick carton layer, superb packing.",
+    "star_rating": 5.0,
+    "expected_tags": [
+      "Good Sound Quality",
+      "Packaging Issue",
+      "Good Packaging"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-064",
+    "text": "Worth every penny, bang for the buck purchase.",
+    "star_rating": 4.0,
+    "expected_tags": [
+      "Value for Money"
+    ],
+    "scenario": "Multi-Label (1 tags)"
+  },
+  {
+    "id": "TEST-065",
+    "text": "Very well packed and safe packaging. No damage. Phone heats up like iron while charging and playing BGMI.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Good Packaging",
+      "Heating Issue"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-066",
+    "text": "Camera lag is noticeable, poor camera sensor in low light. Phone gets hot rapidly even during simple browsing. Waited for weeks to receive the parcel. Delivery was late.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Camera Issue",
+      "Heating Issue",
+      "Late Delivery"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-067",
+    "text": "Tinny sound with no bass at all. Terrible audio. Neat and secure packaging with heavy bubble wrap.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Bad Sound Quality",
+      "Good Packaging"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-068",
+    "text": "Excellent camera with true to life dynamic range.",
+    "star_rating": 4.0,
+    "expected_tags": [
+      "Good Camera Quality"
+    ],
+    "scenario": "Multi-Label (1 tags)"
+  },
+  {
+    "id": "TEST-069",
+    "text": "Delivered in 1 day! Super fast shipping. Excellent camera with true to life dynamic range. Delivery delay was unbearable. Courier delayed the package without reason.",
+    "star_rating": 5.0,
+    "expected_tags": [
+      "Fast Delivery",
+      "Good Camera Quality",
+      "Late Delivery"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-070",
+    "text": "Pathetic packing from seller, box was completely open. Phone gets hot rapidly even during simple browsing. Substandard material used, feels very flimsy and fragile.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Packaging Issue",
+      "Heating Issue",
+      "Bad Build Quality"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-071",
+    "text": "Pathetic packing from seller, box was completely open. Waste of money, totally cheated by marketing hype.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Packaging Issue",
+      "Overpriced"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-072",
+    "text": "Lightning fast delivery, arrived early within 24 hours. Battery drains within 4 hours of normal usage. Battery problem.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Fast Delivery",
+      "Battery Issue"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-073",
+    "text": "Worth every rupee spent, amazing value for money. Solid battery backup, battery lasts 2 days on single charge.",
+    "star_rating": 5.0,
+    "expected_tags": [
+      "Value for Money",
+      "Good Battery Life"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-074",
+    "text": "Clear pictures and portrait mode is great. Awesome camera. Pathetic customer support, seller not responding to return request.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Good Camera Quality",
+      "Customer Support Issue"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-075",
+    "text": "Tinny sound with no bass at all. Terrible audio. Huge battery, battery backup is superb and charges in 30 mins.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Bad Sound Quality",
+      "Good Battery Life"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-076",
+    "text": "No bubble wrap inside, crushed package arrived. Feels premium in hands, ergonomic design and robust build.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Packaging Issue",
+      "Good Build Quality"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-077",
+    "text": "Original seal intact, excellent packaging by Flipkart seller. Distorted sound at high volume, sound is muffled.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Good Packaging",
+      "Bad Sound Quality"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-078",
+    "text": "Delivered in 1 day! Super fast shipping. Took too long to reach my location in Patna. Late delivery service.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Fast Delivery",
+      "Late Delivery"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-079",
+    "text": "Original seal intact, excellent packaging by Flipkart seller. Cheap plastic body, flimsy buttons that rattle.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Good Packaging",
+      "Bad Build Quality"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-080",
+    "text": "Received fake item, scam seller on marketplace. Crisp photos with stunning shots in daylight. Good camera. Terrible photos with washed out colors. Camera issue.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Fake/Counterfeit Product",
+      "Good Camera Quality",
+      "Camera Issue"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-081",
+    "text": "Worst camera performance, unusable in low light. Low volume and crackling sound from the left speaker.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Camera Issue",
+      "Bad Sound Quality"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-082",
+    "text": "Securely packed item arrived in pristine condition. Creaking body and loose volume buttons. Defective body.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Good Packaging",
+      "Bad Build Quality"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-083",
+    "text": "Phone heats up like iron while charging and playing BGMI. Creaking body and loose volume buttons. Defective body.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Heating Issue",
+      "Bad Build Quality"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-084",
+    "text": "Phone heats up like iron while charging and playing BGMI. Lookalike product, clearly a clone product and not original. Worst camera performance, unusable in low light.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Heating Issue",
+      "Fake/Counterfeit Product",
+      "Camera Issue"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-085",
+    "text": "Feels premium in hands, ergonomic design and robust build. Delivered in 1 day! Super fast shipping.",
+    "star_rating": 5.0,
+    "expected_tags": [
+      "Good Build Quality",
+      "Fast Delivery"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-086",
+    "text": "Great deal on Flipkart Big Billion Days, full value for money. Warranty not honored by brand service center.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Value for Money",
+      "Customer Support Issue"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-087",
+    "text": "Long battery life, very happy with standby performance. Crisp photos with stunning shots in daylight. Good camera.",
+    "star_rating": 5.0,
+    "expected_tags": [
+      "Good Battery Life",
+      "Good Camera Quality"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-088",
+    "text": "Pathetic packing from seller, box was completely open. Sound quality is poor and mic is not working properly. Waste of money, totally cheated by marketing hype.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Packaging Issue",
+      "Bad Sound Quality",
+      "Overpriced"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-089",
+    "text": "Lookalike product, clearly a clone product and not original. Warranty not honored by brand service center.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Fake/Counterfeit Product",
+      "Customer Support Issue"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-090",
+    "text": "Not worth the money at 25000 INR, too expensive. Charging is too slow and battery heats up rapidly. Distorted sound at high volume, sound is muffled.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Overpriced",
+      "Battery Issue",
+      "Bad Sound Quality"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-091",
+    "text": "Feels premium in hands, ergonomic design and robust build.",
+    "star_rating": 4.0,
+    "expected_tags": [
+      "Good Build Quality"
+    ],
+    "scenario": "Multi-Label (1 tags)"
+  },
+  {
+    "id": "TEST-092",
+    "text": "Sturdy and durable build, feels very premium. Duplicate phone, not original packaging and fake IMEI.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Good Build Quality",
+      "Fake/Counterfeit Product"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-093",
+    "text": "Securely packed item arrived in pristine condition.",
+    "star_rating": 4.0,
+    "expected_tags": [
+      "Good Packaging"
+    ],
+    "scenario": "Multi-Label (1 tags)"
+  },
+  {
+    "id": "TEST-094",
+    "text": "Charging is too slow and battery heats up rapidly. Terrible photos with washed out colors. Camera issue.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Battery Issue",
+      "Camera Issue"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-095",
+    "text": "Worst battery backup, battery percentage drops by 20% in standby.",
+    "star_rating": 2.0,
+    "expected_tags": [
+      "Battery Issue"
+    ],
+    "scenario": "Multi-Label (1 tags)"
+  },
+  {
+    "id": "TEST-096",
+    "text": "Blurry photos and grainy pictures in indoor lighting. Budget friendly device with flagship specs. Worth the price. Premium feel with sturdy metal frame. Good build quality.",
+    "star_rating": 5.0,
+    "expected_tags": [
+      "Camera Issue",
+      "Value for Money",
+      "Good Build Quality"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-097",
+    "text": "Crisp photos with stunning shots in daylight. Good camera. Completely overpriced for these specs, waste of money. Received fake product! Duplicate item with no serial number.",
+    "star_rating": 1.0,
+    "expected_tags": [
+      "Good Camera Quality",
+      "Overpriced",
+      "Fake/Counterfeit Product"
+    ],
+    "scenario": "Multi-Label (3 tags)"
+  },
+  {
+    "id": "TEST-098",
+    "text": "Battery drains within 4 hours of normal usage. Battery problem. Crystal clear audio with punchy bass. Awesome sound quality.",
+    "star_rating": 3.0,
+    "expected_tags": [
+      "Battery Issue",
+      "Good Sound Quality"
+    ],
+    "scenario": "Multi-Label (2 tags)"
+  },
+  {
+    "id": "TEST-099",
+    "text": "Speedy delivery and received in just 2 days.",
+    "star_rating": 4.0,
+    "expected_tags": [
+      "Fast Delivery"
+    ],
+    "scenario": "Multi-Label (1 tags)"
+  },
+  {
+    "id": "TEST-100",
+    "text": "Major heating issue, device gets very hot during video calls.",
+    "star_rating": 2.0,
+    "expected_tags": [
+      "Heating Issue"
+    ],
+    "scenario": "Multi-Label (1 tags)"
+  }
+]

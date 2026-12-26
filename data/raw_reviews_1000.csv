@@ -1,0 +1,1001 @@
+review_id,product_name,product_category,star_rating,review_text,tags
+REV-IN-0001,Realme Narzo 60x 5G,Mobile Phone,4,"Solid build and tough body, looks sleek and durable. 😍",Good Build Quality
+REV-IN-0002,Boult Audio Z40 Ultra,Wireless Earbuds,4,Total paisa vasool! Best phone in this price segment. 👌,Value for Money
+REV-IN-0003,Redmi Note 13 Pro 5G,Mobile Phone,4,"Great deal on Flipkart Big Billion Days, full value for money. However, Sound is amazing, crisp sound and immersive sound stage.",Value for Money;Good Sound Quality
+REV-IN-0004,Samsung Galaxy M34 5G,Mobile Phone,1.0,Phone heats up like iron while charging and playing BGMI.,Heating Issue
+REV-IN-0005,Noise Pulse 2 Max Smartwatch,Wearable,2,"Speedy delivery and received in just 2 days.. Not worth the money at 25000 INR, too expensive. 😤",Fast Delivery;Overpriced
+REV-IN-0006,Realme Narzo 60x 5G,Mobile Phone,4,"Sound is amazing, crisp sound and immersive sound stage.",Good Sound Quality
+REV-IN-0007,Realme Buds Air 5 Pro,Wireless Earbuds,2,Terrible photos with washed out colors. Camera issue.,Camera Issue
+REV-IN-0008,Realme Narzo 60x 5G,Mobile Phone,5.0,"Solid battery backup, battery lasts 2 days on single charge.. Great sound quality, top notch audio clarity during calls. ⭐⭐⭐⭐⭐",Good Battery Life;Good Sound Quality
+REV-IN-0009,Redmi Note 13 Pro 5G,Mobile Phone,5.0,"Came before time in safe package, very prompt delivery. 👌",Fast Delivery
+REV-IN-0010,Fastrack Limitless FS1 Pro,Wearable,1.0,"Heats during gaming, excessive heat makes it uncomfortable. However, Sound quality is poor and mic is not working properly.. Duplicate phone, not original packaging and fake IMEI.",Heating Issue;Bad Sound Quality;Fake/Counterfeit Product
+REV-IN-0011,Realme Buds Air 5 Pro,Wireless Earbuds,3,"Superb camera with natural colors and sharp images. However, Front camera bad, pictures look blurry and pixelated. However, Neat and secure packaging with heavy bubble wrap.",Good Camera Quality;Camera Issue;Good Packaging
+REV-IN-0012,Realme Narzo 60x 5G,Mobile Phone,2,"Waste of rupees, overpriced compared to competitors.",Overpriced
+REV-IN-0013,Redmi Note 13 Pro 5G,Mobile Phone,4,"Very well packed and safe packaging. No damage. However, Feels premium in hands, ergonomic design and robust build.",Good Packaging;Good Build Quality
+REV-IN-0014,boAt Airdopes 141 ANC,Wireless Earbuds,5.0,"Excellent battery life, great battery backup for students. And Securely packed item arrived in pristine condition. However, Worth every rupee spent, amazing value for money.",Good Battery Life;Good Packaging;Value for Money
+REV-IN-0015,Boult Audio Z40 Ultra,Wireless Earbuds,1.0,"Phone heats up like iron while charging and playing BGMI.. Rude customer care and replacement request rejected without cause. Also, The courier was delayed by 5 days, delivery boy was very late. ⭐",Heating Issue;Customer Support Issue;Late Delivery
+REV-IN-0016,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Worst battery backup, battery percentage drops by 20% in standby.. Rude customer care and replacement request rejected without cause.",Battery Issue;Customer Support Issue
+REV-IN-0017,Boult Audio Z40 Ultra,Wireless Earbuds,2,Sound quality is poor and mic is not working properly.. Creaking body and loose volume buttons. Defective body.,Bad Sound Quality;Bad Build Quality
+REV-IN-0018,Realme Narzo 60x 5G,Mobile Phone,4,Superb bass and crystal clear audio output. 🔥,Good Sound Quality
+REV-IN-0019,Redmi Note 13 Pro 5G,Mobile Phone,2,"No bubble wrap inside, crushed package arrived. Moreover, Superb bass and crystal clear audio output. However, Worst battery backup, battery percentage drops by 20% in standby.",Packaging Issue;Good Sound Quality;Battery Issue
+REV-IN-0020,OnePlus Nord CE 3 Lite,Mobile Phone,5.0,Budget friendly device with flagship specs. Worth the price.,Value for Money
+REV-IN-0021,Redmi Note 13 Pro 5G,Mobile Phone,4,"Bahut badiya product! Properly packed with thick carton layer, superb packing. However, Came before time in safe package, very prompt delivery. 💯",Good Packaging;Fast Delivery
+REV-IN-0022,Samsung Galaxy M34 5G,Mobile Phone,5.0,Crystal clear audio with punchy bass. Awesome sound quality.,Good Sound Quality
+REV-IN-0023,Realme Narzo 60x 5G,Mobile Phone,1.0,"The courier was delayed by 5 days, delivery boy was very late. ⭐",Late Delivery
+REV-IN-0024,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Huge battery, battery backup is superb and charges in 30 mins.. Great camera quality, takes crisp and clear pictures. Moreover, Delivery delay was unbearable. Courier delayed the package without reason. ❤️",Good Battery Life;Good Camera Quality;Late Delivery
+REV-IN-0025,Redmi Note 13 Pro 5G,Mobile Phone,3,Delivered in 1 day! Super fast shipping.. Phone gets hot rapidly even during simple browsing.,Fast Delivery;Heating Issue
+REV-IN-0026,Redmi Note 13 Pro 5G,Mobile Phone,4,"Pathetic packing from seller, box was completely open. However, Solid battery backup, battery lasts 2 days on single charge.. Delivered in 1 day! Super fast shipping.",Packaging Issue;Good Battery Life;Fast Delivery
+REV-IN-0027,Realme Buds Air 5 Pro,Wireless Earbuds,1.0,"Duplicate phone, not original packaging and fake IMEI. And Overheating problem observed within 15 minutes of camera usage.",Fake/Counterfeit Product;Heating Issue
+REV-IN-0028,boAt Airdopes 141 ANC,Wireless Earbuds,2,"No bubble wrap inside, crushed package arrived. Also, Waited for weeks to receive the parcel. Delivery was late.",Packaging Issue;Late Delivery
+REV-IN-0029,Samsung Galaxy M34 5G,Mobile Phone,4,"Seal was broken and dented box received. Poor packaging.. Great sound quality, top notch audio clarity during calls. Also, Excellent battery life, great battery backup for students.",Packaging Issue;Good Sound Quality;Good Battery Life
+REV-IN-0030,Realme Narzo 60x 5G,Mobile Phone,4,"Battery drains within 4 hours of normal usage. Battery problem.. Sturdy and durable build, feels very premium. However, Came before time in safe package, very prompt delivery.",Battery Issue;Good Build Quality;Fast Delivery
+REV-IN-0031,boAt Airdopes 141 ANC,Wireless Earbuds,5.0,"Premium feel with sturdy metal frame. Good build quality. Also, Delivered within 24 hours by Ekart logistics. Express delivery! 👍",Good Build Quality;Fast Delivery
+REV-IN-0032,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Very disappointed with this purchase. Waste of rupees, overpriced compared to competitors.",Overpriced
+REV-IN-0033,Realme Narzo 60x 5G,Mobile Phone,3,"Battery dying quickly after 2 days. Battery discharge issue. Also, Speedy delivery and received in just 2 days. And Great deal on Flipkart Big Billion Days, full value for money.",Battery Issue;Fast Delivery;Value for Money
+REV-IN-0034,Redmi Note 13 Pro 5G,Mobile Phone,3,"Low volume and crackling sound from the left speaker. However, Superb bass and crystal clear audio output. However, Phone gets hot rapidly even during simple browsing.",Bad Sound Quality;Good Sound Quality;Heating Issue
+REV-IN-0035,Samsung Galaxy M34 5G,Mobile Phone,3,"Reached after 10 days! Extremely slow delivery from Flipkart. Also, Solid battery backup, battery lasts 2 days on single charge. Moreover, Terrible photos with washed out colors. Camera issue.",Late Delivery;Good Battery Life;Camera Issue
+REV-IN-0036,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Waste of money, totally cheated by marketing hype.",Overpriced
+REV-IN-0037,OnePlus Nord CE 3 Lite,Mobile Phone,2,Sound quality is poor and mic is not working properly. 👎,Bad Sound Quality
+REV-IN-0038,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Received fake item, scam seller on marketplace.",Fake/Counterfeit Product
+REV-IN-0039,Redmi Note 13 Pro 5G,Mobile Phone,5.0,"Solid build and tough body, looks sleek and durable.",Good Build Quality
+REV-IN-0040,Realme Narzo 60x 5G,Mobile Phone,2,"Very disappointed with this purchase. Front camera bad, pictures look blurry and pixelated. Moreover, Phone gets hot rapidly even during simple browsing.",Camera Issue;Heating Issue
+REV-IN-0041,Redmi Note 13 Pro 5G,Mobile Phone,2,Reached after 10 days! Extremely slow delivery from Flipkart. And Low volume and crackling sound from the left speaker.,Late Delivery;Bad Sound Quality
+REV-IN-0042,Realme Narzo 60x 5G,Mobile Phone,2,"Very disappointed with this purchase. Substandard material used, feels very flimsy and fragile. And Received fake item, scam seller on marketplace.",Bad Build Quality;Fake/Counterfeit Product
+REV-IN-0043,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Huge battery, battery backup is superb and charges in 30 mins. And Cheap plastic body, flimsy buttons that rattle. ⭐⭐⭐⭐⭐",Good Battery Life;Bad Build Quality
+REV-IN-0044,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,"Counterfeit earbuds, first copy sent by fraud seller.. Pathetic customer support, seller not responding to return request.",Fake/Counterfeit Product;Customer Support Issue
+REV-IN-0045,Realme Narzo 60x 5G,Mobile Phone,2,"Loud and clear vocals with deep bass, superb audio. Also, Fragile back panel with scratches out of the box. Poor build. ⭐",Good Sound Quality;Bad Build Quality
+REV-IN-0046,Realme Narzo 60x 5G,Mobile Phone,3,"Sound quality is poor and mic is not working properly. Also, Superb camera with natural colors and sharp images.",Bad Sound Quality;Good Camera Quality
+REV-IN-0047,Realme Narzo 60x 5G,Mobile Phone,5.0,"Bahut badiya product! Superb bass and crystal clear audio output. However, Massive battery lasts whole day with heavy gaming and YouTube.",Good Sound Quality;Good Battery Life
+REV-IN-0048,Samsung Galaxy M34 5G,Mobile Phone,2,"Very disappointed with this purchase. Received fake item, scam seller on marketplace.. Phone gets hot rapidly even during simple browsing.",Fake/Counterfeit Product;Heating Issue
+REV-IN-0049,Mi 20000mAh Power Bank 3i,Electronics Accessory,5.0,"Superb bass and crystal clear audio output. Moreover, Solid build and tough body, looks sleek and durable. ❤️",Good Sound Quality;Good Build Quality
+REV-IN-0050,Noise Pulse 2 Max Smartwatch,Wearable,1.0,"Packaging issue, broken seal on the mobile carton. 💔",Packaging Issue
+REV-IN-0051,Realme Narzo 60x 5G,Mobile Phone,2,Phone gets hot rapidly even during simple browsing.,Heating Issue
+REV-IN-0052,Realme Buds Air 5 Pro,Wireless Earbuds,2,Waited for weeks to receive the parcel. Delivery was late.,Late Delivery
+REV-IN-0053,boAt Airdopes 141 ANC,Wireless Earbuds,4,"Great deal on Flipkart Big Billion Days, full value for money. Moreover, Sound is amazing, crisp sound and immersive sound stage. ⭐⭐⭐⭐⭐",Value for Money;Good Sound Quality
+REV-IN-0054,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Very disappointed with this purchase. Waste of rupees, overpriced compared to competitors.. Battery drains within 4 hours of normal usage. Battery problem.",Overpriced;Battery Issue
+REV-IN-0055,Realme Buds Air 5 Pro,Wireless Earbuds,1.0,"Not worth the price, high price low quality components. 😤",Overpriced
+REV-IN-0056,Noise Pulse 2 Max Smartwatch,Wearable,5.0,Clear pictures and portrait mode is great. Awesome camera. 😍,Good Camera Quality
+REV-IN-0057,Boult Audio Z40 Ultra,Wireless Earbuds,2,Terrible photos with washed out colors. Camera issue. 😡,Camera Issue
+REV-IN-0058,OnePlus Nord CE 3 Lite,Mobile Phone,1.0,Waited for weeks to receive the parcel. Delivery was late. ⭐,Late Delivery
+REV-IN-0059,Fastrack Limitless FS1 Pro,Wearable,3,"Waste of money, totally cheated by marketing hype. And Sturdy and durable build, feels very premium. Also, Crisp photos with stunning shots in daylight. Good camera.",Overpriced;Good Build Quality;Good Camera Quality
+REV-IN-0060,Fastrack Limitless FS1 Pro,Wearable,3,"Superb camera with natural colors and sharp images. However, Lookalike product, clearly a clone product and not original. ❌",Good Camera Quality;Fake/Counterfeit Product
+REV-IN-0061,Fastrack Limitless FS1 Pro,Wearable,3,"Very disappointed with this purchase. Speedy delivery and received in just 2 days.. Camera lag is noticeable, poor camera sensor in low light.",Fast Delivery;Camera Issue
+REV-IN-0062,Realme Buds Air 5 Pro,Wireless Earbuds,5.0,"Very well packed and safe packaging. No damage. However, Great deal on Flipkart Big Billion Days, full value for money.",Good Packaging;Value for Money
+REV-IN-0063,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Helpless support team, no response from seller for 10 days. And Waste of rupees, overpriced compared to competitors.",Customer Support Issue;Overpriced
+REV-IN-0064,Realme Narzo 60x 5G,Mobile Phone,2,"Not worth the price, high price low quality components.",Overpriced
+REV-IN-0065,Noise Pulse 2 Max Smartwatch,Wearable,2,"Major heating issue, device gets very hot during video calls. ❌",Heating Issue
+REV-IN-0066,Fastrack Limitless FS1 Pro,Wearable,2,"Sturdy and durable build, feels very premium. Moreover, The courier was delayed by 5 days, delivery boy was very late.",Good Build Quality;Late Delivery
+REV-IN-0067,Mi 20000mAh Power Bank 3i,Electronics Accessory,1.0,"Pathetic customer support, seller not responding to return request. Moreover, Waste of money, totally cheated by marketing hype.",Customer Support Issue;Overpriced
+REV-IN-0068,Fastrack Limitless FS1 Pro,Wearable,2,"Duplicate phone, not original packaging and fake IMEI.",Fake/Counterfeit Product
+REV-IN-0069,Noise Pulse 2 Max Smartwatch,Wearable,3,"Feels premium in hands, ergonomic design and robust build. However, Cheap plastic body, flimsy buttons that rattle.",Good Build Quality;Bad Build Quality
+REV-IN-0070,Samsung Galaxy M34 5G,Mobile Phone,2,Rude customer care and replacement request rejected without cause.,Customer Support Issue
+REV-IN-0071,Fastrack Limitless FS1 Pro,Wearable,5.0,"Original seal intact, excellent packaging by Flipkart seller. 👍",Good Packaging
+REV-IN-0072,Boult Audio Z40 Ultra,Wireless Earbuds,5.0,Delivered in 1 day! Super fast shipping. 👍,Fast Delivery
+REV-IN-0073,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,Waited for weeks to receive the parcel. Delivery was late.,Late Delivery
+REV-IN-0074,Samsung Galaxy M34 5G,Mobile Phone,4,"Bahut badiya product! Premium feel with sturdy metal frame. Good build quality. Also, Helpless support team, no response from seller for 10 days. However, Speedy delivery and received in just 2 days. ❤️",Good Build Quality;Customer Support Issue;Fast Delivery
+REV-IN-0075,OnePlus Nord CE 3 Lite,Mobile Phone,5.0,"Worth every penny, bang for the buck purchase.",Value for Money
+REV-IN-0076,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Waste of money, totally cheated by marketing hype.",Overpriced
+REV-IN-0077,Fastrack Limitless FS1 Pro,Wearable,5.0,"Bahut badiya product! Original seal intact, excellent packaging by Flipkart seller. 😍",Good Packaging
+REV-IN-0078,Samsung Galaxy M34 5G,Mobile Phone,4,"Huge battery, battery backup is superb and charges in 30 mins. And Waited for weeks to receive the parcel. Delivery was late. ❤️",Good Battery Life;Late Delivery
+REV-IN-0079,Mi 20000mAh Power Bank 3i,Electronics Accessory,5.0,"Sound is amazing, crisp sound and immersive sound stage.",Good Sound Quality
+REV-IN-0080,OnePlus Nord CE 3 Lite,Mobile Phone,5.0,"Bahut badiya product! Loud and clear vocals with deep bass, superb audio.",Good Sound Quality
+REV-IN-0081,Samsung Galaxy M34 5G,Mobile Phone,2,"Cheap plastic body, flimsy buttons that rattle. Moreover, Waste of money, totally cheated by marketing hype.",Bad Build Quality;Overpriced
+REV-IN-0082,Mi 20000mAh Power Bank 3i,Electronics Accessory,5.0,Delivered within 24 hours by Ekart logistics. Express delivery!,Fast Delivery
+REV-IN-0083,Realme Narzo 60x 5G,Mobile Phone,2,Reached after 10 days! Extremely slow delivery from Flipkart. 💔,Late Delivery
+REV-IN-0084,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,"Huge battery, battery backup is superb and charges in 30 mins. And Great deal on Flipkart Big Billion Days, full value for money. Also, Heats during gaming, excessive heat makes it uncomfortable.",Good Battery Life;Value for Money;Heating Issue
+REV-IN-0085,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,Excellent camera with true to life dynamic range.,Good Camera Quality
+REV-IN-0086,Noise Pulse 2 Max Smartwatch,Wearable,4,Excellent camera with true to life dynamic range.,Good Camera Quality
+REV-IN-0087,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Duplicate phone, not original packaging and fake IMEI.",Fake/Counterfeit Product
+REV-IN-0088,Redmi Note 13 Pro 5G,Mobile Phone,2,Battery dying quickly after 2 days. Battery discharge issue.,Battery Issue
+REV-IN-0089,Redmi Note 13 Pro 5G,Mobile Phone,3,"Superb bass and crystal clear audio output. Also, Long battery life, very happy with standby performance. Moreover, Battery drains within 4 hours of normal usage. Battery problem.",Good Sound Quality;Good Battery Life;Battery Issue
+REV-IN-0090,Samsung Galaxy M34 5G,Mobile Phone,3,"Substandard material used, feels very flimsy and fragile. Moreover, High quality material and great finishing all around.",Bad Build Quality;Good Build Quality
+REV-IN-0091,Fastrack Limitless FS1 Pro,Wearable,2,Battery dying quickly after 2 days. Battery discharge issue. And Seal was broken and dented box received. Poor packaging.,Battery Issue;Packaging Issue
+REV-IN-0092,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Helpless support team, no response from seller for 10 days. And Charging is too slow and battery heats up rapidly.",Customer Support Issue;Battery Issue
+REV-IN-0093,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,"Sound quality is poor and mic is not working properly. Moreover, Great sound quality, top notch audio clarity during calls. Moreover, Creaking body and loose volume buttons. Defective body.",Bad Sound Quality;Good Sound Quality;Bad Build Quality
+REV-IN-0094,Samsung Galaxy M34 5G,Mobile Phone,3,"Very disappointed with this purchase. Speedy delivery and received in just 2 days. Moreover, Battery dying quickly after 2 days. Battery discharge issue. ⭐",Fast Delivery;Battery Issue
+REV-IN-0095,Samsung Galaxy M34 5G,Mobile Phone,2,Battery drains within 4 hours of normal usage. Battery problem.,Battery Issue
+REV-IN-0096,Fastrack Limitless FS1 Pro,Wearable,2,"Very disappointed with this purchase. Pathetic packing from seller, box was completely open. Moreover, Overheating problem observed within 15 minutes of camera usage.",Packaging Issue;Heating Issue
+REV-IN-0097,Realme Narzo 60x 5G,Mobile Phone,2,Fragile back panel with scratches out of the box. Poor build. 👎,Bad Build Quality
+REV-IN-0098,Realme Narzo 60x 5G,Mobile Phone,1.0,"Very disappointed with this purchase. Cheap plastic body, flimsy buttons that rattle.",Bad Build Quality
+REV-IN-0099,Noise Pulse 2 Max Smartwatch,Wearable,2,"Poor battery backup, doesn't last even half a day.",Battery Issue
+REV-IN-0100,Samsung Galaxy M34 5G,Mobile Phone,2,"Pathetic packing from seller, box was completely open.",Packaging Issue
+REV-IN-0101,Fastrack Limitless FS1 Pro,Wearable,2,"Waste of money, totally cheated by marketing hype. 😡",Overpriced
+REV-IN-0102,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,"Bahut badiya product! Excellent battery life, great battery backup for students. And Seal was broken and dented box received. Poor packaging. Moreover, Great sound quality, top notch audio clarity during calls.",Good Battery Life;Packaging Issue;Good Sound Quality
+REV-IN-0103,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Securely packed item arrived in pristine condition. Moreover, Superb bass and crystal clear audio output. And Worst sound quality, bass is missing completely in these earbuds. 🔥",Good Packaging;Good Sound Quality;Bad Sound Quality
+REV-IN-0104,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,"Poor finishing with uneven edges, cheap plastic look. However, Loud and clear vocals with deep bass, superb audio.",Bad Build Quality;Good Sound Quality
+REV-IN-0105,Samsung Galaxy M34 5G,Mobile Phone,3,"Delivered within 24 hours by Ekart logistics. Express delivery! However, Poor finishing with uneven edges, cheap plastic look. ❌",Fast Delivery;Bad Build Quality
+REV-IN-0106,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Worst battery backup, battery percentage drops by 20% in standby.",Battery Issue
+REV-IN-0107,Samsung Galaxy M34 5G,Mobile Phone,2,Rude customer care and replacement request rejected without cause.,Customer Support Issue
+REV-IN-0108,Mi 20000mAh Power Bank 3i,Electronics Accessory,3,"Charging is too slow and battery heats up rapidly. And Sound is amazing, crisp sound and immersive sound stage.. Great deal on Flipkart Big Billion Days, full value for money. 😤",Battery Issue;Good Sound Quality;Value for Money
+REV-IN-0109,boAt Airdopes 141 ANC,Wireless Earbuds,4,Terrible photos with washed out colors. Camera issue.. Neat and secure packaging with heavy bubble wrap.,Camera Issue;Good Packaging
+REV-IN-0110,Realme Narzo 60x 5G,Mobile Phone,1.0,"Not worth the money at 25000 INR, too expensive. Also, Fragile back panel with scratches out of the box. Poor build.",Overpriced;Bad Build Quality
+REV-IN-0111,Realme Narzo 60x 5G,Mobile Phone,2,Charging is too slow and battery heats up rapidly.,Battery Issue
+REV-IN-0112,Boult Audio Z40 Ultra,Wireless Earbuds,2,Charging is too slow and battery heats up rapidly. ⭐,Battery Issue
+REV-IN-0113,boAt Airdopes 141 ANC,Wireless Earbuds,2,Terrible photos with washed out colors. Camera issue.,Camera Issue
+REV-IN-0114,Noise Pulse 2 Max Smartwatch,Wearable,2,"Worst camera performance, unusable in low light.",Camera Issue
+REV-IN-0115,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Not worth the price, high price low quality components. However, Pathetic packing from seller, box was completely open. However, Phone heats up like iron while charging and playing BGMI.",Overpriced;Packaging Issue;Heating Issue
+REV-IN-0116,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Distorted sound at high volume, sound is muffled.",Bad Sound Quality
+REV-IN-0117,Fastrack Limitless FS1 Pro,Wearable,2,"Very disappointed with this purchase. Poor battery backup, doesn't last even half a day. 💔",Battery Issue
+REV-IN-0118,Redmi Note 13 Pro 5G,Mobile Phone,2,Very disappointed with this purchase. Terrible photos with washed out colors. Camera issue.,Camera Issue
+REV-IN-0119,Redmi Note 13 Pro 5G,Mobile Phone,4,"Worth every penny, bang for the buck purchase.",Value for Money
+REV-IN-0120,Noise Pulse 2 Max Smartwatch,Wearable,2,"Securely packed item arrived in pristine condition.. Waste of rupees, overpriced compared to competitors.",Good Packaging;Overpriced
+REV-IN-0121,Redmi Note 13 Pro 5G,Mobile Phone,2,"Helpless support team, no response from seller for 10 days.",Customer Support Issue
+REV-IN-0122,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,Seal was broken and dented box received. Poor packaging. 💔,Packaging Issue
+REV-IN-0123,Fastrack Limitless FS1 Pro,Wearable,4,Bahut badiya product! Phone gets hot rapidly even during simple browsing.. Clear pictures and portrait mode is great. Awesome camera.,Heating Issue;Good Camera Quality
+REV-IN-0124,Realme Narzo 60x 5G,Mobile Phone,4,"Distorted sound at high volume, sound is muffled. Also, Budget friendly device with flagship specs. Worth the price. And Great sound quality, top notch audio clarity during calls.",Bad Sound Quality;Value for Money;Good Sound Quality
+REV-IN-0125,Noise Pulse 2 Max Smartwatch,Wearable,2,"Pathetic customer support, seller not responding to return request.. No bubble wrap inside, crushed package arrived. Also, Came before time in safe package, very prompt delivery.",Customer Support Issue;Packaging Issue;Fast Delivery
+REV-IN-0126,Noise Pulse 2 Max Smartwatch,Wearable,4,"Bahut badiya product! Great deal on Flipkart Big Billion Days, full value for money.. Blurry photos and grainy pictures in indoor lighting.",Value for Money;Camera Issue
+REV-IN-0127,Boult Audio Z40 Ultra,Wireless Earbuds,1.0,"Service center refused warranty claim, worst service experience.",Customer Support Issue
+REV-IN-0128,Realme Narzo 60x 5G,Mobile Phone,5.0,"Bahut badiya product! Superb bass and crystal clear audio output.. Worth every penny, bang for the buck purchase. ❤️",Good Sound Quality;Value for Money
+REV-IN-0129,boAt Airdopes 141 ANC,Wireless Earbuds,1.0,"Very disappointed with this purchase. Creaking body and loose volume buttons. Defective body.. Major heating issue, device gets very hot during video calls.",Bad Build Quality;Heating Issue
+REV-IN-0130,Redmi Note 13 Pro 5G,Mobile Phone,2,"Counterfeit earbuds, first copy sent by fraud seller.",Fake/Counterfeit Product
+REV-IN-0131,Noise Pulse 2 Max Smartwatch,Wearable,2,Very disappointed with this purchase. Phone gets hot rapidly even during simple browsing. 😡,Heating Issue
+REV-IN-0132,Fastrack Limitless FS1 Pro,Wearable,2,Seal was broken and dented box received. Poor packaging.,Packaging Issue
+REV-IN-0133,Mi 20000mAh Power Bank 3i,Electronics Accessory,1.0,Very disappointed with this purchase. Tinny sound with no bass at all. Terrible audio.,Bad Sound Quality
+REV-IN-0134,Fastrack Limitless FS1 Pro,Wearable,3,"Fragile back panel with scratches out of the box. Poor build. Also, Speedy delivery and received in just 2 days. ⚠️",Bad Build Quality;Fast Delivery
+REV-IN-0135,boAt Airdopes 141 ANC,Wireless Earbuds,5.0,Bahut badiya product! Neat and secure packaging with heavy bubble wrap.,Good Packaging
+REV-IN-0136,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Bahut badiya product! Crystal clear audio with punchy bass. Awesome sound quality. Also, Blurry photos and grainy pictures in indoor lighting.",Good Sound Quality;Camera Issue
+REV-IN-0137,Noise Pulse 2 Max Smartwatch,Wearable,4,"Clear pictures and portrait mode is great. Awesome camera. And Great deal on Flipkart Big Billion Days, full value for money. 💯",Good Camera Quality;Value for Money
+REV-IN-0138,Noise Pulse 2 Max Smartwatch,Wearable,5.0,"Original seal intact, excellent packaging by Flipkart seller.",Good Packaging
+REV-IN-0139,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Major heating issue, device gets very hot during video calls.. Superb bass and crystal clear audio output. However, Massive battery lasts whole day with heavy gaming and YouTube.",Heating Issue;Good Sound Quality;Good Battery Life
+REV-IN-0140,Samsung Galaxy M34 5G,Mobile Phone,1.0,Battery dying quickly after 2 days. Battery discharge issue. 💔,Battery Issue
+REV-IN-0141,Realme Narzo 60x 5G,Mobile Phone,2,"Helpless support team, no response from seller for 10 days.",Customer Support Issue
+REV-IN-0142,Fastrack Limitless FS1 Pro,Wearable,2,"Major heating issue, device gets very hot during video calls. Moreover, Received fake product! Duplicate item with no serial number.",Heating Issue;Fake/Counterfeit Product
+REV-IN-0143,Fastrack Limitless FS1 Pro,Wearable,2,Very disappointed with this purchase. Received fake product! Duplicate item with no serial number.,Fake/Counterfeit Product
+REV-IN-0144,Noise Pulse 2 Max Smartwatch,Wearable,2,"Pathetic packing from seller, box was completely open. Moreover, Lookalike product, clearly a clone product and not original.",Packaging Issue;Fake/Counterfeit Product
+REV-IN-0145,Redmi Note 13 Pro 5G,Mobile Phone,2,"Very disappointed with this purchase. Worst sound quality, bass is missing completely in these earbuds.",Bad Sound Quality
+REV-IN-0146,Redmi Note 13 Pro 5G,Mobile Phone,2,"Phone gets hot rapidly even during simple browsing. However, Packaging issue, broken seal on the mobile carton.",Heating Issue;Packaging Issue
+REV-IN-0147,Boult Audio Z40 Ultra,Wireless Earbuds,4,"Bahut badiya product! Excellent battery life, great battery backup for students. And Front camera bad, pictures look blurry and pixelated.",Good Battery Life;Camera Issue
+REV-IN-0148,Noise Pulse 2 Max Smartwatch,Wearable,5.0,Securely packed item arrived in pristine condition.,Good Packaging
+REV-IN-0149,Fastrack Limitless FS1 Pro,Wearable,2,"Major heating issue, device gets very hot during video calls.. Seal was broken and dented box received. Poor packaging. Also, Substandard material used, feels very flimsy and fragile.",Heating Issue;Packaging Issue;Bad Build Quality
+REV-IN-0150,Noise Pulse 2 Max Smartwatch,Wearable,2,"Received fake item, scam seller on marketplace. And Seal was broken and dented box received. Poor packaging.",Fake/Counterfeit Product;Packaging Issue
+REV-IN-0151,Noise Pulse 2 Max Smartwatch,Wearable,3,"Service center refused warranty claim, worst service experience.. Low volume and crackling sound from the left speaker.. Neat and secure packaging with heavy bubble wrap. 😤",Customer Support Issue;Bad Sound Quality;Good Packaging
+REV-IN-0152,Fastrack Limitless FS1 Pro,Wearable,4,Superb camera with natural colors and sharp images. 👍,Good Camera Quality
+REV-IN-0153,Redmi Note 13 Pro 5G,Mobile Phone,5.0,"Great sound quality, top notch audio clarity during calls. 💯",Good Sound Quality
+REV-IN-0154,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Service center refused warranty claim, worst service experience.",Customer Support Issue
+REV-IN-0155,Mi 20000mAh Power Bank 3i,Electronics Accessory,3,"Very disappointed with this purchase. Poor finishing with uneven edges, cheap plastic look. However, Great camera quality, takes crisp and clear pictures.",Bad Build Quality;Good Camera Quality
+REV-IN-0156,boAt Airdopes 141 ANC,Wireless Earbuds,2,Rude customer care and replacement request rejected without cause.,Customer Support Issue
+REV-IN-0157,Boult Audio Z40 Ultra,Wireless Earbuds,3,"Fragile back panel with scratches out of the box. Poor build. Also, No bubble wrap inside, crushed package arrived. However, Superb camera with natural colors and sharp images.",Bad Build Quality;Packaging Issue;Good Camera Quality
+REV-IN-0158,Redmi Note 13 Pro 5G,Mobile Phone,5.0,Excellent camera with true to life dynamic range. 😍,Good Camera Quality
+REV-IN-0159,Redmi Note 13 Pro 5G,Mobile Phone,4,Very well packed and safe packaging. No damage. ❤️,Good Packaging
+REV-IN-0160,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,"Charging is too slow and battery heats up rapidly. Also, Pathetic customer support, seller not responding to return request. 💔",Battery Issue;Customer Support Issue
+REV-IN-0161,Fastrack Limitless FS1 Pro,Wearable,3,"Original seal intact, excellent packaging by Flipkart seller. However, Cheap plastic body, flimsy buttons that rattle.",Good Packaging;Bad Build Quality
+REV-IN-0162,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,Warranty not honored by brand service center. ⚠️,Customer Support Issue
+REV-IN-0163,boAt Airdopes 141 ANC,Wireless Earbuds,2,Terrible photos with washed out colors. Camera issue.,Camera Issue
+REV-IN-0164,Realme Narzo 60x 5G,Mobile Phone,2,"Very disappointed with this purchase. Worst camera performance, unusable in low light.. Pathetic packing from seller, box was completely open. ⭐",Camera Issue;Packaging Issue
+REV-IN-0165,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Premium feel with sturdy metal frame. Good build quality. And Took too long to reach my location in Patna. Late delivery service. However, Massive battery lasts whole day with heavy gaming and YouTube. ⭐⭐⭐⭐⭐",Good Build Quality;Late Delivery;Good Battery Life
+REV-IN-0166,Samsung Galaxy M34 5G,Mobile Phone,2,"Very disappointed with this purchase. Not worth the price, high price low quality components. Moreover, Pathetic customer support, seller not responding to return request. ⚠️",Overpriced;Customer Support Issue
+REV-IN-0167,OnePlus Nord CE 3 Lite,Mobile Phone,3,"Heats during gaming, excessive heat makes it uncomfortable. However, Substandard material used, feels very flimsy and fragile. And Premium feel with sturdy metal frame. Good build quality.",Heating Issue;Bad Build Quality;Good Build Quality
+REV-IN-0168,Noise Pulse 2 Max Smartwatch,Wearable,2,"Front camera bad, pictures look blurry and pixelated.",Camera Issue
+REV-IN-0169,Realme Buds Air 5 Pro,Wireless Earbuds,5.0,"Huge battery, battery backup is superb and charges in 30 mins.",Good Battery Life
+REV-IN-0170,Boult Audio Z40 Ultra,Wireless Earbuds,1.0,"No bubble wrap inside, crushed package arrived.",Packaging Issue
+REV-IN-0171,Samsung Galaxy M34 5G,Mobile Phone,4,"Phone heats up like iron while charging and playing BGMI. Moreover, Very well packed and safe packaging. No damage.",Heating Issue;Good Packaging
+REV-IN-0172,Mi 20000mAh Power Bank 3i,Electronics Accessory,5.0,"Came before time in safe package, very prompt delivery.",Fast Delivery
+REV-IN-0173,Redmi Note 13 Pro 5G,Mobile Phone,5.0,Clear pictures and portrait mode is great. Awesome camera.,Good Camera Quality
+REV-IN-0174,Redmi Note 13 Pro 5G,Mobile Phone,1.0,"Completely overpriced for these specs, waste of money. 😤",Overpriced
+REV-IN-0175,Fastrack Limitless FS1 Pro,Wearable,2,Charging is too slow and battery heats up rapidly.,Battery Issue
+REV-IN-0176,Fastrack Limitless FS1 Pro,Wearable,2,"Front camera bad, pictures look blurry and pixelated.",Camera Issue
+REV-IN-0177,Realme Narzo 60x 5G,Mobile Phone,5.0,"Huge battery, battery backup is superb and charges in 30 mins.",Good Battery Life
+REV-IN-0178,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Waste of rupees, overpriced compared to competitors. Also, Sound quality is poor and mic is not working properly. 👎",Overpriced;Bad Sound Quality
+REV-IN-0179,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,"Very disappointed with this purchase. Phone heats up like iron while charging and playing BGMI. However, Worst camera performance, unusable in low light. And Rude customer care and replacement request rejected without cause.",Heating Issue;Camera Issue;Customer Support Issue
+REV-IN-0180,OnePlus Nord CE 3 Lite,Mobile Phone,4,Crystal clear audio with punchy bass. Awesome sound quality. And Warranty not honored by brand service center.,Good Sound Quality;Customer Support Issue
+REV-IN-0181,Samsung Galaxy M34 5G,Mobile Phone,2,"Seal was broken and dented box received. Poor packaging. Moreover, Received fake item, scam seller on marketplace.",Packaging Issue;Fake/Counterfeit Product
+REV-IN-0182,Realme Narzo 60x 5G,Mobile Phone,2,Phone heats up like iron while charging and playing BGMI.,Heating Issue
+REV-IN-0183,Samsung Galaxy M34 5G,Mobile Phone,3,"Long battery life, very happy with standby performance. However, Battery drains within 4 hours of normal usage. Battery problem. However, Distorted sound at high volume, sound is muffled.",Good Battery Life;Battery Issue;Bad Sound Quality
+REV-IN-0184,Noise Pulse 2 Max Smartwatch,Wearable,3,"Very disappointed with this purchase. Received fake product! Duplicate item with no serial number. However, Fragile back panel with scratches out of the box. Poor build. And Worth every penny, bang for the buck purchase.",Fake/Counterfeit Product;Bad Build Quality;Value for Money
+REV-IN-0185,Samsung Galaxy M34 5G,Mobile Phone,4,"Bahut badiya product! Worst battery backup, battery percentage drops by 20% in standby.. Long battery life, very happy with standby performance. 🔥",Battery Issue;Good Battery Life
+REV-IN-0186,Fastrack Limitless FS1 Pro,Wearable,2,Very disappointed with this purchase. Tinny sound with no bass at all. Terrible audio.,Bad Sound Quality
+REV-IN-0187,Boult Audio Z40 Ultra,Wireless Earbuds,1.0,"Substandard material used, feels very flimsy and fragile.",Bad Build Quality
+REV-IN-0188,boAt Airdopes 141 ANC,Wireless Earbuds,5.0,"Bahut badiya product! Delivered within 24 hours by Ekart logistics. Express delivery! However, Huge battery, battery backup is superb and charges in 30 mins.",Fast Delivery;Good Battery Life
+REV-IN-0189,Noise Pulse 2 Max Smartwatch,Wearable,4,"Terrible photos with washed out colors. Camera issue. Also, Excellent camera with true to life dynamic range.",Camera Issue;Good Camera Quality
+REV-IN-0190,boAt Airdopes 141 ANC,Wireless Earbuds,1.0,Battery drains within 4 hours of normal usage. Battery problem. 🤮,Battery Issue
+REV-IN-0191,Realme Buds Air 5 Pro,Wireless Earbuds,5.0,"Bahut badiya product! Excellent battery life, great battery backup for students.",Good Battery Life
+REV-IN-0192,Samsung Galaxy M34 5G,Mobile Phone,2,"Received fake item, scam seller on marketplace. Also, Not worth the money at 25000 INR, too expensive.",Fake/Counterfeit Product;Overpriced
+REV-IN-0193,OnePlus Nord CE 3 Lite,Mobile Phone,1.0,Blurry photos and grainy pictures in indoor lighting. ⭐,Camera Issue
+REV-IN-0194,Redmi Note 13 Pro 5G,Mobile Phone,4,Budget friendly device with flagship specs. Worth the price. And Battery dying quickly after 2 days. Battery discharge issue. 🔥,Value for Money;Battery Issue
+REV-IN-0195,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Cheap plastic body, flimsy buttons that rattle.",Bad Build Quality
+REV-IN-0196,boAt Airdopes 141 ANC,Wireless Earbuds,4,Neat and secure packaging with heavy bubble wrap.. Battery dying quickly after 2 days. Battery discharge issue.,Good Packaging;Battery Issue
+REV-IN-0197,OnePlus Nord CE 3 Lite,Mobile Phone,4,"Crisp photos with stunning shots in daylight. Good camera. And Lightning fast delivery, arrived early within 24 hours.",Good Camera Quality;Fast Delivery
+REV-IN-0198,Samsung Galaxy M34 5G,Mobile Phone,2,"Duplicate phone, not original packaging and fake IMEI. Moreover, Battery dying quickly after 2 days. Battery discharge issue.",Fake/Counterfeit Product;Battery Issue
+REV-IN-0199,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Very disappointed with this purchase. Lookalike product, clearly a clone product and not original. And Helpless support team, no response from seller for 10 days.",Fake/Counterfeit Product;Customer Support Issue
+REV-IN-0200,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Reached after 10 days! Extremely slow delivery from Flipkart. However, Warranty not honored by brand service center.",Late Delivery;Customer Support Issue
+REV-IN-0201,Samsung Galaxy M34 5G,Mobile Phone,3,"Superb camera with natural colors and sharp images. Also, Worst battery backup, battery percentage drops by 20% in standby. ⭐",Good Camera Quality;Battery Issue
+REV-IN-0202,Samsung Galaxy M34 5G,Mobile Phone,2,Sound quality is poor and mic is not working properly.,Bad Sound Quality
+REV-IN-0203,Redmi Note 13 Pro 5G,Mobile Phone,2,"Very disappointed with this purchase. Lookalike product, clearly a clone product and not original. Moreover, Sound quality is poor and mic is not working properly.",Fake/Counterfeit Product;Bad Sound Quality
+REV-IN-0204,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Camera lag is noticeable, poor camera sensor in low light.",Camera Issue
+REV-IN-0205,boAt Airdopes 141 ANC,Wireless Earbuds,4,"Sound is amazing, crisp sound and immersive sound stage. Moreover, Fragile back panel with scratches out of the box. Poor build.",Good Sound Quality;Bad Build Quality
+REV-IN-0206,boAt Airdopes 141 ANC,Wireless Earbuds,5.0,"Great camera quality, takes crisp and clear pictures.",Good Camera Quality
+REV-IN-0207,boAt Airdopes 141 ANC,Wireless Earbuds,2,Seal was broken and dented box received. Poor packaging.,Packaging Issue
+REV-IN-0208,OnePlus Nord CE 3 Lite,Mobile Phone,5.0,"Sturdy and durable build, feels very premium. 😍",Good Build Quality
+REV-IN-0209,Fastrack Limitless FS1 Pro,Wearable,4,Bahut badiya product! Speedy delivery and received in just 2 days.,Fast Delivery
+REV-IN-0210,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Very disappointed with this purchase. Pathetic customer support, seller not responding to return request.",Customer Support Issue
+REV-IN-0211,Boult Audio Z40 Ultra,Wireless Earbuds,4,"Huge battery, battery backup is superb and charges in 30 mins. Also, Worth every rupee spent, amazing value for money. Also, Overheating problem observed within 15 minutes of camera usage.",Good Battery Life;Value for Money;Heating Issue
+REV-IN-0212,Redmi Note 13 Pro 5G,Mobile Phone,4,"Solid battery backup, battery lasts 2 days on single charge. And Great deal on Flipkart Big Billion Days, full value for money. Also, Not worth the price, high price low quality components. 😍",Good Battery Life;Value for Money;Overpriced
+REV-IN-0213,Noise Pulse 2 Max Smartwatch,Wearable,1.0,"Received fake item, scam seller on marketplace.",Fake/Counterfeit Product
+REV-IN-0214,OnePlus Nord CE 3 Lite,Mobile Phone,4,"Heats during gaming, excessive heat makes it uncomfortable. However, Excellent battery life, great battery backup for students. ⭐⭐⭐⭐⭐",Heating Issue;Good Battery Life
+REV-IN-0215,Fastrack Limitless FS1 Pro,Wearable,4,"Tinny sound with no bass at all. Terrible audio.. Huge battery, battery backup is superb and charges in 30 mins.",Bad Sound Quality;Good Battery Life
+REV-IN-0216,Realme Narzo 60x 5G,Mobile Phone,2,Very disappointed with this purchase. Charging is too slow and battery heats up rapidly.,Battery Issue
+REV-IN-0217,Realme Buds Air 5 Pro,Wireless Earbuds,5.0,"Feels premium in hands, ergonomic design and robust build.",Good Build Quality
+REV-IN-0218,boAt Airdopes 141 ANC,Wireless Earbuds,4,"Crystal clear audio with punchy bass. Awesome sound quality. Moreover, Came before time in safe package, very prompt delivery.",Good Sound Quality;Fast Delivery
+REV-IN-0219,boAt Airdopes 141 ANC,Wireless Earbuds,1.0,"Poor finishing with uneven edges, cheap plastic look. Moreover, Terrible photos with washed out colors. Camera issue. 😤",Bad Build Quality;Camera Issue
+REV-IN-0220,Boult Audio Z40 Ultra,Wireless Earbuds,3,"Very disappointed with this purchase. Tinny sound with no bass at all. Terrible audio. And Superb bass and crystal clear audio output. Also, Phone gets hot rapidly even during simple browsing.",Bad Sound Quality;Good Sound Quality;Heating Issue
+REV-IN-0221,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Worst sound quality, bass is missing completely in these earbuds.. Charging is too slow and battery heats up rapidly. Moreover, Packaging issue, broken seal on the mobile carton. ⭐",Bad Sound Quality;Battery Issue;Packaging Issue
+REV-IN-0222,Mi 20000mAh Power Bank 3i,Electronics Accessory,5.0,"Great deal on Flipkart Big Billion Days, full value for money. 💯",Value for Money
+REV-IN-0223,boAt Airdopes 141 ANC,Wireless Earbuds,5.0,"Crisp photos with stunning shots in daylight. Good camera. Also, Solid build and tough body, looks sleek and durable. ⭐⭐⭐⭐⭐",Good Camera Quality;Good Build Quality
+REV-IN-0224,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Seal was broken and dented box received. Poor packaging. Moreover, Service center refused warranty claim, worst service experience. Moreover, Delivery delay was unbearable. Courier delayed the package without reason.",Packaging Issue;Customer Support Issue;Late Delivery
+REV-IN-0225,Realme Buds Air 5 Pro,Wireless Earbuds,1.0,Battery dying quickly after 2 days. Battery discharge issue. 🤮,Battery Issue
+REV-IN-0226,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Delivery delay was unbearable. Courier delayed the package without reason.. Poor finishing with uneven edges, cheap plastic look.",Late Delivery;Bad Build Quality
+REV-IN-0227,Mi 20000mAh Power Bank 3i,Electronics Accessory,5.0,"Bahut badiya product! Solid build and tough body, looks sleek and durable.",Good Build Quality
+REV-IN-0228,Realme Buds Air 5 Pro,Wireless Earbuds,3,"Took too long to reach my location in Patna. Late delivery service. Also, Crystal clear audio with punchy bass. Awesome sound quality.",Late Delivery;Good Sound Quality
+REV-IN-0229,Redmi Note 13 Pro 5G,Mobile Phone,5.0,Delivered within 24 hours by Ekart logistics. Express delivery! 👌,Fast Delivery
+REV-IN-0230,Redmi Note 13 Pro 5G,Mobile Phone,2,Fragile back panel with scratches out of the box. Poor build.,Bad Build Quality
+REV-IN-0231,Noise Pulse 2 Max Smartwatch,Wearable,1.0,"Worst battery backup, battery percentage drops by 20% in standby.",Battery Issue
+REV-IN-0232,Boult Audio Z40 Ultra,Wireless Earbuds,5.0,"Huge battery, battery backup is superb and charges in 30 mins. And Budget friendly device with flagship specs. Worth the price. Moreover, High quality material and great finishing all around.",Good Battery Life;Value for Money;Good Build Quality
+REV-IN-0233,Samsung Galaxy M34 5G,Mobile Phone,4,"Service center refused warranty claim, worst service experience. Also, Loud and clear vocals with deep bass, superb audio.",Customer Support Issue;Good Sound Quality
+REV-IN-0234,Boult Audio Z40 Ultra,Wireless Earbuds,4,"Clear pictures and portrait mode is great. Awesome camera. Also, Sound is amazing, crisp sound and immersive sound stage.",Good Camera Quality;Good Sound Quality
+REV-IN-0235,Realme Narzo 60x 5G,Mobile Phone,4,"Bahut badiya product! Worst sound quality, bass is missing completely in these earbuds. Also, Speedy delivery and received in just 2 days.",Bad Sound Quality;Fast Delivery
+REV-IN-0236,Fastrack Limitless FS1 Pro,Wearable,2,"Distorted sound at high volume, sound is muffled. However, Rude customer care and replacement request rejected without cause.",Bad Sound Quality;Customer Support Issue
+REV-IN-0237,Realme Narzo 60x 5G,Mobile Phone,4,"Warranty not honored by brand service center. However, Loud and clear vocals with deep bass, superb audio.",Customer Support Issue;Good Sound Quality
+REV-IN-0238,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Camera lag is noticeable, poor camera sensor in low light. Moreover, Poor finishing with uneven edges, cheap plastic look. ⭐",Camera Issue;Bad Build Quality
+REV-IN-0239,Noise Pulse 2 Max Smartwatch,Wearable,2,"Blurry photos and grainy pictures in indoor lighting. And Major heating issue, device gets very hot during video calls.. Distorted sound at high volume, sound is muffled.",Camera Issue;Heating Issue;Bad Sound Quality
+REV-IN-0240,Realme Buds Air 5 Pro,Wireless Earbuds,1.0,"Worst sound quality, bass is missing completely in these earbuds.",Bad Sound Quality
+REV-IN-0241,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,"Heats during gaming, excessive heat makes it uncomfortable. However, High quality material and great finishing all around.",Heating Issue;Good Build Quality
+REV-IN-0242,Samsung Galaxy M34 5G,Mobile Phone,4,"Bahut badiya product! Warranty not honored by brand service center. Also, Massive battery lasts whole day with heavy gaming and YouTube.",Customer Support Issue;Good Battery Life
+REV-IN-0243,Redmi Note 13 Pro 5G,Mobile Phone,2,"Worth every rupee spent, amazing value for money. However, Poor battery backup, doesn't last even half a day.",Value for Money;Battery Issue
+REV-IN-0244,Fastrack Limitless FS1 Pro,Wearable,2,"Pathetic customer support, seller not responding to return request. Moreover, Lookalike product, clearly a clone product and not original. ❌",Customer Support Issue;Fake/Counterfeit Product
+REV-IN-0245,boAt Airdopes 141 ANC,Wireless Earbuds,4,"Worth every rupee spent, amazing value for money.",Value for Money
+REV-IN-0246,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Very disappointed with this purchase. Duplicate phone, not original packaging and fake IMEI. 🤮",Fake/Counterfeit Product
+REV-IN-0247,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Sound is amazing, crisp sound and immersive sound stage. Also, Received fake product! Duplicate item with no serial number. 🎉",Good Sound Quality;Fake/Counterfeit Product
+REV-IN-0248,Mi 20000mAh Power Bank 3i,Electronics Accessory,1.0,Took too long to reach my location in Patna. Late delivery service.,Late Delivery
+REV-IN-0249,Noise Pulse 2 Max Smartwatch,Wearable,4,"Original seal intact, excellent packaging by Flipkart seller. And Speedy delivery and received in just 2 days. 😍",Good Packaging;Fast Delivery
+REV-IN-0250,boAt Airdopes 141 ANC,Wireless Earbuds,4,"Came before time in safe package, very prompt delivery. Moreover, Solid battery backup, battery lasts 2 days on single charge. Also, Not worth the price, high price low quality components. 👌",Fast Delivery;Good Battery Life;Overpriced
+REV-IN-0251,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Major heating issue, device gets very hot during video calls. And Crisp photos with stunning shots in daylight. Good camera. 🎉",Heating Issue;Good Camera Quality
+REV-IN-0252,Realme Narzo 60x 5G,Mobile Phone,4,Clear pictures and portrait mode is great. Awesome camera.,Good Camera Quality
+REV-IN-0253,Mi 20000mAh Power Bank 3i,Electronics Accessory,3,"Front camera bad, pictures look blurry and pixelated. Moreover, Excellent camera with true to life dynamic range. ❌",Camera Issue;Good Camera Quality
+REV-IN-0254,Realme Narzo 60x 5G,Mobile Phone,2,Very disappointed with this purchase. Charging is too slow and battery heats up rapidly.,Battery Issue
+REV-IN-0255,Realme Buds Air 5 Pro,Wireless Earbuds,4,Neat and secure packaging with heavy bubble wrap.,Good Packaging
+REV-IN-0256,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Packaging issue, broken seal on the mobile carton.",Packaging Issue
+REV-IN-0257,Realme Buds Air 5 Pro,Wireless Earbuds,2,Seal was broken and dented box received. Poor packaging. 😤,Packaging Issue
+REV-IN-0258,Redmi Note 13 Pro 5G,Mobile Phone,5.0,Crisp photos with stunning shots in daylight. Good camera.,Good Camera Quality
+REV-IN-0259,OnePlus Nord CE 3 Lite,Mobile Phone,4,"Bahut badiya product! Solid battery backup, battery lasts 2 days on single charge. And Clear pictures and portrait mode is great. Awesome camera.",Good Battery Life;Good Camera Quality
+REV-IN-0260,Realme Buds Air 5 Pro,Wireless Earbuds,1.0,"Substandard material used, feels very flimsy and fragile.",Bad Build Quality
+REV-IN-0261,Mi 20000mAh Power Bank 3i,Electronics Accessory,1.0,"Low volume and crackling sound from the left speaker. Moreover, Waste of money, totally cheated by marketing hype.",Bad Sound Quality;Overpriced
+REV-IN-0262,Noise Pulse 2 Max Smartwatch,Wearable,4,"Worth every penny, bang for the buck purchase.",Value for Money
+REV-IN-0263,OnePlus Nord CE 3 Lite,Mobile Phone,5.0,"Excellent battery life, great battery backup for students. However, Great camera quality, takes crisp and clear pictures.",Good Battery Life;Good Camera Quality
+REV-IN-0264,Realme Buds Air 5 Pro,Wireless Earbuds,2,Tinny sound with no bass at all. Terrible audio. 😡,Bad Sound Quality
+REV-IN-0265,Mi 20000mAh Power Bank 3i,Electronics Accessory,3,"Worst sound quality, bass is missing completely in these earbuds. And Completely overpriced for these specs, waste of money. However, Great camera quality, takes crisp and clear pictures. 💔",Bad Sound Quality;Overpriced;Good Camera Quality
+REV-IN-0266,Realme Buds Air 5 Pro,Wireless Earbuds,2,Warranty not honored by brand service center.,Customer Support Issue
+REV-IN-0267,Realme Buds Air 5 Pro,Wireless Earbuds,1.0,Blurry photos and grainy pictures in indoor lighting.. Seal was broken and dented box received. Poor packaging. 🤮,Camera Issue;Packaging Issue
+REV-IN-0268,Noise Pulse 2 Max Smartwatch,Wearable,4,"Total paisa vasool! Best phone in this price segment.. Original seal intact, excellent packaging by Flipkart seller.. Waited for weeks to receive the parcel. Delivery was late. ⭐⭐⭐⭐⭐",Value for Money;Good Packaging;Late Delivery
+REV-IN-0269,Fastrack Limitless FS1 Pro,Wearable,2,"Very disappointed with this purchase. Battery drains within 4 hours of normal usage. Battery problem. Moreover, Blurry photos and grainy pictures in indoor lighting.",Battery Issue;Camera Issue
+REV-IN-0270,Samsung Galaxy M34 5G,Mobile Phone,1.0,"Heats during gaming, excessive heat makes it uncomfortable.",Heating Issue
+REV-IN-0271,Realme Narzo 60x 5G,Mobile Phone,1.0,"Waste of money, totally cheated by marketing hype.",Overpriced
+REV-IN-0272,Realme Narzo 60x 5G,Mobile Phone,2,Phone heats up like iron while charging and playing BGMI.,Heating Issue
+REV-IN-0273,OnePlus Nord CE 3 Lite,Mobile Phone,3,"Very disappointed with this purchase. Long battery life, very happy with standby performance. Moreover, Heats during gaming, excessive heat makes it uncomfortable.",Good Battery Life;Heating Issue
+REV-IN-0274,Realme Buds Air 5 Pro,Wireless Earbuds,2,Very disappointed with this purchase. Sound quality is poor and mic is not working properly.,Bad Sound Quality
+REV-IN-0275,OnePlus Nord CE 3 Lite,Mobile Phone,1.0,"Pathetic packing from seller, box was completely open.",Packaging Issue
+REV-IN-0276,Noise Pulse 2 Max Smartwatch,Wearable,2,"Completely overpriced for these specs, waste of money.",Overpriced
+REV-IN-0277,Noise Pulse 2 Max Smartwatch,Wearable,5.0,"Clear pictures and portrait mode is great. Awesome camera. However, Properly packed with thick carton layer, superb packing.",Good Camera Quality;Good Packaging
+REV-IN-0278,boAt Airdopes 141 ANC,Wireless Earbuds,2,"The box was damaged and packaging was torn badly. However, Battery dying quickly after 2 days. Battery discharge issue.. Solid battery backup, battery lasts 2 days on single charge.",Packaging Issue;Battery Issue;Good Battery Life
+REV-IN-0279,Fastrack Limitless FS1 Pro,Wearable,5.0,"Huge battery, battery backup is superb and charges in 30 mins.",Good Battery Life
+REV-IN-0280,Samsung Galaxy M34 5G,Mobile Phone,2,"Service center refused warranty claim, worst service experience.. Creaking body and loose volume buttons. Defective body. 😤",Customer Support Issue;Bad Build Quality
+REV-IN-0281,Mi 20000mAh Power Bank 3i,Electronics Accessory,5.0,Excellent camera with true to life dynamic range.,Good Camera Quality
+REV-IN-0282,Mi 20000mAh Power Bank 3i,Electronics Accessory,1.0,"Not worth the money at 25000 INR, too expensive. 😡",Overpriced
+REV-IN-0283,OnePlus Nord CE 3 Lite,Mobile Phone,5.0,"Solid build and tough body, looks sleek and durable. 💯",Good Build Quality
+REV-IN-0284,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,"Very well packed and safe packaging. No damage. Also, Duplicate phone, not original packaging and fake IMEI.",Good Packaging;Fake/Counterfeit Product
+REV-IN-0285,OnePlus Nord CE 3 Lite,Mobile Phone,4,"Neat and secure packaging with heavy bubble wrap. Also, Sound is amazing, crisp sound and immersive sound stage. However, Battery drains within 4 hours of normal usage. Battery problem. ⭐⭐⭐⭐⭐",Good Packaging;Good Sound Quality;Battery Issue
+REV-IN-0286,Fastrack Limitless FS1 Pro,Wearable,3,"Solid battery backup, battery lasts 2 days on single charge. And Battery drains within 4 hours of normal usage. Battery problem.",Good Battery Life;Battery Issue
+REV-IN-0287,Samsung Galaxy M34 5G,Mobile Phone,2,Very disappointed with this purchase. Creaking body and loose volume buttons. Defective body. 👎,Bad Build Quality
+REV-IN-0288,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Solid build and tough body, looks sleek and durable. Moreover, Poor battery backup, doesn't last even half a day. Moreover, Camera lag is noticeable, poor camera sensor in low light. ❌",Good Build Quality;Battery Issue;Camera Issue
+REV-IN-0289,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Pathetic packing from seller, box was completely open. And Clear pictures and portrait mode is great. Awesome camera.",Packaging Issue;Good Camera Quality
+REV-IN-0290,Fastrack Limitless FS1 Pro,Wearable,2,"No bubble wrap inside, crushed package arrived.",Packaging Issue
+REV-IN-0291,Realme Narzo 60x 5G,Mobile Phone,3,"Great camera quality, takes crisp and clear pictures. And Sound quality is poor and mic is not working properly.",Good Camera Quality;Bad Sound Quality
+REV-IN-0292,Fastrack Limitless FS1 Pro,Wearable,2,Very disappointed with this purchase. Rude customer care and replacement request rejected without cause.,Customer Support Issue
+REV-IN-0293,Mi 20000mAh Power Bank 3i,Electronics Accessory,5.0,"Huge battery, battery backup is superb and charges in 30 mins. 🎉",Good Battery Life
+REV-IN-0294,Samsung Galaxy M34 5G,Mobile Phone,4,"Creaking body and loose volume buttons. Defective body. However, Excellent battery life, great battery backup for students. Also, Total paisa vasool! Best phone in this price segment.",Bad Build Quality;Good Battery Life;Value for Money
+REV-IN-0295,OnePlus Nord CE 3 Lite,Mobile Phone,1.0,Very disappointed with this purchase. The box was damaged and packaging was torn badly. 👎,Packaging Issue
+REV-IN-0296,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Completely overpriced for these specs, waste of money. Moreover, Reached after 10 days! Extremely slow delivery from Flipkart.",Overpriced;Late Delivery
+REV-IN-0297,OnePlus Nord CE 3 Lite,Mobile Phone,5.0,Neat and secure packaging with heavy bubble wrap.,Good Packaging
+REV-IN-0298,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Battery drains within 4 hours of normal usage. Battery problem.. Lookalike product, clearly a clone product and not original.",Battery Issue;Fake/Counterfeit Product
+REV-IN-0299,OnePlus Nord CE 3 Lite,Mobile Phone,3,"Very disappointed with this purchase. Worst battery backup, battery percentage drops by 20% in standby. Also, Great deal on Flipkart Big Billion Days, full value for money.",Battery Issue;Value for Money
+REV-IN-0300,Realme Narzo 60x 5G,Mobile Phone,3,"Great camera quality, takes crisp and clear pictures. And Terrible photos with washed out colors. Camera issue.",Good Camera Quality;Camera Issue
+REV-IN-0301,Fastrack Limitless FS1 Pro,Wearable,2,Creaking body and loose volume buttons. Defective body.. Waited for weeks to receive the parcel. Delivery was late. 🤮,Bad Build Quality;Late Delivery
+REV-IN-0302,Redmi Note 13 Pro 5G,Mobile Phone,3,"Great sound quality, top notch audio clarity during calls.. Service center refused warranty claim, worst service experience. 😡",Good Sound Quality;Customer Support Issue
+REV-IN-0303,Noise Pulse 2 Max Smartwatch,Wearable,5.0,Budget friendly device with flagship specs. Worth the price.,Value for Money
+REV-IN-0304,Realme Narzo 60x 5G,Mobile Phone,2,The box was damaged and packaging was torn badly. 😡,Packaging Issue
+REV-IN-0305,Realme Buds Air 5 Pro,Wireless Earbuds,3,"Very disappointed with this purchase. Received fake item, scam seller on marketplace.. Great deal on Flipkart Big Billion Days, full value for money.",Fake/Counterfeit Product;Value for Money
+REV-IN-0306,Realme Narzo 60x 5G,Mobile Phone,1.0,"Counterfeit earbuds, first copy sent by fraud seller.",Fake/Counterfeit Product
+REV-IN-0307,Realme Narzo 60x 5G,Mobile Phone,4,"Bahut badiya product! Worth every rupee spent, amazing value for money. 🎉",Value for Money
+REV-IN-0308,Fastrack Limitless FS1 Pro,Wearable,3,"Cheap plastic body, flimsy buttons that rattle. Also, Solid battery backup, battery lasts 2 days on single charge. 😤",Bad Build Quality;Good Battery Life
+REV-IN-0309,boAt Airdopes 141 ANC,Wireless Earbuds,2,Battery dying quickly after 2 days. Battery discharge issue.,Battery Issue
+REV-IN-0310,Redmi Note 13 Pro 5G,Mobile Phone,5.0,Budget friendly device with flagship specs. Worth the price. 😍,Value for Money
+REV-IN-0311,Boult Audio Z40 Ultra,Wireless Earbuds,1.0,Warranty not honored by brand service center.,Customer Support Issue
+REV-IN-0312,Realme Narzo 60x 5G,Mobile Phone,3,"Very disappointed with this purchase. Securely packed item arrived in pristine condition. Moreover, Crystal clear audio with punchy bass. Awesome sound quality. And Terrible photos with washed out colors. Camera issue.",Good Packaging;Good Sound Quality;Camera Issue
+REV-IN-0313,Redmi Note 13 Pro 5G,Mobile Phone,4,"Budget friendly device with flagship specs. Worth the price. And Great sound quality, top notch audio clarity during calls. 😍",Value for Money;Good Sound Quality
+REV-IN-0314,Realme Narzo 60x 5G,Mobile Phone,5.0,"Lightning fast delivery, arrived early within 24 hours. Also, Massive battery lasts whole day with heavy gaming and YouTube.",Fast Delivery;Good Battery Life
+REV-IN-0315,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Completely overpriced for these specs, waste of money. ❌",Overpriced
+REV-IN-0316,OnePlus Nord CE 3 Lite,Mobile Phone,1.0,"Warranty not honored by brand service center. Moreover, Distorted sound at high volume, sound is muffled. 😤",Customer Support Issue;Bad Sound Quality
+REV-IN-0317,Redmi Note 13 Pro 5G,Mobile Phone,4,"Bahut badiya product! Reached after 10 days! Extremely slow delivery from Flipkart. Moreover, Superb camera with natural colors and sharp images. Also, Worth every rupee spent, amazing value for money.",Late Delivery;Good Camera Quality;Value for Money
+REV-IN-0318,boAt Airdopes 141 ANC,Wireless Earbuds,5.0,Superb bass and crystal clear audio output.,Good Sound Quality
+REV-IN-0319,Realme Narzo 60x 5G,Mobile Phone,2,"Received fake item, scam seller on marketplace. Also, Worst battery backup, battery percentage drops by 20% in standby.",Fake/Counterfeit Product;Battery Issue
+REV-IN-0320,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Heats during gaming, excessive heat makes it uncomfortable.",Heating Issue
+REV-IN-0321,Mi 20000mAh Power Bank 3i,Electronics Accessory,1.0,"Packaging issue, broken seal on the mobile carton.",Packaging Issue
+REV-IN-0322,Samsung Galaxy M34 5G,Mobile Phone,2,"Not worth the money at 25000 INR, too expensive.",Overpriced
+REV-IN-0323,OnePlus Nord CE 3 Lite,Mobile Phone,3,"Completely overpriced for these specs, waste of money. And Solid build and tough body, looks sleek and durable.",Overpriced;Good Build Quality
+REV-IN-0324,Redmi Note 13 Pro 5G,Mobile Phone,1.0,"Major heating issue, device gets very hot during video calls.",Heating Issue
+REV-IN-0325,Realme Buds Air 5 Pro,Wireless Earbuds,3,Fragile back panel with scratches out of the box. Poor build.. High quality material and great finishing all around.,Bad Build Quality;Good Build Quality
+REV-IN-0326,Mi 20000mAh Power Bank 3i,Electronics Accessory,1.0,Very disappointed with this purchase. Battery drains within 4 hours of normal usage. Battery problem. ⚠️,Battery Issue
+REV-IN-0327,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Very disappointed with this purchase. Pathetic packing from seller, box was completely open. 👎",Packaging Issue
+REV-IN-0328,Realme Narzo 60x 5G,Mobile Phone,1.0,"Not worth the price, high price low quality components.",Overpriced
+REV-IN-0329,Noise Pulse 2 Max Smartwatch,Wearable,1.0,"Completely overpriced for these specs, waste of money.",Overpriced
+REV-IN-0330,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Bahut badiya product! Superb camera with natural colors and sharp images. And Worth every rupee spent, amazing value for money. 👍",Good Camera Quality;Value for Money
+REV-IN-0331,Fastrack Limitless FS1 Pro,Wearable,2,"Substandard material used, feels very flimsy and fragile. Also, Helpless support team, no response from seller for 10 days. 💔",Bad Build Quality;Customer Support Issue
+REV-IN-0332,Boult Audio Z40 Ultra,Wireless Earbuds,2,Delivery delay was unbearable. Courier delayed the package without reason.,Late Delivery
+REV-IN-0333,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,"Duplicate phone, not original packaging and fake IMEI. 😡",Fake/Counterfeit Product
+REV-IN-0334,OnePlus Nord CE 3 Lite,Mobile Phone,5.0,Premium feel with sturdy metal frame. Good build quality.,Good Build Quality
+REV-IN-0335,OnePlus Nord CE 3 Lite,Mobile Phone,4,"Original seal intact, excellent packaging by Flipkart seller.. Superb bass and crystal clear audio output. Moreover, Phone heats up like iron while charging and playing BGMI.",Good Packaging;Good Sound Quality;Heating Issue
+REV-IN-0336,Samsung Galaxy M34 5G,Mobile Phone,2,Overheating problem observed within 15 minutes of camera usage. 😤,Heating Issue
+REV-IN-0337,Fastrack Limitless FS1 Pro,Wearable,2,Sound quality is poor and mic is not working properly.,Bad Sound Quality
+REV-IN-0338,Realme Narzo 60x 5G,Mobile Phone,5.0,Crystal clear audio with punchy bass. Awesome sound quality.,Good Sound Quality
+REV-IN-0339,Fastrack Limitless FS1 Pro,Wearable,2,Very disappointed with this purchase. Battery dying quickly after 2 days. Battery discharge issue. 😤,Battery Issue
+REV-IN-0340,Samsung Galaxy M34 5G,Mobile Phone,4,"Worst battery backup, battery percentage drops by 20% in standby. Moreover, Neat and secure packaging with heavy bubble wrap.",Battery Issue;Good Packaging
+REV-IN-0341,Noise Pulse 2 Max Smartwatch,Wearable,5.0,"Huge battery, battery backup is superb and charges in 30 mins.",Good Battery Life
+REV-IN-0342,Samsung Galaxy M34 5G,Mobile Phone,3,"Worst camera performance, unusable in low light. And Great sound quality, top notch audio clarity during calls. 😡",Camera Issue;Good Sound Quality
+REV-IN-0343,Fastrack Limitless FS1 Pro,Wearable,5.0,"Lightning fast delivery, arrived early within 24 hours.",Fast Delivery
+REV-IN-0344,Fastrack Limitless FS1 Pro,Wearable,4,"Bahut badiya product! Properly packed with thick carton layer, superb packing.",Good Packaging
+REV-IN-0345,Noise Pulse 2 Max Smartwatch,Wearable,4,"Excellent battery life, great battery backup for students. Also, The box was damaged and packaging was torn badly. And Worth every rupee spent, amazing value for money. 😍",Good Battery Life;Packaging Issue;Value for Money
+REV-IN-0346,Redmi Note 13 Pro 5G,Mobile Phone,5.0,"Worth every rupee spent, amazing value for money.",Value for Money
+REV-IN-0347,Boult Audio Z40 Ultra,Wireless Earbuds,2,Warranty not honored by brand service center.,Customer Support Issue
+REV-IN-0348,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,"Came before time in safe package, very prompt delivery.",Fast Delivery
+REV-IN-0349,Realme Narzo 60x 5G,Mobile Phone,5.0,Superb camera with natural colors and sharp images. 😍,Good Camera Quality
+REV-IN-0350,Fastrack Limitless FS1 Pro,Wearable,2,"Took too long to reach my location in Patna. Late delivery service. And Great deal on Flipkart Big Billion Days, full value for money. However, Phone heats up like iron while charging and playing BGMI.",Late Delivery;Value for Money;Heating Issue
+REV-IN-0351,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Feels premium in hands, ergonomic design and robust build. Moreover, Cheap plastic body, flimsy buttons that rattle.",Good Build Quality;Bad Build Quality
+REV-IN-0352,Samsung Galaxy M34 5G,Mobile Phone,1.0,Very disappointed with this purchase. Delivery delay was unbearable. Courier delayed the package without reason. ⭐,Late Delivery
+REV-IN-0353,Redmi Note 13 Pro 5G,Mobile Phone,2,"Cheap plastic body, flimsy buttons that rattle.",Bad Build Quality
+REV-IN-0354,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Sturdy and durable build, feels very premium. Moreover, Packaging issue, broken seal on the mobile carton.",Good Build Quality;Packaging Issue
+REV-IN-0355,boAt Airdopes 141 ANC,Wireless Earbuds,5.0,"Bahut badiya product! Solid build and tough body, looks sleek and durable.",Good Build Quality
+REV-IN-0356,Realme Narzo 60x 5G,Mobile Phone,2,"Worst camera performance, unusable in low light.",Camera Issue
+REV-IN-0357,Boult Audio Z40 Ultra,Wireless Earbuds,5.0,Excellent camera with true to life dynamic range.,Good Camera Quality
+REV-IN-0358,Mi 20000mAh Power Bank 3i,Electronics Accessory,3,"Sound is amazing, crisp sound and immersive sound stage. Also, Helpless support team, no response from seller for 10 days.",Good Sound Quality;Customer Support Issue
+REV-IN-0359,Fastrack Limitless FS1 Pro,Wearable,2,"Very disappointed with this purchase. Charging is too slow and battery heats up rapidly. However, Original seal intact, excellent packaging by Flipkart seller. 🤮",Battery Issue;Good Packaging
+REV-IN-0360,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Worst battery backup, battery percentage drops by 20% in standby.",Battery Issue
+REV-IN-0361,Realme Narzo 60x 5G,Mobile Phone,5.0,Excellent camera with true to life dynamic range.,Good Camera Quality
+REV-IN-0362,Redmi Note 13 Pro 5G,Mobile Phone,3,"Received fake product! Duplicate item with no serial number.. Worth every rupee spent, amazing value for money.",Fake/Counterfeit Product;Value for Money
+REV-IN-0363,Realme Narzo 60x 5G,Mobile Phone,4,"Bahut badiya product! Securely packed item arrived in pristine condition. Moreover, Substandard material used, feels very flimsy and fragile.. Great deal on Flipkart Big Billion Days, full value for money.",Good Packaging;Bad Build Quality;Value for Money
+REV-IN-0364,boAt Airdopes 141 ANC,Wireless Earbuds,5.0,Crisp photos with stunning shots in daylight. Good camera.,Good Camera Quality
+REV-IN-0365,OnePlus Nord CE 3 Lite,Mobile Phone,2,Rude customer care and replacement request rejected without cause. ❌,Customer Support Issue
+REV-IN-0366,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,"Bahut badiya product! Very well packed and safe packaging. No damage. Moreover, Great sound quality, top notch audio clarity during calls.. Seal was broken and dented box received. Poor packaging.",Good Packaging;Good Sound Quality;Packaging Issue
+REV-IN-0367,OnePlus Nord CE 3 Lite,Mobile Phone,4,"Worth every penny, bang for the buck purchase. And Pathetic customer support, seller not responding to return request.. Superb camera with natural colors and sharp images.",Value for Money;Customer Support Issue;Good Camera Quality
+REV-IN-0368,Boult Audio Z40 Ultra,Wireless Earbuds,3,"Took too long to reach my location in Patna. Late delivery service. And Solid battery backup, battery lasts 2 days on single charge. However, Properly packed with thick carton layer, superb packing. ⭐",Late Delivery;Good Battery Life;Good Packaging
+REV-IN-0369,Realme Narzo 60x 5G,Mobile Phone,3,"Great sound quality, top notch audio clarity during calls. Moreover, Front camera bad, pictures look blurry and pixelated.",Good Sound Quality;Camera Issue
+REV-IN-0370,Samsung Galaxy M34 5G,Mobile Phone,2,"Feels premium in hands, ergonomic design and robust build. However, No bubble wrap inside, crushed package arrived.",Good Build Quality;Packaging Issue
+REV-IN-0371,OnePlus Nord CE 3 Lite,Mobile Phone,3,"Very disappointed with this purchase. Great sound quality, top notch audio clarity during calls. However, Low volume and crackling sound from the left speaker. However, Battery drains within 4 hours of normal usage. Battery problem.",Good Sound Quality;Bad Sound Quality;Battery Issue
+REV-IN-0372,boAt Airdopes 141 ANC,Wireless Earbuds,4,"Substandard material used, feels very flimsy and fragile. And Feels premium in hands, ergonomic design and robust build. ❤️",Bad Build Quality;Good Build Quality
+REV-IN-0373,Fastrack Limitless FS1 Pro,Wearable,5.0,Neat and secure packaging with heavy bubble wrap.,Good Packaging
+REV-IN-0374,Noise Pulse 2 Max Smartwatch,Wearable,2,"Cheap plastic body, flimsy buttons that rattle. And Received fake product! Duplicate item with no serial number.",Bad Build Quality;Fake/Counterfeit Product
+REV-IN-0375,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Fragile back panel with scratches out of the box. Poor build.. Distorted sound at high volume, sound is muffled.",Bad Build Quality;Bad Sound Quality
+REV-IN-0376,Samsung Galaxy M34 5G,Mobile Phone,2,"Rude customer care and replacement request rejected without cause. Also, Substandard material used, feels very flimsy and fragile.",Customer Support Issue;Bad Build Quality
+REV-IN-0377,OnePlus Nord CE 3 Lite,Mobile Phone,5.0,Superb bass and crystal clear audio output.,Good Sound Quality
+REV-IN-0378,Noise Pulse 2 Max Smartwatch,Wearable,2,"Excellent battery life, great battery backup for students. And Received fake item, scam seller on marketplace.",Good Battery Life;Fake/Counterfeit Product
+REV-IN-0379,Samsung Galaxy M34 5G,Mobile Phone,3,Overheating problem observed within 15 minutes of camera usage. And Seal was broken and dented box received. Poor packaging.. Very well packed and safe packaging. No damage. 👎,Heating Issue;Packaging Issue;Good Packaging
+REV-IN-0380,Fastrack Limitless FS1 Pro,Wearable,2,"Packaging issue, broken seal on the mobile carton. Moreover, Pathetic customer support, seller not responding to return request.",Packaging Issue;Customer Support Issue
+REV-IN-0381,Samsung Galaxy M34 5G,Mobile Phone,2,"Worst sound quality, bass is missing completely in these earbuds.",Bad Sound Quality
+REV-IN-0382,Mi 20000mAh Power Bank 3i,Electronics Accessory,5.0,Massive battery lasts whole day with heavy gaming and YouTube.,Good Battery Life
+REV-IN-0383,Noise Pulse 2 Max Smartwatch,Wearable,2,"Reached after 10 days! Extremely slow delivery from Flipkart. However, Not worth the price, high price low quality components.",Late Delivery;Overpriced
+REV-IN-0384,Realme Narzo 60x 5G,Mobile Phone,5.0,"Great deal on Flipkart Big Billion Days, full value for money.",Value for Money
+REV-IN-0385,Redmi Note 13 Pro 5G,Mobile Phone,1.0,"Worst sound quality, bass is missing completely in these earbuds.",Bad Sound Quality
+REV-IN-0386,Boult Audio Z40 Ultra,Wireless Earbuds,1.0,Took too long to reach my location in Patna. Late delivery service.,Late Delivery
+REV-IN-0387,Samsung Galaxy M34 5G,Mobile Phone,2,"Lookalike product, clearly a clone product and not original. 😡",Fake/Counterfeit Product
+REV-IN-0388,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Very disappointed with this purchase. Received fake item, scam seller on marketplace. Moreover, Major heating issue, device gets very hot during video calls.",Fake/Counterfeit Product;Heating Issue
+REV-IN-0389,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Loud and clear vocals with deep bass, superb audio.",Good Sound Quality
+REV-IN-0390,Samsung Galaxy M34 5G,Mobile Phone,5.0,Delivered within 24 hours by Ekart logistics. Express delivery! 🔥,Fast Delivery
+REV-IN-0391,Redmi Note 13 Pro 5G,Mobile Phone,4,"The courier was delayed by 5 days, delivery boy was very late. Also, Delivered within 24 hours by Ekart logistics. Express delivery!",Late Delivery;Fast Delivery
+REV-IN-0392,Samsung Galaxy M34 5G,Mobile Phone,2,Reached after 10 days! Extremely slow delivery from Flipkart.,Late Delivery
+REV-IN-0393,boAt Airdopes 141 ANC,Wireless Earbuds,3,"Battery drains within 4 hours of normal usage. Battery problem. And Worth every penny, bang for the buck purchase. 👎",Battery Issue;Value for Money
+REV-IN-0394,Fastrack Limitless FS1 Pro,Wearable,4,"Sturdy and durable build, feels very premium.",Good Build Quality
+REV-IN-0395,Samsung Galaxy M34 5G,Mobile Phone,2,"Service center refused warranty claim, worst service experience.",Customer Support Issue
+REV-IN-0396,Redmi Note 13 Pro 5G,Mobile Phone,2,Very disappointed with this purchase. The box was damaged and packaging was torn badly.,Packaging Issue
+REV-IN-0397,Realme Narzo 60x 5G,Mobile Phone,4,"Bahut badiya product! Seal was broken and dented box received. Poor packaging. And Original seal intact, excellent packaging by Flipkart seller. 🔥",Packaging Issue;Good Packaging
+REV-IN-0398,Samsung Galaxy M34 5G,Mobile Phone,2,"Creaking body and loose volume buttons. Defective body. However, Blurry photos and grainy pictures in indoor lighting. However, Crisp photos with stunning shots in daylight. Good camera.",Bad Build Quality;Camera Issue;Good Camera Quality
+REV-IN-0399,Fastrack Limitless FS1 Pro,Wearable,2,Seal was broken and dented box received. Poor packaging. 🤮,Packaging Issue
+REV-IN-0400,Mi 20000mAh Power Bank 3i,Electronics Accessory,5.0,"Great camera quality, takes crisp and clear pictures.",Good Camera Quality
+REV-IN-0401,Realme Narzo 60x 5G,Mobile Phone,4,"Lightning fast delivery, arrived early within 24 hours.",Fast Delivery
+REV-IN-0402,Fastrack Limitless FS1 Pro,Wearable,5.0,"Excellent battery life, great battery backup for students. However, Crisp photos with stunning shots in daylight. Good camera.",Good Battery Life;Good Camera Quality
+REV-IN-0403,Realme Buds Air 5 Pro,Wireless Earbuds,2,Seal was broken and dented box received. Poor packaging.,Packaging Issue
+REV-IN-0404,Boult Audio Z40 Ultra,Wireless Earbuds,3,"Superb bass and crystal clear audio output. Moreover, Phone gets hot rapidly even during simple browsing.",Good Sound Quality;Heating Issue
+REV-IN-0405,Noise Pulse 2 Max Smartwatch,Wearable,3,"Excellent camera with true to life dynamic range. However, Battery drains within 4 hours of normal usage. Battery problem.",Good Camera Quality;Battery Issue
+REV-IN-0406,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,"Packaging issue, broken seal on the mobile carton.. Rude customer care and replacement request rejected without cause. Moreover, Long battery life, very happy with standby performance.",Packaging Issue;Customer Support Issue;Good Battery Life
+REV-IN-0407,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,"Very disappointed with this purchase. Completely overpriced for these specs, waste of money.",Overpriced
+REV-IN-0408,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,Delivery delay was unbearable. Courier delayed the package without reason.. Neat and secure packaging with heavy bubble wrap. 😍,Late Delivery;Good Packaging
+REV-IN-0409,Fastrack Limitless FS1 Pro,Wearable,2,"Received fake item, scam seller on marketplace. However, Worst sound quality, bass is missing completely in these earbuds.",Fake/Counterfeit Product;Bad Sound Quality
+REV-IN-0410,Fastrack Limitless FS1 Pro,Wearable,1.0,"Blurry photos and grainy pictures in indoor lighting. And Not worth the price, high price low quality components.",Camera Issue;Overpriced
+REV-IN-0411,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Very disappointed with this purchase. Blurry photos and grainy pictures in indoor lighting. Moreover, Properly packed with thick carton layer, superb packing. ⚠️",Camera Issue;Good Packaging
+REV-IN-0412,Realme Buds Air 5 Pro,Wireless Earbuds,1.0,"Very disappointed with this purchase. Worst sound quality, bass is missing completely in these earbuds.",Bad Sound Quality
+REV-IN-0413,Fastrack Limitless FS1 Pro,Wearable,2,"Not worth the money at 25000 INR, too expensive.",Overpriced
+REV-IN-0414,Mi 20000mAh Power Bank 3i,Electronics Accessory,5.0,Speedy delivery and received in just 2 days.,Fast Delivery
+REV-IN-0415,Boult Audio Z40 Ultra,Wireless Earbuds,3,"Solid battery backup, battery lasts 2 days on single charge.. Received fake item, scam seller on marketplace.",Good Battery Life;Fake/Counterfeit Product
+REV-IN-0416,Realme Buds Air 5 Pro,Wireless Earbuds,5.0,"Sound is amazing, crisp sound and immersive sound stage.",Good Sound Quality
+REV-IN-0417,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,"Worst battery backup, battery percentage drops by 20% in standby.. Worth every penny, bang for the buck purchase.",Battery Issue;Value for Money
+REV-IN-0418,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Very disappointed with this purchase. Tinny sound with no bass at all. Terrible audio. And Duplicate phone, not original packaging and fake IMEI.",Bad Sound Quality;Fake/Counterfeit Product
+REV-IN-0419,Samsung Galaxy M34 5G,Mobile Phone,4,"Overheating problem observed within 15 minutes of camera usage.. Properly packed with thick carton layer, superb packing.",Heating Issue;Good Packaging
+REV-IN-0420,Boult Audio Z40 Ultra,Wireless Earbuds,5.0,Bahut badiya product! Total paisa vasool! Best phone in this price segment. 🎉,Value for Money
+REV-IN-0421,Redmi Note 13 Pro 5G,Mobile Phone,5.0,"Excellent battery life, great battery backup for students. 🔥",Good Battery Life
+REV-IN-0422,boAt Airdopes 141 ANC,Wireless Earbuds,5.0,"Came before time in safe package, very prompt delivery. 👌",Fast Delivery
+REV-IN-0423,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Duplicate phone, not original packaging and fake IMEI.",Fake/Counterfeit Product
+REV-IN-0424,Realme Buds Air 5 Pro,Wireless Earbuds,1.0,Phone gets hot rapidly even during simple browsing. ❌,Heating Issue
+REV-IN-0425,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,"Terrible photos with washed out colors. Camera issue. Also, Sound quality is poor and mic is not working properly. 💔",Camera Issue;Bad Sound Quality
+REV-IN-0426,Realme Narzo 60x 5G,Mobile Phone,5.0,Budget friendly device with flagship specs. Worth the price. 👍,Value for Money
+REV-IN-0427,boAt Airdopes 141 ANC,Wireless Earbuds,1.0,"Not worth the price, high price low quality components. 😤",Overpriced
+REV-IN-0428,Fastrack Limitless FS1 Pro,Wearable,2,"Poor finishing with uneven edges, cheap plastic look. And Rude customer care and replacement request rejected without cause.",Bad Build Quality;Customer Support Issue
+REV-IN-0429,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Counterfeit earbuds, first copy sent by fraud seller.",Fake/Counterfeit Product
+REV-IN-0430,Noise Pulse 2 Max Smartwatch,Wearable,2,"Worst sound quality, bass is missing completely in these earbuds.",Bad Sound Quality
+REV-IN-0431,Fastrack Limitless FS1 Pro,Wearable,4,"Reached after 10 days! Extremely slow delivery from Flipkart.. Original seal intact, excellent packaging by Flipkart seller.",Late Delivery;Good Packaging
+REV-IN-0432,Redmi Note 13 Pro 5G,Mobile Phone,4,Phone heats up like iron while charging and playing BGMI. And Clear pictures and portrait mode is great. Awesome camera. ⭐⭐⭐⭐⭐,Heating Issue;Good Camera Quality
+REV-IN-0433,Boult Audio Z40 Ultra,Wireless Earbuds,5.0,"Came before time in safe package, very prompt delivery. 😍",Fast Delivery
+REV-IN-0434,Samsung Galaxy M34 5G,Mobile Phone,3,"Very disappointed with this purchase. Took too long to reach my location in Patna. Late delivery service. Moreover, No bubble wrap inside, crushed package arrived. Also, Original seal intact, excellent packaging by Flipkart seller.",Late Delivery;Packaging Issue;Good Packaging
+REV-IN-0435,Mi 20000mAh Power Bank 3i,Electronics Accessory,3,"Delivered in 1 day! Super fast shipping.. Packaging issue, broken seal on the mobile carton. ⚠️",Fast Delivery;Packaging Issue
+REV-IN-0436,Realme Buds Air 5 Pro,Wireless Earbuds,5.0,"Great camera quality, takes crisp and clear pictures. 😍",Good Camera Quality
+REV-IN-0437,Fastrack Limitless FS1 Pro,Wearable,5.0,Bahut badiya product! Delivered in 1 day! Super fast shipping.,Fast Delivery
+REV-IN-0438,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Very disappointed with this purchase. Substandard material used, feels very flimsy and fragile. However, Completely overpriced for these specs, waste of money.",Bad Build Quality;Overpriced
+REV-IN-0439,Realme Buds Air 5 Pro,Wireless Earbuds,2,Very disappointed with this purchase. Creaking body and loose volume buttons. Defective body.. Battery dying quickly after 2 days. Battery discharge issue.,Bad Build Quality;Battery Issue
+REV-IN-0440,Redmi Note 13 Pro 5G,Mobile Phone,5.0,Excellent camera with true to life dynamic range.,Good Camera Quality
+REV-IN-0441,Noise Pulse 2 Max Smartwatch,Wearable,1.0,"Very disappointed with this purchase. Counterfeit earbuds, first copy sent by fraud seller. ❌",Fake/Counterfeit Product
+REV-IN-0442,Samsung Galaxy M34 5G,Mobile Phone,3,"Speedy delivery and received in just 2 days. Also, Waste of money, totally cheated by marketing hype. ⚠️",Fast Delivery;Overpriced
+REV-IN-0443,Mi 20000mAh Power Bank 3i,Electronics Accessory,1.0,"Terrible photos with washed out colors. Camera issue. And Battery dying quickly after 2 days. Battery discharge issue. Moreover, Phone heats up like iron while charging and playing BGMI.",Camera Issue;Battery Issue;Heating Issue
+REV-IN-0444,boAt Airdopes 141 ANC,Wireless Earbuds,2,Battery dying quickly after 2 days. Battery discharge issue. And Terrible photos with washed out colors. Camera issue. ⚠️,Battery Issue;Camera Issue
+REV-IN-0445,Realme Buds Air 5 Pro,Wireless Earbuds,2,Terrible photos with washed out colors. Camera issue.,Camera Issue
+REV-IN-0446,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,"Substandard material used, feels very flimsy and fragile. 👎",Bad Build Quality
+REV-IN-0447,Samsung Galaxy M34 5G,Mobile Phone,3,"Low volume and crackling sound from the left speaker. Also, Premium feel with sturdy metal frame. Good build quality.. Worst camera performance, unusable in low light.",Bad Sound Quality;Good Build Quality;Camera Issue
+REV-IN-0448,OnePlus Nord CE 3 Lite,Mobile Phone,3,"Solid build and tough body, looks sleek and durable. And Helpless support team, no response from seller for 10 days. However, Phone gets hot rapidly even during simple browsing.",Good Build Quality;Customer Support Issue;Heating Issue
+REV-IN-0449,Realme Buds Air 5 Pro,Wireless Earbuds,2,Took too long to reach my location in Patna. Late delivery service.,Late Delivery
+REV-IN-0450,Samsung Galaxy M34 5G,Mobile Phone,5.0,"Long battery life, very happy with standby performance.",Good Battery Life
+REV-IN-0451,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,"Delivered within 24 hours by Ekart logistics. Express delivery! Also, Crystal clear audio with punchy bass. Awesome sound quality. However, Clear pictures and portrait mode is great. Awesome camera.",Fast Delivery;Good Sound Quality;Good Camera Quality
+REV-IN-0452,Realme Buds Air 5 Pro,Wireless Earbuds,3,"Completely overpriced for these specs, waste of money.. Came before time in safe package, very prompt delivery.",Overpriced;Fast Delivery
+REV-IN-0453,boAt Airdopes 141 ANC,Wireless Earbuds,5.0,"Huge battery, battery backup is superb and charges in 30 mins. Also, Excellent camera with true to life dynamic range.",Good Battery Life;Good Camera Quality
+REV-IN-0454,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Front camera bad, pictures look blurry and pixelated.. Lookalike product, clearly a clone product and not original.",Camera Issue;Fake/Counterfeit Product
+REV-IN-0455,OnePlus Nord CE 3 Lite,Mobile Phone,4,"Solid build and tough body, looks sleek and durable. ⭐⭐⭐⭐⭐",Good Build Quality
+REV-IN-0456,Realme Narzo 60x 5G,Mobile Phone,4,"Total paisa vasool! Best phone in this price segment. However, Heats during gaming, excessive heat makes it uncomfortable.",Value for Money;Heating Issue
+REV-IN-0457,Realme Buds Air 5 Pro,Wireless Earbuds,5.0,"Bahut badiya product! Lightning fast delivery, arrived early within 24 hours.",Fast Delivery
+REV-IN-0458,Boult Audio Z40 Ultra,Wireless Earbuds,1.0,Battery drains within 4 hours of normal usage. Battery problem. 💔,Battery Issue
+REV-IN-0459,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Very disappointed with this purchase. The courier was delayed by 5 days, delivery boy was very late. Moreover, Substandard material used, feels very flimsy and fragile.",Late Delivery;Bad Build Quality
+REV-IN-0460,Realme Buds Air 5 Pro,Wireless Earbuds,5.0,"Solid battery backup, battery lasts 2 days on single charge.. Feels premium in hands, ergonomic design and robust build.",Good Battery Life;Good Build Quality
+REV-IN-0461,Realme Buds Air 5 Pro,Wireless Earbuds,2,Took too long to reach my location in Patna. Late delivery service.,Late Delivery
+REV-IN-0462,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Bahut badiya product! Properly packed with thick carton layer, superb packing.. Long battery life, very happy with standby performance.",Good Packaging;Good Battery Life
+REV-IN-0463,Mi 20000mAh Power Bank 3i,Electronics Accessory,3,Waited for weeks to receive the parcel. Delivery was late.. Budget friendly device with flagship specs. Worth the price.,Late Delivery;Value for Money
+REV-IN-0464,Mi 20000mAh Power Bank 3i,Electronics Accessory,3,"Excellent camera with true to life dynamic range. Moreover, Worst camera performance, unusable in low light. ⭐",Good Camera Quality;Camera Issue
+REV-IN-0465,Realme Narzo 60x 5G,Mobile Phone,4,Budget friendly device with flagship specs. Worth the price. 🔥,Value for Money
+REV-IN-0466,Realme Narzo 60x 5G,Mobile Phone,3,"Clear pictures and portrait mode is great. Awesome camera. However, Worst sound quality, bass is missing completely in these earbuds.",Good Camera Quality;Bad Sound Quality
+REV-IN-0467,boAt Airdopes 141 ANC,Wireless Earbuds,3,"Budget friendly device with flagship specs. Worth the price.. Front camera bad, pictures look blurry and pixelated. Moreover, Substandard material used, feels very flimsy and fragile. ⭐",Value for Money;Camera Issue;Bad Build Quality
+REV-IN-0468,boAt Airdopes 141 ANC,Wireless Earbuds,4,"Crisp photos with stunning shots in daylight. Good camera. However, Poor battery backup, doesn't last even half a day. 🎉",Good Camera Quality;Battery Issue
+REV-IN-0469,Boult Audio Z40 Ultra,Wireless Earbuds,4,"Delivered within 24 hours by Ekart logistics. Express delivery! However, Massive battery lasts whole day with heavy gaming and YouTube.",Fast Delivery;Good Battery Life
+REV-IN-0470,Realme Narzo 60x 5G,Mobile Phone,4,"Sound is amazing, crisp sound and immersive sound stage.",Good Sound Quality
+REV-IN-0471,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Lookalike product, clearly a clone product and not original. Moreover, Fragile back panel with scratches out of the box. Poor build.",Fake/Counterfeit Product;Bad Build Quality
+REV-IN-0472,Boult Audio Z40 Ultra,Wireless Earbuds,5.0,Speedy delivery and received in just 2 days.,Fast Delivery
+REV-IN-0473,Samsung Galaxy M34 5G,Mobile Phone,3,"Blurry photos and grainy pictures in indoor lighting. Moreover, Crystal clear audio with punchy bass. Awesome sound quality.",Camera Issue;Good Sound Quality
+REV-IN-0474,Fastrack Limitless FS1 Pro,Wearable,1.0,"The courier was delayed by 5 days, delivery boy was very late.",Late Delivery
+REV-IN-0475,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Camera lag is noticeable, poor camera sensor in low light.. Lookalike product, clearly a clone product and not original. Also, Great deal on Flipkart Big Billion Days, full value for money. 🤮",Camera Issue;Fake/Counterfeit Product;Value for Money
+REV-IN-0476,Boult Audio Z40 Ultra,Wireless Earbuds,1.0,Creaking body and loose volume buttons. Defective body.,Bad Build Quality
+REV-IN-0477,Boult Audio Z40 Ultra,Wireless Earbuds,3,"High quality material and great finishing all around. And Not worth the money at 25000 INR, too expensive.",Good Build Quality;Overpriced
+REV-IN-0478,Mi 20000mAh Power Bank 3i,Electronics Accessory,3,"Reached after 10 days! Extremely slow delivery from Flipkart. However, Helpless support team, no response from seller for 10 days. And Lightning fast delivery, arrived early within 24 hours.",Late Delivery;Customer Support Issue;Fast Delivery
+REV-IN-0479,Boult Audio Z40 Ultra,Wireless Earbuds,5.0,"Bahut badiya product! Solid build and tough body, looks sleek and durable. ⭐⭐⭐⭐⭐",Good Build Quality
+REV-IN-0480,Samsung Galaxy M34 5G,Mobile Phone,2,"Very disappointed with this purchase. Worst camera performance, unusable in low light. However, Distorted sound at high volume, sound is muffled.",Camera Issue;Bad Sound Quality
+REV-IN-0481,OnePlus Nord CE 3 Lite,Mobile Phone,3,"Distorted sound at high volume, sound is muffled. Also, Sound is amazing, crisp sound and immersive sound stage. Moreover, Neat and secure packaging with heavy bubble wrap.",Bad Sound Quality;Good Sound Quality;Good Packaging
+REV-IN-0482,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Rude customer care and replacement request rejected without cause.. Worst camera performance, unusable in low light. And Substandard material used, feels very flimsy and fragile.",Customer Support Issue;Camera Issue;Bad Build Quality
+REV-IN-0483,Samsung Galaxy M34 5G,Mobile Phone,5.0,"Great deal on Flipkart Big Billion Days, full value for money. ⭐⭐⭐⭐⭐",Value for Money
+REV-IN-0484,Samsung Galaxy M34 5G,Mobile Phone,3,"Very disappointed with this purchase. Very well packed and safe packaging. No damage. However, Completely overpriced for these specs, waste of money.",Good Packaging;Overpriced
+REV-IN-0485,Noise Pulse 2 Max Smartwatch,Wearable,5.0,"Sturdy and durable build, feels very premium. Moreover, Solid battery backup, battery lasts 2 days on single charge.",Good Build Quality;Good Battery Life
+REV-IN-0486,Samsung Galaxy M34 5G,Mobile Phone,4,"Worst sound quality, bass is missing completely in these earbuds. Moreover, Great deal on Flipkart Big Billion Days, full value for money. 👍",Bad Sound Quality;Value for Money
+REV-IN-0487,OnePlus Nord CE 3 Lite,Mobile Phone,4,"Sturdy and durable build, feels very premium. However, Great sound quality, top notch audio clarity during calls.",Good Build Quality;Good Sound Quality
+REV-IN-0488,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,"Huge battery, battery backup is superb and charges in 30 mins. And Worth every penny, bang for the buck purchase.",Good Battery Life;Value for Money
+REV-IN-0489,Boult Audio Z40 Ultra,Wireless Earbuds,4,"Lightning fast delivery, arrived early within 24 hours. Also, Superb camera with natural colors and sharp images. Moreover, Received fake item, scam seller on marketplace.",Fast Delivery;Good Camera Quality;Fake/Counterfeit Product
+REV-IN-0490,Noise Pulse 2 Max Smartwatch,Wearable,4,Premium feel with sturdy metal frame. Good build quality.. Blurry photos and grainy pictures in indoor lighting. 👍,Good Build Quality;Camera Issue
+REV-IN-0491,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Very disappointed with this purchase. Received fake item, scam seller on marketplace.",Fake/Counterfeit Product
+REV-IN-0492,Fastrack Limitless FS1 Pro,Wearable,2,"Poor battery backup, doesn't last even half a day.",Battery Issue
+REV-IN-0493,Fastrack Limitless FS1 Pro,Wearable,2,"Packaging issue, broken seal on the mobile carton. And Counterfeit earbuds, first copy sent by fraud seller.",Packaging Issue;Fake/Counterfeit Product
+REV-IN-0494,Fastrack Limitless FS1 Pro,Wearable,4,"Bahut badiya product! Feels premium in hands, ergonomic design and robust build. Moreover, Waste of rupees, overpriced compared to competitors.",Good Build Quality;Overpriced
+REV-IN-0495,Redmi Note 13 Pro 5G,Mobile Phone,5.0,"Bahut badiya product! Sound is amazing, crisp sound and immersive sound stage.",Good Sound Quality
+REV-IN-0496,Samsung Galaxy M34 5G,Mobile Phone,5.0,Bahut badiya product! Neat and secure packaging with heavy bubble wrap.,Good Packaging
+REV-IN-0497,Realme Buds Air 5 Pro,Wireless Earbuds,3,"Seal was broken and dented box received. Poor packaging. Moreover, Original seal intact, excellent packaging by Flipkart seller.",Packaging Issue;Good Packaging
+REV-IN-0498,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Very disappointed with this purchase. Poor battery backup, doesn't last even half a day.",Battery Issue
+REV-IN-0499,Noise Pulse 2 Max Smartwatch,Wearable,3,"Phone gets hot rapidly even during simple browsing.. Warranty not honored by brand service center. However, Loud and clear vocals with deep bass, superb audio.",Heating Issue;Customer Support Issue;Good Sound Quality
+REV-IN-0500,Fastrack Limitless FS1 Pro,Wearable,2,Creaking body and loose volume buttons. Defective body.,Bad Build Quality
+REV-IN-0501,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,Bahut badiya product! Budget friendly device with flagship specs. Worth the price.,Value for Money
+REV-IN-0502,Samsung Galaxy M34 5G,Mobile Phone,1.0,Warranty not honored by brand service center.,Customer Support Issue
+REV-IN-0503,Mi 20000mAh Power Bank 3i,Electronics Accessory,5.0,Budget friendly device with flagship specs. Worth the price. 🔥,Value for Money
+REV-IN-0504,OnePlus Nord CE 3 Lite,Mobile Phone,4,"Great deal on Flipkart Big Billion Days, full value for money. 🎉",Value for Money
+REV-IN-0505,OnePlus Nord CE 3 Lite,Mobile Phone,5.0,"Worth every rupee spent, amazing value for money.",Value for Money
+REV-IN-0506,boAt Airdopes 141 ANC,Wireless Earbuds,4,Bahut badiya product! High quality material and great finishing all around.,Good Build Quality
+REV-IN-0507,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Very disappointed with this purchase. Waste of rupees, overpriced compared to competitors. ⭐",Overpriced
+REV-IN-0508,Redmi Note 13 Pro 5G,Mobile Phone,1.0,Took too long to reach my location in Patna. Late delivery service. 💔,Late Delivery
+REV-IN-0509,Redmi Note 13 Pro 5G,Mobile Phone,2,Battery drains within 4 hours of normal usage. Battery problem. 🤮,Battery Issue
+REV-IN-0510,Mi 20000mAh Power Bank 3i,Electronics Accessory,3,"Completely overpriced for these specs, waste of money.. Delivered in 1 day! Super fast shipping. Moreover, Huge battery, battery backup is superb and charges in 30 mins. ❌",Overpriced;Fast Delivery;Good Battery Life
+REV-IN-0511,Redmi Note 13 Pro 5G,Mobile Phone,5.0,"Bahut badiya product! Great sound quality, top notch audio clarity during calls. 🔥",Good Sound Quality
+REV-IN-0512,Realme Narzo 60x 5G,Mobile Phone,2,"Very disappointed with this purchase. Sound quality is poor and mic is not working properly. However, Rude customer care and replacement request rejected without cause.",Bad Sound Quality;Customer Support Issue
+REV-IN-0513,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Feels premium in hands, ergonomic design and robust build. However, Rude customer care and replacement request rejected without cause.",Good Build Quality;Customer Support Issue
+REV-IN-0514,Realme Buds Air 5 Pro,Wireless Earbuds,5.0,"Bahut badiya product! Excellent battery life, great battery backup for students. 👌",Good Battery Life
+REV-IN-0515,Redmi Note 13 Pro 5G,Mobile Phone,1.0,"Rude customer care and replacement request rejected without cause. Moreover, Poor battery backup, doesn't last even half a day. 😤",Customer Support Issue;Battery Issue
+REV-IN-0516,Redmi Note 13 Pro 5G,Mobile Phone,1.0,"Worst battery backup, battery percentage drops by 20% in standby. ⚠️",Battery Issue
+REV-IN-0517,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Terrible photos with washed out colors. Camera issue. However, Not worth the money at 25000 INR, too expensive. 😡",Camera Issue;Overpriced
+REV-IN-0518,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,Warranty not honored by brand service center. And Tinny sound with no bass at all. Terrible audio.,Customer Support Issue;Bad Sound Quality
+REV-IN-0519,Fastrack Limitless FS1 Pro,Wearable,4,"Solid battery backup, battery lasts 2 days on single charge. Moreover, Seal was broken and dented box received. Poor packaging. Also, Sturdy and durable build, feels very premium.",Good Battery Life;Packaging Issue;Good Build Quality
+REV-IN-0520,Samsung Galaxy M34 5G,Mobile Phone,4,"Blurry photos and grainy pictures in indoor lighting. Moreover, Superb bass and crystal clear audio output.. Solid battery backup, battery lasts 2 days on single charge. ❤️",Camera Issue;Good Sound Quality;Good Battery Life
+REV-IN-0521,Noise Pulse 2 Max Smartwatch,Wearable,1.0,Very disappointed with this purchase. Received fake product! Duplicate item with no serial number.,Fake/Counterfeit Product
+REV-IN-0522,Redmi Note 13 Pro 5G,Mobile Phone,1.0,"Service center refused warranty claim, worst service experience. 🤮",Customer Support Issue
+REV-IN-0523,Boult Audio Z40 Ultra,Wireless Earbuds,4,"Feels premium in hands, ergonomic design and robust build. Also, Speedy delivery and received in just 2 days. 👌",Good Build Quality;Fast Delivery
+REV-IN-0524,Realme Narzo 60x 5G,Mobile Phone,4,"Speedy delivery and received in just 2 days. Also, Front camera bad, pictures look blurry and pixelated.",Fast Delivery;Camera Issue
+REV-IN-0525,Redmi Note 13 Pro 5G,Mobile Phone,2,"Very disappointed with this purchase. Fragile back panel with scratches out of the box. Poor build. However, The box was damaged and packaging was torn badly.",Bad Build Quality;Packaging Issue
+REV-IN-0526,Boult Audio Z40 Ultra,Wireless Earbuds,5.0,"Massive battery lasts whole day with heavy gaming and YouTube. Moreover, Worth every penny, bang for the buck purchase.",Good Battery Life;Value for Money
+REV-IN-0527,Realme Narzo 60x 5G,Mobile Phone,5.0,"Long battery life, very happy with standby performance.",Good Battery Life
+REV-IN-0528,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Waste of money, totally cheated by marketing hype. Moreover, Camera lag is noticeable, poor camera sensor in low light. And Received fake item, scam seller on marketplace.",Overpriced;Camera Issue;Fake/Counterfeit Product
+REV-IN-0529,OnePlus Nord CE 3 Lite,Mobile Phone,5.0,"Feels premium in hands, ergonomic design and robust build.",Good Build Quality
+REV-IN-0530,Redmi Note 13 Pro 5G,Mobile Phone,1.0,"Reached after 10 days! Extremely slow delivery from Flipkart. Also, Battery dying quickly after 2 days. Battery discharge issue. And Not worth the price, high price low quality components.",Late Delivery;Battery Issue;Overpriced
+REV-IN-0531,Fastrack Limitless FS1 Pro,Wearable,3,"Very disappointed with this purchase. Charging is too slow and battery heats up rapidly.. Original seal intact, excellent packaging by Flipkart seller. However, Reached after 10 days! Extremely slow delivery from Flipkart. ❌",Battery Issue;Good Packaging;Late Delivery
+REV-IN-0532,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Very disappointed with this purchase. Worst sound quality, bass is missing completely in these earbuds.. Packaging issue, broken seal on the mobile carton.",Bad Sound Quality;Packaging Issue
+REV-IN-0533,boAt Airdopes 141 ANC,Wireless Earbuds,4,Crisp photos with stunning shots in daylight. Good camera.,Good Camera Quality
+REV-IN-0534,Realme Buds Air 5 Pro,Wireless Earbuds,5.0,"Original seal intact, excellent packaging by Flipkart seller.",Good Packaging
+REV-IN-0535,Redmi Note 13 Pro 5G,Mobile Phone,5.0,Clear pictures and portrait mode is great. Awesome camera.. Delivered in 1 day! Super fast shipping.,Good Camera Quality;Fast Delivery
+REV-IN-0536,OnePlus Nord CE 3 Lite,Mobile Phone,5.0,"Bahut badiya product! Great camera quality, takes crisp and clear pictures.",Good Camera Quality
+REV-IN-0537,Realme Buds Air 5 Pro,Wireless Earbuds,4,Superb camera with natural colors and sharp images.,Good Camera Quality
+REV-IN-0538,Redmi Note 13 Pro 5G,Mobile Phone,4,"High quality material and great finishing all around. However, No bubble wrap inside, crushed package arrived.",Good Build Quality;Packaging Issue
+REV-IN-0539,OnePlus Nord CE 3 Lite,Mobile Phone,3,"Distorted sound at high volume, sound is muffled. And Sound is amazing, crisp sound and immersive sound stage.",Bad Sound Quality;Good Sound Quality
+REV-IN-0540,Realme Narzo 60x 5G,Mobile Phone,3,"Budget friendly device with flagship specs. Worth the price.. Camera lag is noticeable, poor camera sensor in low light.",Value for Money;Camera Issue
+REV-IN-0541,Samsung Galaxy M34 5G,Mobile Phone,2,"Completely overpriced for these specs, waste of money. Also, Poor battery backup, doesn't last even half a day. Also, Sound is amazing, crisp sound and immersive sound stage.",Overpriced;Battery Issue;Good Sound Quality
+REV-IN-0542,Fastrack Limitless FS1 Pro,Wearable,3,"Cheap plastic body, flimsy buttons that rattle. However, Delivery delay was unbearable. Courier delayed the package without reason.. Massive battery lasts whole day with heavy gaming and YouTube. ❌",Bad Build Quality;Late Delivery;Good Battery Life
+REV-IN-0543,Fastrack Limitless FS1 Pro,Wearable,2,Charging is too slow and battery heats up rapidly. And Waited for weeks to receive the parcel. Delivery was late. ❌,Battery Issue;Late Delivery
+REV-IN-0544,Fastrack Limitless FS1 Pro,Wearable,1.0,"Completely overpriced for these specs, waste of money.",Overpriced
+REV-IN-0545,Noise Pulse 2 Max Smartwatch,Wearable,3,"Very disappointed with this purchase. Delivery delay was unbearable. Courier delayed the package without reason. Moreover, Substandard material used, feels very flimsy and fragile.. Total paisa vasool! Best phone in this price segment.",Late Delivery;Bad Build Quality;Value for Money
+REV-IN-0546,Boult Audio Z40 Ultra,Wireless Earbuds,4,"Waited for weeks to receive the parcel. Delivery was late. However, Came before time in safe package, very prompt delivery. Also, Properly packed with thick carton layer, superb packing.",Late Delivery;Fast Delivery;Good Packaging
+REV-IN-0547,boAt Airdopes 141 ANC,Wireless Earbuds,1.0,"Duplicate phone, not original packaging and fake IMEI.",Fake/Counterfeit Product
+REV-IN-0548,Redmi Note 13 Pro 5G,Mobile Phone,4,"Feels premium in hands, ergonomic design and robust build.. Loud and clear vocals with deep bass, superb audio. However, No bubble wrap inside, crushed package arrived.",Good Build Quality;Good Sound Quality;Packaging Issue
+REV-IN-0549,Realme Buds Air 5 Pro,Wireless Earbuds,3,"Major heating issue, device gets very hot during video calls. However, Not worth the price, high price low quality components. However, Sturdy and durable build, feels very premium.",Heating Issue;Overpriced;Good Build Quality
+REV-IN-0550,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Worth every penny, bang for the buck purchase. Also, Battery dying quickly after 2 days. Battery discharge issue. However, Phone gets hot rapidly even during simple browsing.",Value for Money;Battery Issue;Heating Issue
+REV-IN-0551,Redmi Note 13 Pro 5G,Mobile Phone,3,"Very disappointed with this purchase. Budget friendly device with flagship specs. Worth the price. However, Duplicate phone, not original packaging and fake IMEI. 💔",Value for Money;Fake/Counterfeit Product
+REV-IN-0552,Fastrack Limitless FS1 Pro,Wearable,4,"Loud and clear vocals with deep bass, superb audio. Also, Received fake product! Duplicate item with no serial number.",Good Sound Quality;Fake/Counterfeit Product
+REV-IN-0553,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Very disappointed with this purchase. Service center refused warranty claim, worst service experience. However, Front camera bad, pictures look blurry and pixelated. ⚠️",Customer Support Issue;Camera Issue
+REV-IN-0554,Redmi Note 13 Pro 5G,Mobile Phone,3,"Worth every rupee spent, amazing value for money. Moreover, Crystal clear audio with punchy bass. Awesome sound quality. And Front camera bad, pictures look blurry and pixelated.",Value for Money;Good Sound Quality;Camera Issue
+REV-IN-0555,Realme Buds Air 5 Pro,Wireless Earbuds,5.0,Speedy delivery and received in just 2 days.,Fast Delivery
+REV-IN-0556,Realme Buds Air 5 Pro,Wireless Earbuds,3,"Lookalike product, clearly a clone product and not original. Also, Delivered within 24 hours by Ekart logistics. Express delivery!",Fake/Counterfeit Product;Fast Delivery
+REV-IN-0557,Boult Audio Z40 Ultra,Wireless Earbuds,5.0,Speedy delivery and received in just 2 days.,Fast Delivery
+REV-IN-0558,Redmi Note 13 Pro 5G,Mobile Phone,2,"Not worth the money at 25000 INR, too expensive.",Overpriced
+REV-IN-0559,Samsung Galaxy M34 5G,Mobile Phone,4,Speedy delivery and received in just 2 days.,Fast Delivery
+REV-IN-0560,Realme Narzo 60x 5G,Mobile Phone,4,"Securely packed item arrived in pristine condition. Moreover, Long battery life, very happy with standby performance.",Good Packaging;Good Battery Life
+REV-IN-0561,Samsung Galaxy M34 5G,Mobile Phone,2,"Very disappointed with this purchase. Low volume and crackling sound from the left speaker. However, Waste of money, totally cheated by marketing hype.",Bad Sound Quality;Overpriced
+REV-IN-0562,Realme Narzo 60x 5G,Mobile Phone,2,"Very disappointed with this purchase. Worst camera performance, unusable in low light.. No bubble wrap inside, crushed package arrived.",Camera Issue;Packaging Issue
+REV-IN-0563,Boult Audio Z40 Ultra,Wireless Earbuds,5.0,"Excellent battery life, great battery backup for students.",Good Battery Life
+REV-IN-0564,Samsung Galaxy M34 5G,Mobile Phone,4,"Bahut badiya product! Excellent battery life, great battery backup for students. However, Delivered within 24 hours by Ekart logistics. Express delivery! However, Distorted sound at high volume, sound is muffled. ❤️",Good Battery Life;Fast Delivery;Bad Sound Quality
+REV-IN-0565,Mi 20000mAh Power Bank 3i,Electronics Accessory,3,"Took too long to reach my location in Patna. Late delivery service. Also, Helpless support team, no response from seller for 10 days.. Properly packed with thick carton layer, superb packing.",Late Delivery;Customer Support Issue;Good Packaging
+REV-IN-0566,Boult Audio Z40 Ultra,Wireless Earbuds,1.0,Very disappointed with this purchase. Low volume and crackling sound from the left speaker. 😤,Bad Sound Quality
+REV-IN-0567,Redmi Note 13 Pro 5G,Mobile Phone,2,"Cheap plastic body, flimsy buttons that rattle. However, Phone heats up like iron while charging and playing BGMI. ❌",Bad Build Quality;Heating Issue
+REV-IN-0568,Fastrack Limitless FS1 Pro,Wearable,3,"Long battery life, very happy with standby performance. And Completely overpriced for these specs, waste of money.",Good Battery Life;Overpriced
+REV-IN-0569,Realme Narzo 60x 5G,Mobile Phone,2,"No bubble wrap inside, crushed package arrived. And Cheap plastic body, flimsy buttons that rattle.",Packaging Issue;Bad Build Quality
+REV-IN-0570,OnePlus Nord CE 3 Lite,Mobile Phone,4,"Speedy delivery and received in just 2 days. Moreover, Securely packed item arrived in pristine condition.",Fast Delivery;Good Packaging
+REV-IN-0571,boAt Airdopes 141 ANC,Wireless Earbuds,2,Overheating problem observed within 15 minutes of camera usage.,Heating Issue
+REV-IN-0572,Samsung Galaxy M34 5G,Mobile Phone,1.0,"Very disappointed with this purchase. Helpless support team, no response from seller for 10 days. And Lookalike product, clearly a clone product and not original.",Customer Support Issue;Fake/Counterfeit Product
+REV-IN-0573,Redmi Note 13 Pro 5G,Mobile Phone,3,Securely packed item arrived in pristine condition. And Sound quality is poor and mic is not working properly.,Good Packaging;Bad Sound Quality
+REV-IN-0574,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Worst sound quality, bass is missing completely in these earbuds.",Bad Sound Quality
+REV-IN-0575,Boult Audio Z40 Ultra,Wireless Earbuds,4,"Bahut badiya product! Reached after 10 days! Extremely slow delivery from Flipkart.. Properly packed with thick carton layer, superb packing.",Late Delivery;Good Packaging
+REV-IN-0576,Samsung Galaxy M34 5G,Mobile Phone,2,"Heats during gaming, excessive heat makes it uncomfortable.",Heating Issue
+REV-IN-0577,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,"Waste of rupees, overpriced compared to competitors.",Overpriced
+REV-IN-0578,Redmi Note 13 Pro 5G,Mobile Phone,2,"Poor finishing with uneven edges, cheap plastic look.. Phone heats up like iron while charging and playing BGMI.",Bad Build Quality;Heating Issue
+REV-IN-0579,Noise Pulse 2 Max Smartwatch,Wearable,1.0,Battery dying quickly after 2 days. Battery discharge issue.,Battery Issue
+REV-IN-0580,Boult Audio Z40 Ultra,Wireless Earbuds,4,"Excellent camera with true to life dynamic range. And Excellent battery life, great battery backup for students.",Good Camera Quality;Good Battery Life
+REV-IN-0581,Realme Narzo 60x 5G,Mobile Phone,4,"Great sound quality, top notch audio clarity during calls. And Terrible photos with washed out colors. Camera issue. ⭐⭐⭐⭐⭐",Good Sound Quality;Camera Issue
+REV-IN-0582,OnePlus Nord CE 3 Lite,Mobile Phone,3,"Very disappointed with this purchase. Not worth the money at 25000 INR, too expensive.. Took too long to reach my location in Patna. Late delivery service. And Clear pictures and portrait mode is great. Awesome camera.",Overpriced;Late Delivery;Good Camera Quality
+REV-IN-0583,Realme Narzo 60x 5G,Mobile Phone,2,"Counterfeit earbuds, first copy sent by fraud seller. Moreover, Battery drains within 4 hours of normal usage. Battery problem.",Fake/Counterfeit Product;Battery Issue
+REV-IN-0584,Redmi Note 13 Pro 5G,Mobile Phone,4,Speedy delivery and received in just 2 days.,Fast Delivery
+REV-IN-0585,Realme Narzo 60x 5G,Mobile Phone,2,"Poor finishing with uneven edges, cheap plastic look. However, Took too long to reach my location in Patna. Late delivery service. ❌",Bad Build Quality;Late Delivery
+REV-IN-0586,Mi 20000mAh Power Bank 3i,Electronics Accessory,3,"Very disappointed with this purchase. Solid build and tough body, looks sleek and durable.. Battery drains within 4 hours of normal usage. Battery problem.",Good Build Quality;Battery Issue
+REV-IN-0587,Boult Audio Z40 Ultra,Wireless Earbuds,1.0,Overheating problem observed within 15 minutes of camera usage.,Heating Issue
+REV-IN-0588,Fastrack Limitless FS1 Pro,Wearable,2,Seal was broken and dented box received. Poor packaging.,Packaging Issue
+REV-IN-0589,Redmi Note 13 Pro 5G,Mobile Phone,1.0,"Very disappointed with this purchase. Pathetic customer support, seller not responding to return request.",Customer Support Issue
+REV-IN-0590,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Waste of rupees, overpriced compared to competitors.",Overpriced
+REV-IN-0591,Boult Audio Z40 Ultra,Wireless Earbuds,1.0,"Very disappointed with this purchase. Waste of rupees, overpriced compared to competitors. ⭐",Overpriced
+REV-IN-0592,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Not worth the price, high price low quality components. And Service center refused warranty claim, worst service experience.",Overpriced;Customer Support Issue
+REV-IN-0593,Noise Pulse 2 Max Smartwatch,Wearable,2,"Heats during gaming, excessive heat makes it uncomfortable. Also, Completely overpriced for these specs, waste of money.",Heating Issue;Overpriced
+REV-IN-0594,Samsung Galaxy M34 5G,Mobile Phone,2,"Worst camera performance, unusable in low light. 👎",Camera Issue
+REV-IN-0595,Realme Narzo 60x 5G,Mobile Phone,2,Seal was broken and dented box received. Poor packaging.,Packaging Issue
+REV-IN-0596,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Huge battery, battery backup is superb and charges in 30 mins.. Rude customer care and replacement request rejected without cause.",Good Battery Life;Customer Support Issue
+REV-IN-0597,Fastrack Limitless FS1 Pro,Wearable,5.0,"Crystal clear audio with punchy bass. Awesome sound quality. Also, Long battery life, very happy with standby performance.",Good Sound Quality;Good Battery Life
+REV-IN-0598,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Very disappointed with this purchase. Not worth the price, high price low quality components.",Overpriced
+REV-IN-0599,Realme Narzo 60x 5G,Mobile Phone,3,"Great camera quality, takes crisp and clear pictures. However, Phone heats up like iron while charging and playing BGMI.",Good Camera Quality;Heating Issue
+REV-IN-0600,Redmi Note 13 Pro 5G,Mobile Phone,2,"Worst battery backup, battery percentage drops by 20% in standby.. Not worth the money at 25000 INR, too expensive.",Battery Issue;Overpriced
+REV-IN-0601,Noise Pulse 2 Max Smartwatch,Wearable,2,"Substandard material used, feels very flimsy and fragile.",Bad Build Quality
+REV-IN-0602,Realme Narzo 60x 5G,Mobile Phone,4,"Bahut badiya product! Counterfeit earbuds, first copy sent by fraud seller.. Crisp photos with stunning shots in daylight. Good camera.",Fake/Counterfeit Product;Good Camera Quality
+REV-IN-0603,Boult Audio Z40 Ultra,Wireless Earbuds,3,"Camera lag is noticeable, poor camera sensor in low light.. Original seal intact, excellent packaging by Flipkart seller.",Camera Issue;Good Packaging
+REV-IN-0604,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Worth every penny, bang for the buck purchase.",Value for Money
+REV-IN-0605,OnePlus Nord CE 3 Lite,Mobile Phone,3,"Very disappointed with this purchase. Terrible photos with washed out colors. Camera issue. Also, Worth every rupee spent, amazing value for money. 😡",Camera Issue;Value for Money
+REV-IN-0606,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,"Poor battery backup, doesn't last even half a day.. No bubble wrap inside, crushed package arrived.",Battery Issue;Packaging Issue
+REV-IN-0607,Mi 20000mAh Power Bank 3i,Electronics Accessory,3,"Waste of money, totally cheated by marketing hype.. Superb camera with natural colors and sharp images. ⭐",Overpriced;Good Camera Quality
+REV-IN-0608,OnePlus Nord CE 3 Lite,Mobile Phone,4,"Sturdy and durable build, feels very premium. Also, Budget friendly device with flagship specs. Worth the price.",Good Build Quality;Value for Money
+REV-IN-0609,Realme Narzo 60x 5G,Mobile Phone,2,"Pathetic packing from seller, box was completely open. Also, Charging is too slow and battery heats up rapidly.",Packaging Issue;Battery Issue
+REV-IN-0610,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Pathetic packing from seller, box was completely open. Also, Creaking body and loose volume buttons. Defective body.",Packaging Issue;Bad Build Quality
+REV-IN-0611,Mi 20000mAh Power Bank 3i,Electronics Accessory,3,"Overheating problem observed within 15 minutes of camera usage. Also, Budget friendly device with flagship specs. Worth the price.",Heating Issue;Value for Money
+REV-IN-0612,boAt Airdopes 141 ANC,Wireless Earbuds,5.0,"High quality material and great finishing all around. Also, Lightning fast delivery, arrived early within 24 hours.",Good Build Quality;Fast Delivery
+REV-IN-0613,Fastrack Limitless FS1 Pro,Wearable,1.0,"Pathetic customer support, seller not responding to return request.",Customer Support Issue
+REV-IN-0614,boAt Airdopes 141 ANC,Wireless Earbuds,5.0,"Feels premium in hands, ergonomic design and robust build. 😍",Good Build Quality
+REV-IN-0615,Fastrack Limitless FS1 Pro,Wearable,2,"Not worth the price, high price low quality components. However, Terrible photos with washed out colors. Camera issue.",Overpriced;Camera Issue
+REV-IN-0616,Noise Pulse 2 Max Smartwatch,Wearable,3,"Charging is too slow and battery heats up rapidly. However, Received fake item, scam seller on marketplace. However, Great deal on Flipkart Big Billion Days, full value for money.",Battery Issue;Fake/Counterfeit Product;Value for Money
+REV-IN-0617,Redmi Note 13 Pro 5G,Mobile Phone,5.0,"Original seal intact, excellent packaging by Flipkart seller. And Delivered within 24 hours by Ekart logistics. Express delivery!",Good Packaging;Fast Delivery
+REV-IN-0618,Boult Audio Z40 Ultra,Wireless Earbuds,5.0,"Bahut badiya product! Great camera quality, takes crisp and clear pictures. 🎉",Good Camera Quality
+REV-IN-0619,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,Very disappointed with this purchase. Phone gets hot rapidly even during simple browsing.,Heating Issue
+REV-IN-0620,Boult Audio Z40 Ultra,Wireless Earbuds,4,"Budget friendly device with flagship specs. Worth the price. And Feels premium in hands, ergonomic design and robust build.",Value for Money;Good Build Quality
+REV-IN-0621,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Very disappointed with this purchase. Distorted sound at high volume, sound is muffled. Also, Phone gets hot rapidly even during simple browsing.",Bad Sound Quality;Heating Issue
+REV-IN-0622,Realme Narzo 60x 5G,Mobile Phone,2,"Very disappointed with this purchase. Not worth the price, high price low quality components. However, Camera lag is noticeable, poor camera sensor in low light. 👎",Overpriced;Camera Issue
+REV-IN-0623,Fastrack Limitless FS1 Pro,Wearable,2,"Low volume and crackling sound from the left speaker. Moreover, Securely packed item arrived in pristine condition.",Bad Sound Quality;Good Packaging
+REV-IN-0624,Fastrack Limitless FS1 Pro,Wearable,5.0,"Solid battery backup, battery lasts 2 days on single charge. Also, Very well packed and safe packaging. No damage.",Good Battery Life;Good Packaging
+REV-IN-0625,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Major heating issue, device gets very hot during video calls. Moreover, Feels premium in hands, ergonomic design and robust build.",Heating Issue;Good Build Quality
+REV-IN-0626,boAt Airdopes 141 ANC,Wireless Earbuds,5.0,"Premium feel with sturdy metal frame. Good build quality. Moreover, Solid battery backup, battery lasts 2 days on single charge. Also, Great sound quality, top notch audio clarity during calls. 🎉",Good Build Quality;Good Battery Life;Good Sound Quality
+REV-IN-0627,Realme Narzo 60x 5G,Mobile Phone,4,"Premium feel with sturdy metal frame. Good build quality. Also, Securely packed item arrived in pristine condition. Moreover, Reached after 10 days! Extremely slow delivery from Flipkart. 🔥",Good Build Quality;Good Packaging;Late Delivery
+REV-IN-0628,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Heats during gaming, excessive heat makes it uncomfortable. ⭐",Heating Issue
+REV-IN-0629,Realme Buds Air 5 Pro,Wireless Earbuds,3,"The box was damaged and packaging was torn badly.. Great sound quality, top notch audio clarity during calls.",Packaging Issue;Good Sound Quality
+REV-IN-0630,Noise Pulse 2 Max Smartwatch,Wearable,5.0,"Crisp photos with stunning shots in daylight. Good camera. Also, Speedy delivery and received in just 2 days.",Good Camera Quality;Fast Delivery
+REV-IN-0631,boAt Airdopes 141 ANC,Wireless Earbuds,5.0,"Huge battery, battery backup is superb and charges in 30 mins. Moreover, Lightning fast delivery, arrived early within 24 hours.",Good Battery Life;Fast Delivery
+REV-IN-0632,Noise Pulse 2 Max Smartwatch,Wearable,1.0,"Very disappointed with this purchase. Not worth the price, high price low quality components.. Distorted sound at high volume, sound is muffled. 🤮",Overpriced;Bad Sound Quality
+REV-IN-0633,Boult Audio Z40 Ultra,Wireless Earbuds,1.0,"Very disappointed with this purchase. Pathetic customer support, seller not responding to return request. And Waste of money, totally cheated by marketing hype.",Customer Support Issue;Overpriced
+REV-IN-0634,Realme Narzo 60x 5G,Mobile Phone,2,"Received fake item, scam seller on marketplace.",Fake/Counterfeit Product
+REV-IN-0635,Fastrack Limitless FS1 Pro,Wearable,2,The box was damaged and packaging was torn badly. 😡,Packaging Issue
+REV-IN-0636,Fastrack Limitless FS1 Pro,Wearable,1.0,Battery drains within 4 hours of normal usage. Battery problem.,Battery Issue
+REV-IN-0637,Realme Narzo 60x 5G,Mobile Phone,3,"Massive battery lasts whole day with heavy gaming and YouTube.. No bubble wrap inside, crushed package arrived. ⚠️",Good Battery Life;Packaging Issue
+REV-IN-0638,Realme Buds Air 5 Pro,Wireless Earbuds,1.0,Battery dying quickly after 2 days. Battery discharge issue.,Battery Issue
+REV-IN-0639,Noise Pulse 2 Max Smartwatch,Wearable,5.0,"Solid build and tough body, looks sleek and durable. ⭐⭐⭐⭐⭐",Good Build Quality
+REV-IN-0640,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,"Lightning fast delivery, arrived early within 24 hours.",Fast Delivery
+REV-IN-0641,Realme Buds Air 5 Pro,Wireless Earbuds,1.0,"The courier was delayed by 5 days, delivery boy was very late. Also, Pathetic customer support, seller not responding to return request.",Late Delivery;Customer Support Issue
+REV-IN-0642,boAt Airdopes 141 ANC,Wireless Earbuds,1.0,"Service center refused warranty claim, worst service experience. ❌",Customer Support Issue
+REV-IN-0643,Realme Buds Air 5 Pro,Wireless Earbuds,5.0,"Long battery life, very happy with standby performance. 👍",Good Battery Life
+REV-IN-0644,Fastrack Limitless FS1 Pro,Wearable,2,"Cheap plastic body, flimsy buttons that rattle. Also, Terrible photos with washed out colors. Camera issue.. Low volume and crackling sound from the left speaker.",Bad Build Quality;Camera Issue;Bad Sound Quality
+REV-IN-0645,Boult Audio Z40 Ultra,Wireless Earbuds,1.0,"Waste of money, totally cheated by marketing hype. However, Distorted sound at high volume, sound is muffled.",Overpriced;Bad Sound Quality
+REV-IN-0646,Mi 20000mAh Power Bank 3i,Electronics Accessory,5.0,"Massive battery lasts whole day with heavy gaming and YouTube. However, Came before time in safe package, very prompt delivery.",Good Battery Life;Fast Delivery
+REV-IN-0647,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,Speedy delivery and received in just 2 days. 🔥,Fast Delivery
+REV-IN-0648,Realme Narzo 60x 5G,Mobile Phone,5.0,"Great sound quality, top notch audio clarity during calls.",Good Sound Quality
+REV-IN-0649,Noise Pulse 2 Max Smartwatch,Wearable,4,Very well packed and safe packaging. No damage. 🎉,Good Packaging
+REV-IN-0650,Realme Buds Air 5 Pro,Wireless Earbuds,1.0,"Very disappointed with this purchase. No bubble wrap inside, crushed package arrived. Moreover, Helpless support team, no response from seller for 10 days. However, Fragile back panel with scratches out of the box. Poor build.",Packaging Issue;Customer Support Issue;Bad Build Quality
+REV-IN-0651,OnePlus Nord CE 3 Lite,Mobile Phone,3,"Very disappointed with this purchase. Feels premium in hands, ergonomic design and robust build.. Low volume and crackling sound from the left speaker. 💔",Good Build Quality;Bad Sound Quality
+REV-IN-0652,Mi 20000mAh Power Bank 3i,Electronics Accessory,3,"Solid battery backup, battery lasts 2 days on single charge.. Phone gets hot rapidly even during simple browsing.",Good Battery Life;Heating Issue
+REV-IN-0653,Boult Audio Z40 Ultra,Wireless Earbuds,3,"Pathetic packing from seller, box was completely open. And Worth every rupee spent, amazing value for money. Also, Helpless support team, no response from seller for 10 days.",Packaging Issue;Value for Money;Customer Support Issue
+REV-IN-0654,OnePlus Nord CE 3 Lite,Mobile Phone,4,"Worth every penny, bang for the buck purchase.",Value for Money
+REV-IN-0655,Samsung Galaxy M34 5G,Mobile Phone,3,"The courier was delayed by 5 days, delivery boy was very late. Moreover, Worth every penny, bang for the buck purchase. Moreover, Received fake item, scam seller on marketplace.",Late Delivery;Value for Money;Fake/Counterfeit Product
+REV-IN-0656,Realme Narzo 60x 5G,Mobile Phone,2,"Superb bass and crystal clear audio output. However, No bubble wrap inside, crushed package arrived.",Good Sound Quality;Packaging Issue
+REV-IN-0657,Realme Narzo 60x 5G,Mobile Phone,2,Fragile back panel with scratches out of the box. Poor build.,Bad Build Quality
+REV-IN-0658,Fastrack Limitless FS1 Pro,Wearable,1.0,"Not worth the money at 25000 INR, too expensive.",Overpriced
+REV-IN-0659,Noise Pulse 2 Max Smartwatch,Wearable,2,"Delivery delay was unbearable. Courier delayed the package without reason. Also, Seal was broken and dented box received. Poor packaging. ❌",Late Delivery;Packaging Issue
+REV-IN-0660,Fastrack Limitless FS1 Pro,Wearable,2,Very disappointed with this purchase. Tinny sound with no bass at all. Terrible audio. And The box was damaged and packaging was torn badly.,Bad Sound Quality;Packaging Issue
+REV-IN-0661,Noise Pulse 2 Max Smartwatch,Wearable,3,"Came before time in safe package, very prompt delivery. Also, Worst camera performance, unusable in low light.",Fast Delivery;Camera Issue
+REV-IN-0662,Samsung Galaxy M34 5G,Mobile Phone,4,"Great sound quality, top notch audio clarity during calls. However, Securely packed item arrived in pristine condition. And Major heating issue, device gets very hot during video calls.",Good Sound Quality;Good Packaging;Heating Issue
+REV-IN-0663,Realme Buds Air 5 Pro,Wireless Earbuds,2,Seal was broken and dented box received. Poor packaging.,Packaging Issue
+REV-IN-0664,Realme Narzo 60x 5G,Mobile Phone,2,"Poor finishing with uneven edges, cheap plastic look. Moreover, Completely overpriced for these specs, waste of money. 🤮",Bad Build Quality;Overpriced
+REV-IN-0665,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Seal was broken and dented box received. Poor packaging.. Original seal intact, excellent packaging by Flipkart seller. Also, Counterfeit earbuds, first copy sent by fraud seller. 💔",Packaging Issue;Good Packaging;Fake/Counterfeit Product
+REV-IN-0666,Realme Buds Air 5 Pro,Wireless Earbuds,1.0,Reached after 10 days! Extremely slow delivery from Flipkart. ⚠️,Late Delivery
+REV-IN-0667,Boult Audio Z40 Ultra,Wireless Earbuds,4,Budget friendly device with flagship specs. Worth the price.. Phone gets hot rapidly even during simple browsing.,Value for Money;Heating Issue
+REV-IN-0668,boAt Airdopes 141 ANC,Wireless Earbuds,3,"Very disappointed with this purchase. Creaking body and loose volume buttons. Defective body. And Huge battery, battery backup is superb and charges in 30 mins.",Bad Build Quality;Good Battery Life
+REV-IN-0669,Noise Pulse 2 Max Smartwatch,Wearable,4,"Long battery life, very happy with standby performance.",Good Battery Life
+REV-IN-0670,Samsung Galaxy M34 5G,Mobile Phone,3,"Poor battery backup, doesn't last even half a day.. Massive battery lasts whole day with heavy gaming and YouTube. ❌",Battery Issue;Good Battery Life
+REV-IN-0671,OnePlus Nord CE 3 Lite,Mobile Phone,3,"Came before time in safe package, very prompt delivery.. Overheating problem observed within 15 minutes of camera usage.",Fast Delivery;Heating Issue
+REV-IN-0672,Realme Narzo 60x 5G,Mobile Phone,3,Superb camera with natural colors and sharp images.. Rude customer care and replacement request rejected without cause.. Received fake product! Duplicate item with no serial number.,Good Camera Quality;Customer Support Issue;Fake/Counterfeit Product
+REV-IN-0673,Mi 20000mAh Power Bank 3i,Electronics Accessory,3,"Battery drains within 4 hours of normal usage. Battery problem.. Not worth the money at 25000 INR, too expensive. Also, Solid battery backup, battery lasts 2 days on single charge.",Battery Issue;Overpriced;Good Battery Life
+REV-IN-0674,OnePlus Nord CE 3 Lite,Mobile Phone,1.0,Very disappointed with this purchase. Seal was broken and dented box received. Poor packaging.,Packaging Issue
+REV-IN-0675,Boult Audio Z40 Ultra,Wireless Earbuds,4,"Solid build and tough body, looks sleek and durable. 💯",Good Build Quality
+REV-IN-0676,Realme Narzo 60x 5G,Mobile Phone,4,"Clear pictures and portrait mode is great. Awesome camera. And Tinny sound with no bass at all. Terrible audio. Moreover, Crystal clear audio with punchy bass. Awesome sound quality. 🎉",Good Camera Quality;Bad Sound Quality;Good Sound Quality
+REV-IN-0677,Noise Pulse 2 Max Smartwatch,Wearable,2,"Camera lag is noticeable, poor camera sensor in low light.",Camera Issue
+REV-IN-0678,Realme Narzo 60x 5G,Mobile Phone,2,"Not worth the money at 25000 INR, too expensive. 🤮",Overpriced
+REV-IN-0679,Realme Buds Air 5 Pro,Wireless Earbuds,1.0,"Packaging issue, broken seal on the mobile carton.",Packaging Issue
+REV-IN-0680,Boult Audio Z40 Ultra,Wireless Earbuds,4,"Bahut badiya product! The box was damaged and packaging was torn badly. Moreover, Clear pictures and portrait mode is great. Awesome camera.. Lightning fast delivery, arrived early within 24 hours.",Packaging Issue;Good Camera Quality;Fast Delivery
+REV-IN-0681,Samsung Galaxy M34 5G,Mobile Phone,2,"Cheap plastic body, flimsy buttons that rattle. Moreover, Warranty not honored by brand service center.",Bad Build Quality;Customer Support Issue
+REV-IN-0682,Redmi Note 13 Pro 5G,Mobile Phone,3,Battery dying quickly after 2 days. Battery discharge issue. And High quality material and great finishing all around.,Battery Issue;Good Build Quality
+REV-IN-0683,OnePlus Nord CE 3 Lite,Mobile Phone,4,High quality material and great finishing all around.,Good Build Quality
+REV-IN-0684,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,Bahut badiya product! Premium feel with sturdy metal frame. Good build quality.. Warranty not honored by brand service center. ❤️,Good Build Quality;Customer Support Issue
+REV-IN-0685,Redmi Note 13 Pro 5G,Mobile Phone,2,"Not worth the price, high price low quality components. ❌",Overpriced
+REV-IN-0686,Noise Pulse 2 Max Smartwatch,Wearable,2,"Poor finishing with uneven edges, cheap plastic look.",Bad Build Quality
+REV-IN-0687,Samsung Galaxy M34 5G,Mobile Phone,4,"Excellent battery life, great battery backup for students. And Overheating problem observed within 15 minutes of camera usage. ⭐⭐⭐⭐⭐",Good Battery Life;Heating Issue
+REV-IN-0688,Redmi Note 13 Pro 5G,Mobile Phone,2,Creaking body and loose volume buttons. Defective body.,Bad Build Quality
+REV-IN-0689,Samsung Galaxy M34 5G,Mobile Phone,1.0,"Worst battery backup, battery percentage drops by 20% in standby.",Battery Issue
+REV-IN-0690,Boult Audio Z40 Ultra,Wireless Earbuds,3,"Received fake item, scam seller on marketplace. However, Neat and secure packaging with heavy bubble wrap.",Fake/Counterfeit Product;Good Packaging
+REV-IN-0691,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Worst battery backup, battery percentage drops by 20% in standby. And Waste of money, totally cheated by marketing hype. 👎",Battery Issue;Overpriced
+REV-IN-0692,Samsung Galaxy M34 5G,Mobile Phone,2,"Fragile back panel with scratches out of the box. Poor build. Also, Battery drains within 4 hours of normal usage. Battery problem. ⭐",Bad Build Quality;Battery Issue
+REV-IN-0693,Redmi Note 13 Pro 5G,Mobile Phone,5.0,Speedy delivery and received in just 2 days. 😍,Fast Delivery
+REV-IN-0694,Redmi Note 13 Pro 5G,Mobile Phone,1.0,"The courier was delayed by 5 days, delivery boy was very late.",Late Delivery
+REV-IN-0695,OnePlus Nord CE 3 Lite,Mobile Phone,1.0,Blurry photos and grainy pictures in indoor lighting. ❌,Camera Issue
+REV-IN-0696,Noise Pulse 2 Max Smartwatch,Wearable,1.0,"Very disappointed with this purchase. Lookalike product, clearly a clone product and not original.",Fake/Counterfeit Product
+REV-IN-0697,Fastrack Limitless FS1 Pro,Wearable,2,"Very disappointed with this purchase. Counterfeit earbuds, first copy sent by fraud seller. Also, Distorted sound at high volume, sound is muffled.",Fake/Counterfeit Product;Bad Sound Quality
+REV-IN-0698,OnePlus Nord CE 3 Lite,Mobile Phone,1.0,"Warranty not honored by brand service center. And Front camera bad, pictures look blurry and pixelated. Moreover, Received fake product! Duplicate item with no serial number.",Customer Support Issue;Camera Issue;Fake/Counterfeit Product
+REV-IN-0699,Realme Buds Air 5 Pro,Wireless Earbuds,2,Phone heats up like iron while charging and playing BGMI. 💔,Heating Issue
+REV-IN-0700,Noise Pulse 2 Max Smartwatch,Wearable,4,"Came before time in safe package, very prompt delivery. And The box was damaged and packaging was torn badly.",Fast Delivery;Packaging Issue
+REV-IN-0701,Mi 20000mAh Power Bank 3i,Electronics Accessory,5.0,Budget friendly device with flagship specs. Worth the price. 😍,Value for Money
+REV-IN-0702,Mi 20000mAh Power Bank 3i,Electronics Accessory,3,"Front camera bad, pictures look blurry and pixelated. Also, Massive battery lasts whole day with heavy gaming and YouTube. Also, Delivery delay was unbearable. Courier delayed the package without reason. 🤮",Camera Issue;Good Battery Life;Late Delivery
+REV-IN-0703,Realme Narzo 60x 5G,Mobile Phone,2,"Excellent battery life, great battery backup for students.. Seal was broken and dented box received. Poor packaging.",Good Battery Life;Packaging Issue
+REV-IN-0704,OnePlus Nord CE 3 Lite,Mobile Phone,4,"Warranty not honored by brand service center. Moreover, Feels premium in hands, ergonomic design and robust build.",Customer Support Issue;Good Build Quality
+REV-IN-0705,Realme Buds Air 5 Pro,Wireless Earbuds,3,"Received fake item, scam seller on marketplace. However, Premium feel with sturdy metal frame. Good build quality. However, No bubble wrap inside, crushed package arrived. 😡",Fake/Counterfeit Product;Good Build Quality;Packaging Issue
+REV-IN-0706,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,"Bahut badiya product! Long battery life, very happy with standby performance. And Clear pictures and portrait mode is great. Awesome camera.",Good Battery Life;Good Camera Quality
+REV-IN-0707,Realme Narzo 60x 5G,Mobile Phone,2,"Received fake item, scam seller on marketplace. Moreover, Rude customer care and replacement request rejected without cause.",Fake/Counterfeit Product;Customer Support Issue
+REV-IN-0708,Noise Pulse 2 Max Smartwatch,Wearable,3,Delivery delay was unbearable. Courier delayed the package without reason. And Delivered within 24 hours by Ekart logistics. Express delivery!,Late Delivery;Fast Delivery
+REV-IN-0709,Redmi Note 13 Pro 5G,Mobile Phone,2,Fragile back panel with scratches out of the box. Poor build.,Bad Build Quality
+REV-IN-0710,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Securely packed item arrived in pristine condition. Moreover, Warranty not honored by brand service center.",Good Packaging;Customer Support Issue
+REV-IN-0711,Boult Audio Z40 Ultra,Wireless Earbuds,5.0,High quality material and great finishing all around.,Good Build Quality
+REV-IN-0712,Noise Pulse 2 Max Smartwatch,Wearable,1.0,"Cheap plastic body, flimsy buttons that rattle. However, Phone gets hot rapidly even during simple browsing.",Bad Build Quality;Heating Issue
+REV-IN-0713,Fastrack Limitless FS1 Pro,Wearable,1.0,"Heats during gaming, excessive heat makes it uncomfortable.",Heating Issue
+REV-IN-0714,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Loud and clear vocals with deep bass, superb audio.",Good Sound Quality
+REV-IN-0715,Realme Narzo 60x 5G,Mobile Phone,3,"Neat and secure packaging with heavy bubble wrap. Moreover, Overheating problem observed within 15 minutes of camera usage.. No bubble wrap inside, crushed package arrived.",Good Packaging;Heating Issue;Packaging Issue
+REV-IN-0716,Redmi Note 13 Pro 5G,Mobile Phone,2,"Very disappointed with this purchase. Delivery delay was unbearable. Courier delayed the package without reason.. Heats during gaming, excessive heat makes it uncomfortable. ⭐",Late Delivery;Heating Issue
+REV-IN-0717,OnePlus Nord CE 3 Lite,Mobile Phone,1.0,"Duplicate phone, not original packaging and fake IMEI.",Fake/Counterfeit Product
+REV-IN-0718,Realme Buds Air 5 Pro,Wireless Earbuds,1.0,"Pathetic packing from seller, box was completely open. 😡",Packaging Issue
+REV-IN-0719,Fastrack Limitless FS1 Pro,Wearable,5.0,Superb bass and crystal clear audio output.,Good Sound Quality
+REV-IN-0720,Fastrack Limitless FS1 Pro,Wearable,1.0,Overheating problem observed within 15 minutes of camera usage.,Heating Issue
+REV-IN-0721,Realme Buds Air 5 Pro,Wireless Earbuds,2,Seal was broken and dented box received. Poor packaging.,Packaging Issue
+REV-IN-0722,Boult Audio Z40 Ultra,Wireless Earbuds,5.0,"Great deal on Flipkart Big Billion Days, full value for money.",Value for Money
+REV-IN-0723,Boult Audio Z40 Ultra,Wireless Earbuds,1.0,Waited for weeks to receive the parcel. Delivery was late.,Late Delivery
+REV-IN-0724,Mi 20000mAh Power Bank 3i,Electronics Accessory,5.0,"Worth every penny, bang for the buck purchase.",Value for Money
+REV-IN-0725,Noise Pulse 2 Max Smartwatch,Wearable,4,"Sound is amazing, crisp sound and immersive sound stage. Also, Charging is too slow and battery heats up rapidly.",Good Sound Quality;Battery Issue
+REV-IN-0726,boAt Airdopes 141 ANC,Wireless Earbuds,4,"Long battery life, very happy with standby performance. Also, High quality material and great finishing all around. 🔥",Good Battery Life;Good Build Quality
+REV-IN-0727,boAt Airdopes 141 ANC,Wireless Earbuds,3,"Total paisa vasool! Best phone in this price segment. However, Counterfeit earbuds, first copy sent by fraud seller. ❌",Value for Money;Fake/Counterfeit Product
+REV-IN-0728,Samsung Galaxy M34 5G,Mobile Phone,3,"Delivered in 1 day! Super fast shipping.. Pathetic customer support, seller not responding to return request. 👎",Fast Delivery;Customer Support Issue
+REV-IN-0729,Realme Buds Air 5 Pro,Wireless Earbuds,3,"Packaging issue, broken seal on the mobile carton.. Crisp photos with stunning shots in daylight. Good camera.. Worth every penny, bang for the buck purchase.",Packaging Issue;Good Camera Quality;Value for Money
+REV-IN-0730,boAt Airdopes 141 ANC,Wireless Earbuds,3,"Pathetic packing from seller, box was completely open.. Sound is amazing, crisp sound and immersive sound stage.",Packaging Issue;Good Sound Quality
+REV-IN-0731,OnePlus Nord CE 3 Lite,Mobile Phone,3,"Distorted sound at high volume, sound is muffled.. Battery dying quickly after 2 days. Battery discharge issue. Also, Delivered within 24 hours by Ekart logistics. Express delivery!",Bad Sound Quality;Battery Issue;Fast Delivery
+REV-IN-0732,Realme Narzo 60x 5G,Mobile Phone,5.0,"Great deal on Flipkart Big Billion Days, full value for money. ❤️",Value for Money
+REV-IN-0733,Samsung Galaxy M34 5G,Mobile Phone,1.0,"Camera lag is noticeable, poor camera sensor in low light.",Camera Issue
+REV-IN-0734,Redmi Note 13 Pro 5G,Mobile Phone,5.0,"Came before time in safe package, very prompt delivery. And Great sound quality, top notch audio clarity during calls.",Fast Delivery;Good Sound Quality
+REV-IN-0735,Boult Audio Z40 Ultra,Wireless Earbuds,3,"Not worth the money at 25000 INR, too expensive. However, Clear pictures and portrait mode is great. Awesome camera. However, Took too long to reach my location in Patna. Late delivery service.",Overpriced;Good Camera Quality;Late Delivery
+REV-IN-0736,Realme Buds Air 5 Pro,Wireless Earbuds,4,"High quality material and great finishing all around. Moreover, No bubble wrap inside, crushed package arrived.",Good Build Quality;Packaging Issue
+REV-IN-0737,Samsung Galaxy M34 5G,Mobile Phone,2,"Duplicate phone, not original packaging and fake IMEI.. Pathetic packing from seller, box was completely open.",Fake/Counterfeit Product;Packaging Issue
+REV-IN-0738,Redmi Note 13 Pro 5G,Mobile Phone,2,"Very disappointed with this purchase. Solid battery backup, battery lasts 2 days on single charge. And Not worth the money at 25000 INR, too expensive.",Good Battery Life;Overpriced
+REV-IN-0739,Samsung Galaxy M34 5G,Mobile Phone,2,"Worst battery backup, battery percentage drops by 20% in standby.",Battery Issue
+REV-IN-0740,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,"Poor battery backup, doesn't last even half a day. And Sturdy and durable build, feels very premium. 🎉",Battery Issue;Good Build Quality
+REV-IN-0741,Realme Buds Air 5 Pro,Wireless Earbuds,3,"Very disappointed with this purchase. Superb bass and crystal clear audio output. Moreover, Waited for weeks to receive the parcel. Delivery was late. However, Service center refused warranty claim, worst service experience. 💔",Good Sound Quality;Late Delivery;Customer Support Issue
+REV-IN-0742,Fastrack Limitless FS1 Pro,Wearable,4,"Bahut badiya product! Solid build and tough body, looks sleek and durable.",Good Build Quality
+REV-IN-0743,Fastrack Limitless FS1 Pro,Wearable,2,"Received fake item, scam seller on marketplace.",Fake/Counterfeit Product
+REV-IN-0744,OnePlus Nord CE 3 Lite,Mobile Phone,4,"Worst sound quality, bass is missing completely in these earbuds. However, High quality material and great finishing all around.",Bad Sound Quality;Good Build Quality
+REV-IN-0745,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Fragile back panel with scratches out of the box. Poor build. However, Distorted sound at high volume, sound is muffled.. Rude customer care and replacement request rejected without cause.",Bad Build Quality;Bad Sound Quality;Customer Support Issue
+REV-IN-0746,Fastrack Limitless FS1 Pro,Wearable,2,"Completely overpriced for these specs, waste of money. Moreover, Packaging issue, broken seal on the mobile carton.",Overpriced;Packaging Issue
+REV-IN-0747,Realme Buds Air 5 Pro,Wireless Earbuds,3,Premium feel with sturdy metal frame. Good build quality. And The box was damaged and packaging was torn badly.,Good Build Quality;Packaging Issue
+REV-IN-0748,Noise Pulse 2 Max Smartwatch,Wearable,3,"Speedy delivery and received in just 2 days. And Delivery delay was unbearable. Courier delayed the package without reason. However, Charging is too slow and battery heats up rapidly.",Fast Delivery;Late Delivery;Battery Issue
+REV-IN-0749,Fastrack Limitless FS1 Pro,Wearable,5.0,"Long battery life, very happy with standby performance.",Good Battery Life
+REV-IN-0750,Samsung Galaxy M34 5G,Mobile Phone,1.0,"Very disappointed with this purchase. Received fake item, scam seller on marketplace. 😤",Fake/Counterfeit Product
+REV-IN-0751,Samsung Galaxy M34 5G,Mobile Phone,4,"High quality material and great finishing all around. And Camera lag is noticeable, poor camera sensor in low light.",Good Build Quality;Camera Issue
+REV-IN-0752,Samsung Galaxy M34 5G,Mobile Phone,2,"Service center refused warranty claim, worst service experience.",Customer Support Issue
+REV-IN-0753,Mi 20000mAh Power Bank 3i,Electronics Accessory,1.0,Battery drains within 4 hours of normal usage. Battery problem. ⭐,Battery Issue
+REV-IN-0754,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,"Pathetic customer support, seller not responding to return request.",Customer Support Issue
+REV-IN-0755,Mi 20000mAh Power Bank 3i,Electronics Accessory,3,Neat and secure packaging with heavy bubble wrap. And Battery drains within 4 hours of normal usage. Battery problem. 💔,Good Packaging;Battery Issue
+REV-IN-0756,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Tinny sound with no bass at all. Terrible audio. Also, Took too long to reach my location in Patna. Late delivery service. ⭐",Bad Sound Quality;Late Delivery
+REV-IN-0757,Noise Pulse 2 Max Smartwatch,Wearable,5.0,"Properly packed with thick carton layer, superb packing.",Good Packaging
+REV-IN-0758,Noise Pulse 2 Max Smartwatch,Wearable,2,"No bubble wrap inside, crushed package arrived.",Packaging Issue
+REV-IN-0759,boAt Airdopes 141 ANC,Wireless Earbuds,2,"The courier was delayed by 5 days, delivery boy was very late. And Phone gets hot rapidly even during simple browsing.",Late Delivery;Heating Issue
+REV-IN-0760,Fastrack Limitless FS1 Pro,Wearable,5.0,"Came before time in safe package, very prompt delivery.",Fast Delivery
+REV-IN-0761,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Clear pictures and portrait mode is great. Awesome camera. However, Packaging issue, broken seal on the mobile carton. However, Low volume and crackling sound from the left speaker.",Good Camera Quality;Packaging Issue;Bad Sound Quality
+REV-IN-0762,Samsung Galaxy M34 5G,Mobile Phone,2,"Helpless support team, no response from seller for 10 days.",Customer Support Issue
+REV-IN-0763,Fastrack Limitless FS1 Pro,Wearable,5.0,Very well packed and safe packaging. No damage. 💯,Good Packaging
+REV-IN-0764,Mi 20000mAh Power Bank 3i,Electronics Accessory,5.0,Total paisa vasool! Best phone in this price segment.,Value for Money
+REV-IN-0765,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Pathetic packing from seller, box was completely open. However, Delivered within 24 hours by Ekart logistics. Express delivery!",Packaging Issue;Fast Delivery
+REV-IN-0766,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,"Duplicate phone, not original packaging and fake IMEI. Moreover, No bubble wrap inside, crushed package arrived.",Fake/Counterfeit Product;Packaging Issue
+REV-IN-0767,boAt Airdopes 141 ANC,Wireless Earbuds,4,"Duplicate phone, not original packaging and fake IMEI. Also, Total paisa vasool! Best phone in this price segment.",Fake/Counterfeit Product;Value for Money
+REV-IN-0768,Boult Audio Z40 Ultra,Wireless Earbuds,5.0,"Properly packed with thick carton layer, superb packing.",Good Packaging
+REV-IN-0769,Noise Pulse 2 Max Smartwatch,Wearable,1.0,"Very disappointed with this purchase. Pathetic packing from seller, box was completely open. ⭐",Packaging Issue
+REV-IN-0770,Samsung Galaxy M34 5G,Mobile Phone,4,Delivered within 24 hours by Ekart logistics. Express delivery!. Seal was broken and dented box received. Poor packaging.,Fast Delivery;Packaging Issue
+REV-IN-0771,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,"Solid build and tough body, looks sleek and durable.. Major heating issue, device gets very hot during video calls. 👎",Good Build Quality;Heating Issue
+REV-IN-0772,Redmi Note 13 Pro 5G,Mobile Phone,4,Neat and secure packaging with heavy bubble wrap.,Good Packaging
+REV-IN-0773,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Warranty not honored by brand service center. However, Substandard material used, feels very flimsy and fragile. Also, Received fake product! Duplicate item with no serial number. 😡",Customer Support Issue;Bad Build Quality;Fake/Counterfeit Product
+REV-IN-0774,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Very disappointed with this purchase. Distorted sound at high volume, sound is muffled. Also, Service center refused warranty claim, worst service experience. And Phone gets hot rapidly even during simple browsing.",Bad Sound Quality;Customer Support Issue;Heating Issue
+REV-IN-0775,Realme Buds Air 5 Pro,Wireless Earbuds,5.0,"Solid battery backup, battery lasts 2 days on single charge.",Good Battery Life
+REV-IN-0776,Mi 20000mAh Power Bank 3i,Electronics Accessory,1.0,"Very disappointed with this purchase. Waste of rupees, overpriced compared to competitors. 🤮",Overpriced
+REV-IN-0777,Redmi Note 13 Pro 5G,Mobile Phone,5.0,"Great deal on Flipkart Big Billion Days, full value for money.",Value for Money
+REV-IN-0778,Boult Audio Z40 Ultra,Wireless Earbuds,3,"Delivered within 24 hours by Ekart logistics. Express delivery! Moreover, Warranty not honored by brand service center. However, Tinny sound with no bass at all. Terrible audio.",Fast Delivery;Customer Support Issue;Bad Sound Quality
+REV-IN-0779,Realme Buds Air 5 Pro,Wireless Earbuds,4,"No bubble wrap inside, crushed package arrived.. Premium feel with sturdy metal frame. Good build quality.",Packaging Issue;Good Build Quality
+REV-IN-0780,Realme Buds Air 5 Pro,Wireless Earbuds,2,Fragile back panel with scratches out of the box. Poor build.,Bad Build Quality
+REV-IN-0781,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Major heating issue, device gets very hot during video calls. And Not worth the money at 25000 INR, too expensive.",Heating Issue;Overpriced
+REV-IN-0782,Samsung Galaxy M34 5G,Mobile Phone,1.0,"Very disappointed with this purchase. Substandard material used, feels very flimsy and fragile. However, Packaging issue, broken seal on the mobile carton.",Bad Build Quality;Packaging Issue
+REV-IN-0783,Realme Buds Air 5 Pro,Wireless Earbuds,3,"Service center refused warranty claim, worst service experience. And Cheap plastic body, flimsy buttons that rattle. However, Very well packed and safe packaging. No damage. 😡",Customer Support Issue;Bad Build Quality;Good Packaging
+REV-IN-0784,Noise Pulse 2 Max Smartwatch,Wearable,5.0,Crystal clear audio with punchy bass. Awesome sound quality. ❤️,Good Sound Quality
+REV-IN-0785,Noise Pulse 2 Max Smartwatch,Wearable,4,"Sturdy and durable build, feels very premium. Also, Battery drains within 4 hours of normal usage. Battery problem.",Good Build Quality;Battery Issue
+REV-IN-0786,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,"Securely packed item arrived in pristine condition. Also, Received fake product! Duplicate item with no serial number. However, Crisp photos with stunning shots in daylight. Good camera.",Good Packaging;Fake/Counterfeit Product;Good Camera Quality
+REV-IN-0787,Noise Pulse 2 Max Smartwatch,Wearable,2,"Substandard material used, feels very flimsy and fragile.",Bad Build Quality
+REV-IN-0788,Samsung Galaxy M34 5G,Mobile Phone,2,"Phone heats up like iron while charging and playing BGMI. Also, Charging is too slow and battery heats up rapidly. ⭐",Heating Issue;Battery Issue
+REV-IN-0789,Boult Audio Z40 Ultra,Wireless Earbuds,5.0,"Feels premium in hands, ergonomic design and robust build.",Good Build Quality
+REV-IN-0790,OnePlus Nord CE 3 Lite,Mobile Phone,1.0,"Received fake item, scam seller on marketplace. 🤮",Fake/Counterfeit Product
+REV-IN-0791,Realme Buds Air 5 Pro,Wireless Earbuds,1.0,"Received fake item, scam seller on marketplace. Also, Blurry photos and grainy pictures in indoor lighting. And Waited for weeks to receive the parcel. Delivery was late.",Fake/Counterfeit Product;Camera Issue;Late Delivery
+REV-IN-0792,Samsung Galaxy M34 5G,Mobile Phone,5.0,Bahut badiya product! Crisp photos with stunning shots in daylight. Good camera.,Good Camera Quality
+REV-IN-0793,Fastrack Limitless FS1 Pro,Wearable,2,"Duplicate phone, not original packaging and fake IMEI.",Fake/Counterfeit Product
+REV-IN-0794,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Overheating problem observed within 15 minutes of camera usage. However, Worst camera performance, unusable in low light.. Delivery delay was unbearable. Courier delayed the package without reason.",Heating Issue;Camera Issue;Late Delivery
+REV-IN-0795,Mi 20000mAh Power Bank 3i,Electronics Accessory,3,Clear pictures and portrait mode is great. Awesome camera. And Low volume and crackling sound from the left speaker.,Good Camera Quality;Bad Sound Quality
+REV-IN-0796,Samsung Galaxy M34 5G,Mobile Phone,2,"Cheap plastic body, flimsy buttons that rattle.. Tinny sound with no bass at all. Terrible audio.",Bad Build Quality;Bad Sound Quality
+REV-IN-0797,Redmi Note 13 Pro 5G,Mobile Phone,5.0,"Solid build and tough body, looks sleek and durable.",Good Build Quality
+REV-IN-0798,Realme Narzo 60x 5G,Mobile Phone,3,"Worst camera performance, unusable in low light. Also, Premium feel with sturdy metal frame. Good build quality.",Camera Issue;Good Build Quality
+REV-IN-0799,Redmi Note 13 Pro 5G,Mobile Phone,4,"Sound is amazing, crisp sound and immersive sound stage.. Duplicate phone, not original packaging and fake IMEI.",Good Sound Quality;Fake/Counterfeit Product
+REV-IN-0800,Boult Audio Z40 Ultra,Wireless Earbuds,4,"Securely packed item arrived in pristine condition. Moreover, Major heating issue, device gets very hot during video calls. 🎉",Good Packaging;Heating Issue
+REV-IN-0801,Realme Narzo 60x 5G,Mobile Phone,5.0,"Worth every rupee spent, amazing value for money. 😍",Value for Money
+REV-IN-0802,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Received fake item, scam seller on marketplace.",Fake/Counterfeit Product
+REV-IN-0803,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,"Very disappointed with this purchase. Service center refused warranty claim, worst service experience. Moreover, Worth every penny, bang for the buck purchase.",Customer Support Issue;Value for Money
+REV-IN-0804,Boult Audio Z40 Ultra,Wireless Earbuds,3,"Properly packed with thick carton layer, superb packing.. Distorted sound at high volume, sound is muffled. Moreover, Sound is amazing, crisp sound and immersive sound stage. 😤",Good Packaging;Bad Sound Quality;Good Sound Quality
+REV-IN-0805,Redmi Note 13 Pro 5G,Mobile Phone,4,"Bahut badiya product! Very well packed and safe packaging. No damage. Moreover, Camera lag is noticeable, poor camera sensor in low light. 👍",Good Packaging;Camera Issue
+REV-IN-0806,Fastrack Limitless FS1 Pro,Wearable,1.0,Very disappointed with this purchase. Creaking body and loose volume buttons. Defective body. ⭐,Bad Build Quality
+REV-IN-0807,Boult Audio Z40 Ultra,Wireless Earbuds,5.0,Delivered within 24 hours by Ekart logistics. Express delivery!,Fast Delivery
+REV-IN-0808,Noise Pulse 2 Max Smartwatch,Wearable,2,"Very disappointed with this purchase. Service center refused warranty claim, worst service experience. Moreover, Charging is too slow and battery heats up rapidly. 😤",Customer Support Issue;Battery Issue
+REV-IN-0809,Fastrack Limitless FS1 Pro,Wearable,5.0,"Worth every rupee spent, amazing value for money. Also, Clear pictures and portrait mode is great. Awesome camera.",Value for Money;Good Camera Quality
+REV-IN-0810,boAt Airdopes 141 ANC,Wireless Earbuds,4,"Bahut badiya product! Long battery life, very happy with standby performance. Also, Reached after 10 days! Extremely slow delivery from Flipkart.",Good Battery Life;Late Delivery
+REV-IN-0811,Fastrack Limitless FS1 Pro,Wearable,3,Delivered within 24 hours by Ekart logistics. Express delivery!. Low volume and crackling sound from the left speaker. 😡,Fast Delivery;Bad Sound Quality
+REV-IN-0812,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Completely overpriced for these specs, waste of money.",Overpriced
+REV-IN-0813,Redmi Note 13 Pro 5G,Mobile Phone,1.0,"Delivery delay was unbearable. Courier delayed the package without reason.. Heats during gaming, excessive heat makes it uncomfortable.",Late Delivery;Heating Issue
+REV-IN-0814,Realme Narzo 60x 5G,Mobile Phone,3,"Solid battery backup, battery lasts 2 days on single charge. However, Cheap plastic body, flimsy buttons that rattle. Also, Seal was broken and dented box received. Poor packaging.",Good Battery Life;Bad Build Quality;Packaging Issue
+REV-IN-0815,Redmi Note 13 Pro 5G,Mobile Phone,4,"Bahut badiya product! Cheap plastic body, flimsy buttons that rattle. And Superb camera with natural colors and sharp images. 😍",Bad Build Quality;Good Camera Quality
+REV-IN-0816,OnePlus Nord CE 3 Lite,Mobile Phone,3,"Superb bass and crystal clear audio output. And Helpless support team, no response from seller for 10 days. ⭐",Good Sound Quality;Customer Support Issue
+REV-IN-0817,Realme Narzo 60x 5G,Mobile Phone,5.0,"Total paisa vasool! Best phone in this price segment. Also, Superb bass and crystal clear audio output. 👍",Value for Money;Good Sound Quality
+REV-IN-0818,Realme Buds Air 5 Pro,Wireless Earbuds,1.0,"Counterfeit earbuds, first copy sent by fraud seller.",Fake/Counterfeit Product
+REV-IN-0819,OnePlus Nord CE 3 Lite,Mobile Phone,3,"Very disappointed with this purchase. Total paisa vasool! Best phone in this price segment. And Not worth the money at 25000 INR, too expensive.",Value for Money;Overpriced
+REV-IN-0820,Redmi Note 13 Pro 5G,Mobile Phone,3,Rude customer care and replacement request rejected without cause.. High quality material and great finishing all around. And Fragile back panel with scratches out of the box. Poor build. 👎,Customer Support Issue;Good Build Quality;Bad Build Quality
+REV-IN-0821,Realme Buds Air 5 Pro,Wireless Earbuds,3,"Charging is too slow and battery heats up rapidly. And Sturdy and durable build, feels very premium.",Battery Issue;Good Build Quality
+REV-IN-0822,boAt Airdopes 141 ANC,Wireless Earbuds,4,"Bahut badiya product! Waste of money, totally cheated by marketing hype. Also, Solid build and tough body, looks sleek and durable. However, Securely packed item arrived in pristine condition.",Overpriced;Good Build Quality;Good Packaging
+REV-IN-0823,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,Took too long to reach my location in Patna. Late delivery service.,Late Delivery
+REV-IN-0824,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,"Pathetic packing from seller, box was completely open. Also, Received fake item, scam seller on marketplace.",Packaging Issue;Fake/Counterfeit Product
+REV-IN-0825,Fastrack Limitless FS1 Pro,Wearable,4,Massive battery lasts whole day with heavy gaming and YouTube.,Good Battery Life
+REV-IN-0826,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,Reached after 10 days! Extremely slow delivery from Flipkart.,Late Delivery
+REV-IN-0827,Realme Narzo 60x 5G,Mobile Phone,3,"Fragile back panel with scratches out of the box. Poor build. And Sound is amazing, crisp sound and immersive sound stage.",Bad Build Quality;Good Sound Quality
+REV-IN-0828,Fastrack Limitless FS1 Pro,Wearable,1.0,Sound quality is poor and mic is not working properly.,Bad Sound Quality
+REV-IN-0829,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,Tinny sound with no bass at all. Terrible audio.,Bad Sound Quality
+REV-IN-0830,Realme Narzo 60x 5G,Mobile Phone,2,"Seal was broken and dented box received. Poor packaging. And Poor battery backup, doesn't last even half a day. 😡",Packaging Issue;Battery Issue
+REV-IN-0831,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Not worth the money at 25000 INR, too expensive. Moreover, The courier was delayed by 5 days, delivery boy was very late.",Overpriced;Late Delivery
+REV-IN-0832,Realme Narzo 60x 5G,Mobile Phone,2,"Waste of money, totally cheated by marketing hype. However, Pathetic customer support, seller not responding to return request. 🤮",Overpriced;Customer Support Issue
+REV-IN-0833,Noise Pulse 2 Max Smartwatch,Wearable,1.0,"Worst sound quality, bass is missing completely in these earbuds.",Bad Sound Quality
+REV-IN-0834,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Worth every rupee spent, amazing value for money. Also, Packaging issue, broken seal on the mobile carton. Also, Waste of money, totally cheated by marketing hype.",Value for Money;Packaging Issue;Overpriced
+REV-IN-0835,Fastrack Limitless FS1 Pro,Wearable,2,"Major heating issue, device gets very hot during video calls. And High quality material and great finishing all around.",Heating Issue;Good Build Quality
+REV-IN-0836,Boult Audio Z40 Ultra,Wireless Earbuds,2,"The box was damaged and packaging was torn badly. Also, Not worth the money at 25000 INR, too expensive. 😡",Packaging Issue;Overpriced
+REV-IN-0837,Realme Buds Air 5 Pro,Wireless Earbuds,1.0,"Packaging issue, broken seal on the mobile carton.",Packaging Issue
+REV-IN-0838,boAt Airdopes 141 ANC,Wireless Earbuds,4,"Total paisa vasool! Best phone in this price segment. Also, The box was damaged and packaging was torn badly. 🎉",Value for Money;Packaging Issue
+REV-IN-0839,Fastrack Limitless FS1 Pro,Wearable,4,"Great sound quality, top notch audio clarity during calls.. Delivery delay was unbearable. Courier delayed the package without reason.",Good Sound Quality;Late Delivery
+REV-IN-0840,Redmi Note 13 Pro 5G,Mobile Phone,2,"Phone heats up like iron while charging and playing BGMI. Also, Low volume and crackling sound from the left speaker.",Heating Issue;Bad Sound Quality
+REV-IN-0841,Fastrack Limitless FS1 Pro,Wearable,2,"Duplicate phone, not original packaging and fake IMEI.",Fake/Counterfeit Product
+REV-IN-0842,Mi 20000mAh Power Bank 3i,Electronics Accessory,1.0,Battery drains within 4 hours of normal usage. Battery problem. 🤮,Battery Issue
+REV-IN-0843,Noise Pulse 2 Max Smartwatch,Wearable,2,"Poor battery backup, doesn't last even half a day.",Battery Issue
+REV-IN-0844,Noise Pulse 2 Max Smartwatch,Wearable,2,"Counterfeit earbuds, first copy sent by fraud seller. However, Worst battery backup, battery percentage drops by 20% in standby. However, Delivery delay was unbearable. Courier delayed the package without reason.",Fake/Counterfeit Product;Battery Issue;Late Delivery
+REV-IN-0845,Realme Narzo 60x 5G,Mobile Phone,2,"Helpless support team, no response from seller for 10 days.",Customer Support Issue
+REV-IN-0846,Fastrack Limitless FS1 Pro,Wearable,3,"Fragile back panel with scratches out of the box. Poor build. Also, Great deal on Flipkart Big Billion Days, full value for money. However, Huge battery, battery backup is superb and charges in 30 mins.",Bad Build Quality;Value for Money;Good Battery Life
+REV-IN-0847,OnePlus Nord CE 3 Lite,Mobile Phone,1.0,"Heats during gaming, excessive heat makes it uncomfortable.",Heating Issue
+REV-IN-0848,Redmi Note 13 Pro 5G,Mobile Phone,1.0,Very disappointed with this purchase. Seal was broken and dented box received. Poor packaging.,Packaging Issue
+REV-IN-0849,Mi 20000mAh Power Bank 3i,Electronics Accessory,1.0,Very disappointed with this purchase. Blurry photos and grainy pictures in indoor lighting. ❌,Camera Issue
+REV-IN-0850,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Very disappointed with this purchase. Major heating issue, device gets very hot during video calls. And Crystal clear audio with punchy bass. Awesome sound quality.",Heating Issue;Good Sound Quality
+REV-IN-0851,Samsung Galaxy M34 5G,Mobile Phone,4,Very well packed and safe packaging. No damage.,Good Packaging
+REV-IN-0852,Noise Pulse 2 Max Smartwatch,Wearable,2,"Received fake product! Duplicate item with no serial number. However, Worth every rupee spent, amazing value for money. 🤮",Fake/Counterfeit Product;Value for Money
+REV-IN-0853,Noise Pulse 2 Max Smartwatch,Wearable,5.0,"Superb bass and crystal clear audio output. And Lightning fast delivery, arrived early within 24 hours.",Good Sound Quality;Fast Delivery
+REV-IN-0854,Redmi Note 13 Pro 5G,Mobile Phone,3,"Sturdy and durable build, feels very premium. Also, Charging is too slow and battery heats up rapidly.",Good Build Quality;Battery Issue
+REV-IN-0855,Fastrack Limitless FS1 Pro,Wearable,2,"Received fake item, scam seller on marketplace.",Fake/Counterfeit Product
+REV-IN-0856,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Phone gets hot rapidly even during simple browsing. Moreover, Front camera bad, pictures look blurry and pixelated.",Heating Issue;Camera Issue
+REV-IN-0857,Fastrack Limitless FS1 Pro,Wearable,4,"Distorted sound at high volume, sound is muffled. However, Loud and clear vocals with deep bass, superb audio.",Bad Sound Quality;Good Sound Quality
+REV-IN-0858,Fastrack Limitless FS1 Pro,Wearable,2,"Camera lag is noticeable, poor camera sensor in low light. 👎",Camera Issue
+REV-IN-0859,Boult Audio Z40 Ultra,Wireless Earbuds,5.0,Delivered within 24 hours by Ekart logistics. Express delivery!,Fast Delivery
+REV-IN-0860,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,"Very disappointed with this purchase. Front camera bad, pictures look blurry and pixelated. 😡",Camera Issue
+REV-IN-0861,OnePlus Nord CE 3 Lite,Mobile Phone,1.0,Seal was broken and dented box received. Poor packaging. 👎,Packaging Issue
+REV-IN-0862,OnePlus Nord CE 3 Lite,Mobile Phone,1.0,Seal was broken and dented box received. Poor packaging.,Packaging Issue
+REV-IN-0863,Noise Pulse 2 Max Smartwatch,Wearable,5.0,"Bahut badiya product! Solid build and tough body, looks sleek and durable.",Good Build Quality
+REV-IN-0864,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Reached after 10 days! Extremely slow delivery from Flipkart.. Substandard material used, feels very flimsy and fragile. However, Battery drains within 4 hours of normal usage. Battery problem.",Late Delivery;Bad Build Quality;Battery Issue
+REV-IN-0865,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Received fake item, scam seller on marketplace. However, Completely overpriced for these specs, waste of money.",Fake/Counterfeit Product;Overpriced
+REV-IN-0866,Realme Buds Air 5 Pro,Wireless Earbuds,1.0,"Waste of rupees, overpriced compared to competitors.",Overpriced
+REV-IN-0867,Samsung Galaxy M34 5G,Mobile Phone,2,Delivery delay was unbearable. Courier delayed the package without reason.,Late Delivery
+REV-IN-0868,Realme Buds Air 5 Pro,Wireless Earbuds,5.0,Bahut badiya product! Excellent camera with true to life dynamic range.,Good Camera Quality
+REV-IN-0869,Redmi Note 13 Pro 5G,Mobile Phone,2,"Very disappointed with this purchase. Worst battery backup, battery percentage drops by 20% in standby. Moreover, Phone gets hot rapidly even during simple browsing. Also, Substandard material used, feels very flimsy and fragile.",Battery Issue;Heating Issue;Bad Build Quality
+REV-IN-0870,Realme Narzo 60x 5G,Mobile Phone,1.0,"Very disappointed with this purchase. Waste of money, totally cheated by marketing hype. 💔",Overpriced
+REV-IN-0871,Fastrack Limitless FS1 Pro,Wearable,3,"Massive battery lasts whole day with heavy gaming and YouTube. However, Worst sound quality, bass is missing completely in these earbuds. 👎",Good Battery Life;Bad Sound Quality
+REV-IN-0872,Noise Pulse 2 Max Smartwatch,Wearable,3,"Huge battery, battery backup is superb and charges in 30 mins. However, Major heating issue, device gets very hot during video calls.",Good Battery Life;Heating Issue
+REV-IN-0873,Realme Narzo 60x 5G,Mobile Phone,1.0,"Distorted sound at high volume, sound is muffled.",Bad Sound Quality
+REV-IN-0874,Mi 20000mAh Power Bank 3i,Electronics Accessory,1.0,"Poor finishing with uneven edges, cheap plastic look.",Bad Build Quality
+REV-IN-0875,boAt Airdopes 141 ANC,Wireless Earbuds,1.0,Charging is too slow and battery heats up rapidly.,Battery Issue
+REV-IN-0876,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Helpless support team, no response from seller for 10 days. Also, Completely overpriced for these specs, waste of money. ⭐",Customer Support Issue;Overpriced
+REV-IN-0877,boAt Airdopes 141 ANC,Wireless Earbuds,4,"Huge battery, battery backup is superb and charges in 30 mins. 🎉",Good Battery Life
+REV-IN-0878,Samsung Galaxy M34 5G,Mobile Phone,4,Neat and secure packaging with heavy bubble wrap.. Superb camera with natural colors and sharp images. 😍,Good Packaging;Good Camera Quality
+REV-IN-0879,OnePlus Nord CE 3 Lite,Mobile Phone,5.0,"Total paisa vasool! Best phone in this price segment. However, Securely packed item arrived in pristine condition. And Huge battery, battery backup is superb and charges in 30 mins. 🔥",Value for Money;Good Packaging;Good Battery Life
+REV-IN-0880,Realme Narzo 60x 5G,Mobile Phone,3,"Very disappointed with this purchase. Waste of money, totally cheated by marketing hype. Moreover, Great camera quality, takes crisp and clear pictures. ❌",Overpriced;Good Camera Quality
+REV-IN-0881,Samsung Galaxy M34 5G,Mobile Phone,2,"Not worth the money at 25000 INR, too expensive. ⚠️",Overpriced
+REV-IN-0882,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,"Solid build and tough body, looks sleek and durable.",Good Build Quality
+REV-IN-0883,Samsung Galaxy M34 5G,Mobile Phone,4,Bahut badiya product! Superb camera with natural colors and sharp images.,Good Camera Quality
+REV-IN-0884,boAt Airdopes 141 ANC,Wireless Earbuds,1.0,Terrible photos with washed out colors. Camera issue.,Camera Issue
+REV-IN-0885,Boult Audio Z40 Ultra,Wireless Earbuds,5.0,Speedy delivery and received in just 2 days.,Fast Delivery
+REV-IN-0886,Realme Narzo 60x 5G,Mobile Phone,1.0,"Very disappointed with this purchase. Substandard material used, feels very flimsy and fragile.",Bad Build Quality
+REV-IN-0887,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Loud and clear vocals with deep bass, superb audio. Moreover, Blurry photos and grainy pictures in indoor lighting. 😡",Good Sound Quality;Camera Issue
+REV-IN-0888,OnePlus Nord CE 3 Lite,Mobile Phone,4,"The box was damaged and packaging was torn badly. However, Loud and clear vocals with deep bass, superb audio. 😍",Packaging Issue;Good Sound Quality
+REV-IN-0889,Noise Pulse 2 Max Smartwatch,Wearable,2,"Tinny sound with no bass at all. Terrible audio. However, Received fake item, scam seller on marketplace. 😤",Bad Sound Quality;Fake/Counterfeit Product
+REV-IN-0890,Redmi Note 13 Pro 5G,Mobile Phone,2,Very disappointed with this purchase. Phone heats up like iron while charging and playing BGMI. ⚠️,Heating Issue
+REV-IN-0891,boAt Airdopes 141 ANC,Wireless Earbuds,3,Blurry photos and grainy pictures in indoor lighting.. Delivered within 24 hours by Ekart logistics. Express delivery!,Camera Issue;Fast Delivery
+REV-IN-0892,Boult Audio Z40 Ultra,Wireless Earbuds,5.0,"Massive battery lasts whole day with heavy gaming and YouTube. Moreover, Feels premium in hands, ergonomic design and robust build.",Good Battery Life;Good Build Quality
+REV-IN-0893,Samsung Galaxy M34 5G,Mobile Phone,1.0,"Heats during gaming, excessive heat makes it uncomfortable.",Heating Issue
+REV-IN-0894,Fastrack Limitless FS1 Pro,Wearable,2,"Counterfeit earbuds, first copy sent by fraud seller.",Fake/Counterfeit Product
+REV-IN-0895,OnePlus Nord CE 3 Lite,Mobile Phone,4,Very well packed and safe packaging. No damage.,Good Packaging
+REV-IN-0896,Fastrack Limitless FS1 Pro,Wearable,2,Battery dying quickly after 2 days. Battery discharge issue. 💔,Battery Issue
+REV-IN-0897,Redmi Note 13 Pro 5G,Mobile Phone,1.0,"Waste of money, totally cheated by marketing hype. 😡",Overpriced
+REV-IN-0898,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Fragile back panel with scratches out of the box. Poor build. However, Reached after 10 days! Extremely slow delivery from Flipkart. 😡",Bad Build Quality;Late Delivery
+REV-IN-0899,OnePlus Nord CE 3 Lite,Mobile Phone,5.0,"Bahut badiya product! Superb bass and crystal clear audio output. Also, Superb camera with natural colors and sharp images. 💯",Good Sound Quality;Good Camera Quality
+REV-IN-0900,OnePlus Nord CE 3 Lite,Mobile Phone,1.0,"Poor battery backup, doesn't last even half a day. ⚠️",Battery Issue
+REV-IN-0901,Realme Narzo 60x 5G,Mobile Phone,1.0,"Waste of money, totally cheated by marketing hype.",Overpriced
+REV-IN-0902,Samsung Galaxy M34 5G,Mobile Phone,2,"Poor finishing with uneven edges, cheap plastic look. Moreover, Counterfeit earbuds, first copy sent by fraud seller. 😤",Bad Build Quality;Fake/Counterfeit Product
+REV-IN-0903,Samsung Galaxy M34 5G,Mobile Phone,4,"Worth every rupee spent, amazing value for money. Moreover, Received fake product! Duplicate item with no serial number.",Value for Money;Fake/Counterfeit Product
+REV-IN-0904,boAt Airdopes 141 ANC,Wireless Earbuds,4,"Bahut badiya product! Battery dying quickly after 2 days. Battery discharge issue. Moreover, Huge battery, battery backup is superb and charges in 30 mins. 💯",Battery Issue;Good Battery Life
+REV-IN-0905,Samsung Galaxy M34 5G,Mobile Phone,2,"Distorted sound at high volume, sound is muffled. And Battery drains within 4 hours of normal usage. Battery problem.",Bad Sound Quality;Battery Issue
+REV-IN-0906,Realme Buds Air 5 Pro,Wireless Earbuds,3,"Very disappointed with this purchase. Camera lag is noticeable, poor camera sensor in low light. Also, Excellent camera with true to life dynamic range. Moreover, Great sound quality, top notch audio clarity during calls.",Camera Issue;Good Camera Quality;Good Sound Quality
+REV-IN-0907,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Camera lag is noticeable, poor camera sensor in low light. However, Pathetic customer support, seller not responding to return request. However, Heats during gaming, excessive heat makes it uncomfortable.",Camera Issue;Customer Support Issue;Heating Issue
+REV-IN-0908,Noise Pulse 2 Max Smartwatch,Wearable,2,"Very disappointed with this purchase. Reached after 10 days! Extremely slow delivery from Flipkart. However, Charging is too slow and battery heats up rapidly. 💔",Late Delivery;Battery Issue
+REV-IN-0909,Realme Narzo 60x 5G,Mobile Phone,2,"Excellent camera with true to life dynamic range. Moreover, Lookalike product, clearly a clone product and not original. 🤮",Good Camera Quality;Fake/Counterfeit Product
+REV-IN-0910,boAt Airdopes 141 ANC,Wireless Earbuds,3,"Great camera quality, takes crisp and clear pictures.. Cheap plastic body, flimsy buttons that rattle.",Good Camera Quality;Bad Build Quality
+REV-IN-0911,Samsung Galaxy M34 5G,Mobile Phone,2,Sound quality is poor and mic is not working properly.,Bad Sound Quality
+REV-IN-0912,Mi 20000mAh Power Bank 3i,Electronics Accessory,2,"No bubble wrap inside, crushed package arrived.",Packaging Issue
+REV-IN-0913,Realme Buds Air 5 Pro,Wireless Earbuds,2,Very disappointed with this purchase. Terrible photos with washed out colors. Camera issue. ⭐,Camera Issue
+REV-IN-0914,Realme Narzo 60x 5G,Mobile Phone,2,"Distorted sound at high volume, sound is muffled. And Solid battery backup, battery lasts 2 days on single charge.",Bad Sound Quality;Good Battery Life
+REV-IN-0915,Mi 20000mAh Power Bank 3i,Electronics Accessory,5.0,"Bahut badiya product! Neat and secure packaging with heavy bubble wrap. Also, Massive battery lasts whole day with heavy gaming and YouTube. ⭐⭐⭐⭐⭐",Good Packaging;Good Battery Life
+REV-IN-0916,OnePlus Nord CE 3 Lite,Mobile Phone,4,"Bahut badiya product! Neat and secure packaging with heavy bubble wrap.. The courier was delayed by 5 days, delivery boy was very late.",Good Packaging;Late Delivery
+REV-IN-0917,OnePlus Nord CE 3 Lite,Mobile Phone,4,"Waited for weeks to receive the parcel. Delivery was late. Moreover, Clear pictures and portrait mode is great. Awesome camera.",Late Delivery;Good Camera Quality
+REV-IN-0918,Noise Pulse 2 Max Smartwatch,Wearable,1.0,Overheating problem observed within 15 minutes of camera usage.,Heating Issue
+REV-IN-0919,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Blurry photos and grainy pictures in indoor lighting. Moreover, Heats during gaming, excessive heat makes it uncomfortable.",Camera Issue;Heating Issue
+REV-IN-0920,Samsung Galaxy M34 5G,Mobile Phone,5.0,Securely packed item arrived in pristine condition.,Good Packaging
+REV-IN-0921,OnePlus Nord CE 3 Lite,Mobile Phone,2,Very disappointed with this purchase. Warranty not honored by brand service center.,Customer Support Issue
+REV-IN-0922,Noise Pulse 2 Max Smartwatch,Wearable,2,Blurry photos and grainy pictures in indoor lighting.,Camera Issue
+REV-IN-0923,Fastrack Limitless FS1 Pro,Wearable,2,"No bubble wrap inside, crushed package arrived. Moreover, Blurry photos and grainy pictures in indoor lighting. ⚠️",Packaging Issue;Camera Issue
+REV-IN-0924,Boult Audio Z40 Ultra,Wireless Earbuds,3,"Received fake item, scam seller on marketplace. However, Came before time in safe package, very prompt delivery. Moreover, Pathetic packing from seller, box was completely open.",Fake/Counterfeit Product;Fast Delivery;Packaging Issue
+REV-IN-0925,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Very disappointed with this purchase. Distorted sound at high volume, sound is muffled.",Bad Sound Quality
+REV-IN-0926,Redmi Note 13 Pro 5G,Mobile Phone,2,"Heats during gaming, excessive heat makes it uncomfortable. ❌",Heating Issue
+REV-IN-0927,Realme Narzo 60x 5G,Mobile Phone,2,"Rude customer care and replacement request rejected without cause. Also, Pathetic packing from seller, box was completely open.",Customer Support Issue;Packaging Issue
+REV-IN-0928,Realme Buds Air 5 Pro,Wireless Earbuds,5.0,"Worth every rupee spent, amazing value for money. Also, Crystal clear audio with punchy bass. Awesome sound quality. ⭐⭐⭐⭐⭐",Value for Money;Good Sound Quality
+REV-IN-0929,OnePlus Nord CE 3 Lite,Mobile Phone,4,"Original seal intact, excellent packaging by Flipkart seller. Also, Front camera bad, pictures look blurry and pixelated.",Good Packaging;Camera Issue
+REV-IN-0930,OnePlus Nord CE 3 Lite,Mobile Phone,4,"Bahut badiya product! Budget friendly device with flagship specs. Worth the price.. Major heating issue, device gets very hot during video calls.",Value for Money;Heating Issue
+REV-IN-0931,Redmi Note 13 Pro 5G,Mobile Phone,2,"Very disappointed with this purchase. Not worth the price, high price low quality components. Moreover, Major heating issue, device gets very hot during video calls. ❌",Overpriced;Heating Issue
+REV-IN-0932,Redmi Note 13 Pro 5G,Mobile Phone,4,"Creaking body and loose volume buttons. Defective body. However, Securely packed item arrived in pristine condition.",Bad Build Quality;Good Packaging
+REV-IN-0933,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Major heating issue, device gets very hot during video calls. ⚠️",Heating Issue
+REV-IN-0934,Redmi Note 13 Pro 5G,Mobile Phone,3,"Huge battery, battery backup is superb and charges in 30 mins. And Service center refused warranty claim, worst service experience. Moreover, Worst camera performance, unusable in low light.",Good Battery Life;Customer Support Issue;Camera Issue
+REV-IN-0935,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Very disappointed with this purchase. Duplicate phone, not original packaging and fake IMEI.",Fake/Counterfeit Product
+REV-IN-0936,Boult Audio Z40 Ultra,Wireless Earbuds,2,Very disappointed with this purchase. Battery dying quickly after 2 days. Battery discharge issue.,Battery Issue
+REV-IN-0937,boAt Airdopes 141 ANC,Wireless Earbuds,4,"Huge battery, battery backup is superb and charges in 30 mins. However, Charging is too slow and battery heats up rapidly. 👌",Good Battery Life;Battery Issue
+REV-IN-0938,Redmi Note 13 Pro 5G,Mobile Phone,5.0,"Original seal intact, excellent packaging by Flipkart seller.",Good Packaging
+REV-IN-0939,Samsung Galaxy M34 5G,Mobile Phone,4,"Original seal intact, excellent packaging by Flipkart seller. Moreover, Blurry photos and grainy pictures in indoor lighting. However, Sound is amazing, crisp sound and immersive sound stage.",Good Packaging;Camera Issue;Good Sound Quality
+REV-IN-0940,Redmi Note 13 Pro 5G,Mobile Phone,5.0,"Great camera quality, takes crisp and clear pictures.",Good Camera Quality
+REV-IN-0941,Realme Buds Air 5 Pro,Wireless Earbuds,2,"Very disappointed with this purchase. No bubble wrap inside, crushed package arrived. Also, Not worth the money at 25000 INR, too expensive. 👎",Packaging Issue;Overpriced
+REV-IN-0942,Boult Audio Z40 Ultra,Wireless Earbuds,2,Rude customer care and replacement request rejected without cause.,Customer Support Issue
+REV-IN-0943,Samsung Galaxy M34 5G,Mobile Phone,5.0,Bahut badiya product! Budget friendly device with flagship specs. Worth the price. ⭐⭐⭐⭐⭐,Value for Money
+REV-IN-0944,Boult Audio Z40 Ultra,Wireless Earbuds,2,Delivery delay was unbearable. Courier delayed the package without reason.,Late Delivery
+REV-IN-0945,Boult Audio Z40 Ultra,Wireless Earbuds,3,"Very disappointed with this purchase. Counterfeit earbuds, first copy sent by fraud seller.. Neat and secure packaging with heavy bubble wrap.",Fake/Counterfeit Product;Good Packaging
+REV-IN-0946,Mi 20000mAh Power Bank 3i,Electronics Accessory,5.0,"Original seal intact, excellent packaging by Flipkart seller. However, Lightning fast delivery, arrived early within 24 hours. ❤️",Good Packaging;Fast Delivery
+REV-IN-0947,Redmi Note 13 Pro 5G,Mobile Phone,5.0,Securely packed item arrived in pristine condition.,Good Packaging
+REV-IN-0948,Realme Buds Air 5 Pro,Wireless Earbuds,3,"The courier was delayed by 5 days, delivery boy was very late. However, Sound is amazing, crisp sound and immersive sound stage.. Worst battery backup, battery percentage drops by 20% in standby.",Late Delivery;Good Sound Quality;Battery Issue
+REV-IN-0949,Noise Pulse 2 Max Smartwatch,Wearable,2,"Received fake product! Duplicate item with no serial number. Also, Low volume and crackling sound from the left speaker. ❌",Fake/Counterfeit Product;Bad Sound Quality
+REV-IN-0950,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Distorted sound at high volume, sound is muffled. And Worst camera performance, unusable in low light. And Battery drains within 4 hours of normal usage. Battery problem.",Bad Sound Quality;Camera Issue;Battery Issue
+REV-IN-0951,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Solid build and tough body, looks sleek and durable. And Worth every rupee spent, amazing value for money.",Good Build Quality;Value for Money
+REV-IN-0952,OnePlus Nord CE 3 Lite,Mobile Phone,3,"Very disappointed with this purchase. Received fake item, scam seller on marketplace. Moreover, Excellent battery life, great battery backup for students. ⚠️",Fake/Counterfeit Product;Good Battery Life
+REV-IN-0953,Realme Narzo 60x 5G,Mobile Phone,4,Bahut badiya product! Budget friendly device with flagship specs. Worth the price. And The box was damaged and packaging was torn badly.,Value for Money;Packaging Issue
+REV-IN-0954,OnePlus Nord CE 3 Lite,Mobile Phone,4,"Bahut badiya product! Properly packed with thick carton layer, superb packing.",Good Packaging
+REV-IN-0955,Realme Narzo 60x 5G,Mobile Phone,2,"Poor finishing with uneven edges, cheap plastic look. 😤",Bad Build Quality
+REV-IN-0956,boAt Airdopes 141 ANC,Wireless Earbuds,4,"Original seal intact, excellent packaging by Flipkart seller. And Delivered within 24 hours by Ekart logistics. Express delivery!",Good Packaging;Fast Delivery
+REV-IN-0957,Boult Audio Z40 Ultra,Wireless Earbuds,2,Excellent camera with true to life dynamic range.. Rude customer care and replacement request rejected without cause.,Good Camera Quality;Customer Support Issue
+REV-IN-0958,Samsung Galaxy M34 5G,Mobile Phone,5.0,Premium feel with sturdy metal frame. Good build quality.,Good Build Quality
+REV-IN-0959,OnePlus Nord CE 3 Lite,Mobile Phone,4,"Worth every rupee spent, amazing value for money.. Waste of money, totally cheated by marketing hype. 🎉",Value for Money;Overpriced
+REV-IN-0960,OnePlus Nord CE 3 Lite,Mobile Phone,2,Seal was broken and dented box received. Poor packaging.,Packaging Issue
+REV-IN-0961,Realme Narzo 60x 5G,Mobile Phone,4,Bahut badiya product! Crystal clear audio with punchy bass. Awesome sound quality.,Good Sound Quality
+REV-IN-0962,boAt Airdopes 141 ANC,Wireless Earbuds,2,"Helpless support team, no response from seller for 10 days. However, Waited for weeks to receive the parcel. Delivery was late.",Customer Support Issue;Late Delivery
+REV-IN-0963,Boult Audio Z40 Ultra,Wireless Earbuds,3,"Excellent camera with true to life dynamic range. Moreover, The courier was delayed by 5 days, delivery boy was very late.",Good Camera Quality;Late Delivery
+REV-IN-0964,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Received fake item, scam seller on marketplace. And Speedy delivery and received in just 2 days. However, Fragile back panel with scratches out of the box. Poor build.",Fake/Counterfeit Product;Fast Delivery;Bad Build Quality
+REV-IN-0965,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Massive battery lasts whole day with heavy gaming and YouTube. Also, Terrible photos with washed out colors. Camera issue. 💯",Good Battery Life;Camera Issue
+REV-IN-0966,OnePlus Nord CE 3 Lite,Mobile Phone,5.0,Superb camera with natural colors and sharp images.,Good Camera Quality
+REV-IN-0967,Boult Audio Z40 Ultra,Wireless Earbuds,4,"Speedy delivery and received in just 2 days. Also, Completely overpriced for these specs, waste of money.",Fast Delivery;Overpriced
+REV-IN-0968,Noise Pulse 2 Max Smartwatch,Wearable,2,Very disappointed with this purchase. Terrible photos with washed out colors. Camera issue.,Camera Issue
+REV-IN-0969,Mi 20000mAh Power Bank 3i,Electronics Accessory,1.0,"Lookalike product, clearly a clone product and not original.",Fake/Counterfeit Product
+REV-IN-0970,Redmi Note 13 Pro 5G,Mobile Phone,5.0,"Solid build and tough body, looks sleek and durable.",Good Build Quality
+REV-IN-0971,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Bahut badiya product! High quality material and great finishing all around. And Original seal intact, excellent packaging by Flipkart seller. However, Great sound quality, top notch audio clarity during calls. ❤️",Good Build Quality;Good Packaging;Good Sound Quality
+REV-IN-0972,Realme Buds Air 5 Pro,Wireless Earbuds,1.0,Phone heats up like iron while charging and playing BGMI.,Heating Issue
+REV-IN-0973,boAt Airdopes 141 ANC,Wireless Earbuds,2,Warranty not honored by brand service center.,Customer Support Issue
+REV-IN-0974,Noise Pulse 2 Max Smartwatch,Wearable,2,"Superb camera with natural colors and sharp images. However, Received fake product! Duplicate item with no serial number. 😡",Good Camera Quality;Fake/Counterfeit Product
+REV-IN-0975,OnePlus Nord CE 3 Lite,Mobile Phone,2,"Heats during gaming, excessive heat makes it uncomfortable.",Heating Issue
+REV-IN-0976,boAt Airdopes 141 ANC,Wireless Earbuds,1.0,"No bubble wrap inside, crushed package arrived.",Packaging Issue
+REV-IN-0977,Samsung Galaxy M34 5G,Mobile Phone,5.0,Bahut badiya product! Very well packed and safe packaging. No damage. 🎉,Good Packaging
+REV-IN-0978,Realme Narzo 60x 5G,Mobile Phone,3,"Counterfeit earbuds, first copy sent by fraud seller. Also, Solid battery backup, battery lasts 2 days on single charge. 😡",Fake/Counterfeit Product;Good Battery Life
+REV-IN-0979,OnePlus Nord CE 3 Lite,Mobile Phone,3,"Worth every rupee spent, amazing value for money. And The courier was delayed by 5 days, delivery boy was very late. However, Substandard material used, feels very flimsy and fragile. 🤮",Value for Money;Late Delivery;Bad Build Quality
+REV-IN-0980,Boult Audio Z40 Ultra,Wireless Earbuds,4,"Came before time in safe package, very prompt delivery. ❤️",Fast Delivery
+REV-IN-0981,Realme Buds Air 5 Pro,Wireless Earbuds,4,"Lightning fast delivery, arrived early within 24 hours. ⭐⭐⭐⭐⭐",Fast Delivery
+REV-IN-0982,Mi 20000mAh Power Bank 3i,Electronics Accessory,4,"Properly packed with thick carton layer, superb packing. 💯",Good Packaging
+REV-IN-0983,boAt Airdopes 141 ANC,Wireless Earbuds,1.0,Waited for weeks to receive the parcel. Delivery was late.,Late Delivery
+REV-IN-0984,Noise Pulse 2 Max Smartwatch,Wearable,2,"Counterfeit earbuds, first copy sent by fraud seller.. Camera lag is noticeable, poor camera sensor in low light.",Fake/Counterfeit Product;Camera Issue
+REV-IN-0985,Samsung Galaxy M34 5G,Mobile Phone,4,"Bahut badiya product! Securely packed item arrived in pristine condition. Moreover, Lightning fast delivery, arrived early within 24 hours.",Good Packaging;Fast Delivery
+REV-IN-0986,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Fragile back panel with scratches out of the box. Poor build. However, Service center refused warranty claim, worst service experience. ❌",Bad Build Quality;Customer Support Issue
+REV-IN-0987,Boult Audio Z40 Ultra,Wireless Earbuds,2,"Blurry photos and grainy pictures in indoor lighting.. Completely overpriced for these specs, waste of money. Also, Heats during gaming, excessive heat makes it uncomfortable. ❌",Camera Issue;Overpriced;Heating Issue
+REV-IN-0988,Samsung Galaxy M34 5G,Mobile Phone,5.0,"Lightning fast delivery, arrived early within 24 hours.",Fast Delivery
+REV-IN-0989,Boult Audio Z40 Ultra,Wireless Earbuds,4,"Pathetic packing from seller, box was completely open. And Long battery life, very happy with standby performance. However, Great sound quality, top notch audio clarity during calls. 👍",Packaging Issue;Good Battery Life;Good Sound Quality
+REV-IN-0990,Fastrack Limitless FS1 Pro,Wearable,2,"Lookalike product, clearly a clone product and not original. And Waste of rupees, overpriced compared to competitors.",Fake/Counterfeit Product;Overpriced
+REV-IN-0991,boAt Airdopes 141 ANC,Wireless Earbuds,5.0,"Massive battery lasts whole day with heavy gaming and YouTube. Also, Loud and clear vocals with deep bass, superb audio.",Good Battery Life;Good Sound Quality
+REV-IN-0992,boAt Airdopes 141 ANC,Wireless Earbuds,3,"Solid build and tough body, looks sleek and durable. And Speedy delivery and received in just 2 days.. Phone heats up like iron while charging and playing BGMI.",Good Build Quality;Fast Delivery;Heating Issue
+REV-IN-0993,Boult Audio Z40 Ultra,Wireless Earbuds,2,Charging is too slow and battery heats up rapidly. 😡,Battery Issue
+REV-IN-0994,Redmi Note 13 Pro 5G,Mobile Phone,5.0,"Loud and clear vocals with deep bass, superb audio.. Premium feel with sturdy metal frame. Good build quality. 🎉",Good Sound Quality;Good Build Quality
+REV-IN-0995,boAt Airdopes 141 ANC,Wireless Earbuds,3,"Worst sound quality, bass is missing completely in these earbuds. Moreover, Not worth the price, high price low quality components. However, Properly packed with thick carton layer, superb packing.",Bad Sound Quality;Overpriced;Good Packaging
+REV-IN-0996,Samsung Galaxy M34 5G,Mobile Phone,1.0,"No bubble wrap inside, crushed package arrived. However, Service center refused warranty claim, worst service experience. And Lookalike product, clearly a clone product and not original. 💔",Packaging Issue;Customer Support Issue;Fake/Counterfeit Product
+REV-IN-0997,Realme Buds Air 5 Pro,Wireless Earbuds,1.0,"Distorted sound at high volume, sound is muffled. Moreover, No bubble wrap inside, crushed package arrived.",Bad Sound Quality;Packaging Issue
+REV-IN-0998,Realme Narzo 60x 5G,Mobile Phone,2,"Worst battery backup, battery percentage drops by 20% in standby. Also, Delivery delay was unbearable. Courier delayed the package without reason. 😡",Battery Issue;Late Delivery
+REV-IN-0999,Redmi Note 13 Pro 5G,Mobile Phone,1.0,Seal was broken and dented box received. Poor packaging.,Packaging Issue
+REV-IN-1000,Redmi Note 13 Pro 5G,Mobile Phone,4,"Bahut badiya product! Neat and secure packaging with heavy bubble wrap. However, Major heating issue, device gets very hot during video calls. And Worth every penny, bang for the buck purchase.",Good Packaging;Heating Issue;Value for Money

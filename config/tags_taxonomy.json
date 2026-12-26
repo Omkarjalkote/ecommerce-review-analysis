@@ -1,0 +1,460 @@
+{
+  "taxonomy_metadata": {
+    "version": "1.0.0",
+    "domain": "Indian E-commerce Electronics & Mobiles",
+    "description": "Rule-based and pattern-driven multi-label tagging dictionary with sentiment polarity and negation handling rules."
+  },
+  "tags": {
+    "Late Delivery": {
+      "category": "Logistics & Delivery",
+      "polarity": "negative",
+      "opposite_tag": "Fast Delivery",
+      "negation_action": "suppress",
+      "phrases": [
+        "delayed",
+        "came late",
+        "took too long",
+        "late delivery",
+        "delivery delay",
+        "reached late",
+        "delivery was late",
+        "slow delivery",
+        "waited for weeks",
+        "courier delayed",
+        "delivery boy was late",
+        "arrived very late",
+        "too late",
+        "terrible delivery time",
+        "delivered after expected date",
+        "huge delay in delivery"
+      ],
+      "regex_patterns": [
+        "\\b(deliver(ed|y)?\\s*(is|was)?\\s*(too\\s*)?late)\\b",
+        "\\b(delay(ed)?\\s*delivery)\\b",
+        "\\b(took\\s*\\d+\\s*(days|weeks)\\s*to\\s*deliver)\\b",
+        "\\b(deliver(ed|y)?\\s*(is|was)?\\s*(not|n't)\\s*(fast|quick|on\\s*time))\\b"
+      ]
+    },
+    "Fast Delivery": {
+      "category": "Logistics & Delivery",
+      "polarity": "positive",
+      "opposite_tag": "Late Delivery",
+      "negation_action": "invert",
+      "phrases": [
+        "fast delivery",
+        "quick delivery",
+        "delivered in 1 day",
+        "delivered within 24 hours",
+        "super fast shipping",
+        "came before time",
+        "prompt delivery",
+        "arrived early",
+        "speedy delivery",
+        "same day delivery",
+        "express delivery",
+        "lightning fast delivery",
+        "delivered on time",
+        "very prompt shipping",
+        "on schedule",
+        "arrived right on schedule",
+        "right on schedule",
+        "right on time"
+      ],
+      "regex_patterns": [
+        "\\b(deliver(ed|y)?\\s*(within|in)\\s*\\d+\\s*day(s)?)\\b",
+        "\\b(fast(est)?\\s*delivery)\\b",
+        "\\b(super\\s*quick\\s*shipping)\\b",
+        "\\b(right\\s*on\\s*schedule)\\b"
+      ]
+    },
+    "Packaging Issue": {
+      "category": "Packaging & Condition",
+      "polarity": "negative",
+      "opposite_tag": "Good Packaging",
+      "negation_action": "suppress",
+      "phrases": [
+        "packaging was torn",
+        "damaged box",
+        "broken seal",
+        "poor packaging",
+        "torn box",
+        "packaging issue",
+        "crushed package",
+        "seal was broken",
+        "tampered box",
+        "bad packing",
+        "worst packing",
+        "dented box",
+        "pathetic packing",
+        "box opened",
+        "poorly packed",
+        "no bubble wrap"
+      ],
+      "regex_patterns": [
+        "\\b(damag(ed)?|torn|crush(ed)?|open(ed)?)\\s*(box|pack(et|aging)?|carton)\\b",
+        "\\b(broken|tamper(ed)?)\\s*seal\\b",
+        "\\b(bad|poor|worst|pathetic)\\s*(pack(ing|aging)?)\\b"
+      ]
+    },
+    "Good Packaging": {
+      "category": "Packaging & Condition",
+      "polarity": "positive",
+      "opposite_tag": "Packaging Issue",
+      "negation_action": "invert",
+      "phrases": [
+        "good packaging",
+        "well packed",
+        "safe packaging",
+        "securely packed",
+        "excellent packaging",
+        "bubble wrap was good",
+        "nice packaging",
+        "superb packing",
+        "neat packing",
+        "great packing",
+        "properly packed",
+        "intact packaging",
+        "original seal intact"
+      ],
+      "regex_patterns": [
+        "\\b(good|safe|secure|excellent|great|superb|neat)\\s*(pack(ing|aging)?)\\b",
+        "\\b(well|properly|securely)\\s*pack(ed)?\\b"
+      ]
+    },
+    "Battery Issue": {
+      "category": "Hardware & Performance",
+      "polarity": "negative",
+      "opposite_tag": "Good Battery Life",
+      "negation_action": "suppress",
+      "phrases": [
+        "battery drains",
+        "poor battery",
+        "doesn't last",
+        "does not last",
+        "battery problem",
+        "battery backup is low",
+        "drains very fast",
+        "battery dying quickly",
+        "battery discharge",
+        "charging is too slow",
+        "battery heats up",
+        "battery drain",
+        "battery percentage drops",
+        "horrible battery life",
+        "low battery backup",
+        "worst battery",
+        "battery issue",
+        "drain issue",
+        "battery backup pathetic"
+      ],
+      "regex_patterns": [
+        "\\b(batter(y)?\\s*(drain(s|ing)?|drop(s|ping)?|issu(e|es)|problem(s)?))\\b",
+        "\\b(poor|bad|worst|pathetic|horrible|low)\\s*(batter(y)?|backup)\\b",
+        "\\b(batter(y)?\\s*(drains?\\s*(too|very|so)?\\s*fast))\\b",
+        "\\b(batter(y)?\\s*(is|was)?\\s*(not|n't)?\\s*(good|great)?\\s*at\\s*all)\\b",
+        "\\b(batter(y)?\\s*(is|was)?\\s*(not|n't)\\s*(good|great|lasting))\\b"
+      ]
+    },
+    "Good Battery Life": {
+      "category": "Hardware & Performance",
+      "polarity": "positive",
+      "opposite_tag": "Battery Issue",
+      "negation_action": "invert",
+      "phrases": [
+        "good battery",
+        "long battery life",
+        "battery lasts whole day",
+        "great battery backup",
+        "awesome battery",
+        "battery backup is superb",
+        "battery lasts 2 days",
+        "excellent battery life",
+        "solid battery backup",
+        "good backup",
+        "huge battery",
+        "battery runs all day",
+        "impressive battery"
+      ],
+      "regex_patterns": [
+        "\\b(good|great|awesome|excellent|solid|superb|long)\\s*batter(y)?(\\s*life|\\s*backup)?\\b",
+        "\\b(batter(y)?\\s*(is|was)?\\s*(very|really|quite|pretty)?\\s*(good|great|awesome|excellent|decent))\\b",
+        "\\b(batter(y)?\\s*lasts?\\s*(the\\s*)?(whole|all|full|2|two)\\s*day(s)?)\\b"
+      ]
+    },
+    "Bad Sound Quality": {
+      "category": "Audio & Media",
+      "polarity": "negative",
+      "opposite_tag": "Good Sound Quality",
+      "negation_action": "suppress",
+      "phrases": [
+        "bad sound",
+        "poor audio",
+        "sound is muffled",
+        "crackling sound",
+        "low volume",
+        "worst sound quality",
+        "tinny sound",
+        "distorted sound",
+        "bass is missing",
+        "terrible audio",
+        "sound quality is poor",
+        "no bass",
+        "bad sound quality",
+        "speaker crackles",
+        "speaker volume low",
+        "mic not working"
+      ],
+      "regex_patterns": [
+        "\\b(bad|poor|worst|terrible|low|distorted|tinny|crackling)\\s*(sound|audio|speaker|volume|bass|mic)\\b",
+        "\\b(sound|audio)\\s*(quality)?\\s*(is)?\\s*(poor|bad|terrible|pathetic)\\b",
+        "\\b(sound\\s*(is|was)?\\s*(not|n't)\\s*(good|clear|loud))\\b"
+      ]
+    },
+    "Good Sound Quality": {
+      "category": "Audio & Media",
+      "polarity": "positive",
+      "opposite_tag": "Bad Sound Quality",
+      "negation_action": "invert",
+      "phrases": [
+        "good sound",
+        "crystal clear audio",
+        "punchy bass",
+        "great sound quality",
+        "loud and clear",
+        "sound is amazing",
+        "crisp sound",
+        "superb audio",
+        "excellent sound",
+        "immersive sound",
+        "deep bass",
+        "sound quality is top notch",
+        "awesome speakers"
+      ],
+      "regex_patterns": [
+        "\\b(good|great|crystal\\s*clear|punchy|superb|excellent|awesome|crisp|deep)\\s*(sound|audio|speaker|bass)\\b",
+        "\\b(loud\\s*and\\s*clear)\\b"
+      ]
+    },
+    "Good Build Quality": {
+      "category": "Build & Design",
+      "polarity": "positive",
+      "opposite_tag": "Bad Build Quality",
+      "negation_action": "invert",
+      "phrases": [
+        "good build quality",
+        "sturdy",
+        "solid build",
+        "premium feel",
+        "durable build",
+        "metal frame",
+        "feels premium",
+        "robust build",
+        "high quality material",
+        "great finishing",
+        "looks sleek",
+        "ergonomic design",
+        "tough body"
+      ],
+      "regex_patterns": [
+        "\\b(good|solid|sturdy|premium|durable|robust|great)\\s*(build(\\s*quality)?|design|finish(ing)?)\\b",
+        "\\b(feels?\\s*(very\\s*)?premium)\\b"
+      ]
+    },
+    "Bad Build Quality": {
+      "category": "Build & Design",
+      "polarity": "negative",
+      "opposite_tag": "Good Build Quality",
+      "negation_action": "suppress",
+      "phrases": [
+        "cheap plastic",
+        "flimsy",
+        "creaking body",
+        "poor build",
+        "fragile",
+        "loose buttons",
+        "substandard material",
+        "scratches out of the box",
+        "poor finishing",
+        "defective body",
+        "bad build quality",
+        "plastic feels cheap",
+        "broken hinge",
+        "faulty build"
+      ],
+      "regex_patterns": [
+        "\\b(cheap\\s*plastic|flimsy|fragile|creaking)\\b",
+        "\\b(poor|bad|cheap|worst)\\s*(build(\\s*quality)?|material|finish(ing)?)\\b",
+        "\\b(build\\s*(quality)?\\s*(is|was)?\\s*(not|n't)\\s*(good|sturdy|durable))\\b"
+      ]
+    },
+    "Heating Issue": {
+      "category": "Hardware & Performance",
+      "polarity": "negative",
+      "opposite_tag": null,
+      "negation_action": "suppress",
+      "phrases": [
+        "heating issue",
+        "heats up",
+        "overheating",
+        "device gets very hot",
+        "warm while charging",
+        "phone burns hand",
+        "heating problem",
+        "hot like iron",
+        "excessive heat",
+        "heats during gaming",
+        "phone gets hot",
+        "gets warm quickly"
+      ],
+      "regex_patterns": [
+        "\\b(heat(s|ing)?\\s*(up)?\\s*(issue|problem|a\\s*lot|too\\s*much|very\\s*fast)?)\\b",
+        "\\b(overheat(s|ing)?)\\b",
+        "\\b(gets?\\s*(very\\s*|too\\s*)?hot)\\b"
+      ]
+    },
+    "Camera Issue": {
+      "category": "Camera & Imaging",
+      "polarity": "negative",
+      "opposite_tag": "Good Camera Quality",
+      "negation_action": "suppress",
+      "phrases": [
+        "blurry photos",
+        "poor camera",
+        "grainy pictures",
+        "camera lag",
+        "bad camera in low light",
+        "terrible photos",
+        "camera issue",
+        "washed out colors",
+        "camera is useless",
+        "worst camera",
+        "poor picture quality",
+        "front camera bad"
+      ],
+      "regex_patterns": [
+        "\\b(poor|bad|worst|blurry|grainy|terrible)\\s*(camera|photo(s)?|picture(s)?|pic(s)?)\\b",
+        "\\b(camera\\s*(issu(e|es)|lag(s)?|problem(s)?))\\b",
+        "\\b(camera\\s*(is|was)?\\s*(not|n't)\\s*(good|clear|sharp))\\b"
+      ]
+    },
+    "Good Camera Quality": {
+      "category": "Camera & Imaging",
+      "polarity": "positive",
+      "opposite_tag": "Camera Issue",
+      "negation_action": "invert",
+      "phrases": [
+        "good camera",
+        "great camera quality",
+        "crisp photos",
+        "clear pictures",
+        "stunning shots",
+        "superb camera",
+        "natural colors",
+        "camera is awesome",
+        "sharp images",
+        "excellent camera",
+        "portrait mode is great"
+      ],
+      "regex_patterns": [
+        "\\b(good|great|crisp|clear|stunning|superb|awesome|excellent|sharp)\\s*(camera|photo(s)?|picture(s)?|shot(s)?)\\b"
+      ]
+    },
+    "Value for Money": {
+      "category": "Price & Value",
+      "polarity": "positive",
+      "opposite_tag": "Overpriced",
+      "negation_action": "invert",
+      "phrases": [
+        "value for money",
+        "worth every rupee",
+        "worth every penny",
+        "paisa vasool",
+        "budget friendly",
+        "best in this price segment",
+        "great deal",
+        "worth the price",
+        "affordable price",
+        "good value",
+        "reasonable price",
+        "bang for the buck"
+      ],
+      "regex_patterns": [
+        "\\b(value\\s*for\\s*money)\\b",
+        "\\b(paisa\\s*vasool)\\b",
+        "\\b(worth\\s*(the\\s*price|every\\s*(rupee|penny)))\\b",
+        "\\b(best\\s*in\\s*this\\s*price(\\s*range|\\s*segment)?)\\b"
+      ]
+    },
+    "Overpriced": {
+      "category": "Price & Value",
+      "polarity": "negative",
+      "opposite_tag": "Value for Money",
+      "negation_action": "suppress",
+      "phrases": [
+        "overpriced",
+        "not worth the money",
+        "waste of money",
+        "too expensive for this quality",
+        "cheated",
+        "high price low quality",
+        "not worth the price",
+        "waste of rupees",
+        "costly product poor features"
+      ],
+      "regex_patterns": [
+        "\\b(overpriced|over\\s*priced)\\b",
+        "\\b(waste\\s*of\\s*(money|rupees|cash))\\b",
+        "\\b(not\\s*worth\\s*(the\\s*)?(money|price|rupee))\\b"
+      ]
+    },
+    "Customer Support Issue": {
+      "category": "After-Sales & Warranty",
+      "polarity": "negative",
+      "opposite_tag": null,
+      "negation_action": "suppress",
+      "phrases": [
+        "pathetic customer support",
+        "no response from seller",
+        "warranty not honored",
+        "service center refused",
+        "worst service",
+        "return request rejected",
+        "rude customer care",
+        "helpless support",
+        "seller not responding",
+        "denied replacement",
+        "warranty not honored by brand service center"
+      ],
+      "regex_patterns": [
+        "\\b(customer\\s*(care|support|service)\\s*(is|was)?\\s*(worst|bad|pathetic|rude|unhelpful))\\b",
+        "\\b(service\\s*center\\s*(refused|denied|bad))\\b",
+        "\\b(warranty\\s*(not\\s*honored|rejected|issue))\\b"
+      ]
+    },
+    "Fake/Counterfeit Product": {
+      "category": "Authenticity & Trust",
+      "polarity": "negative",
+      "opposite_tag": null,
+      "negation_action": "suppress",
+      "phrases": [
+        "fake product",
+        "counterfeit",
+        "duplicate item",
+        "first copy",
+        "not original",
+        "fake mobile",
+        "clone product",
+        "fraud seller",
+        "scam seller",
+        "lookalike product",
+        "received fake",
+        "duplicate phone"
+      ],
+      "regex_patterns": [
+        "\\b(fake|counterfeit|duplicate|clone|copy)\\s*(product|item|phone|device|mobile|earbuds)?\\b",
+        "\\b(not\\s*an?\\s*original)\\b",
+        "\\b(fraud\\s*seller)\\b"
+      ]
+    }
+  }
+}
